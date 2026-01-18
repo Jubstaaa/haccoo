@@ -1,47 +1,35 @@
 "use client";
 
-import { useRouter, usePathname } from "@/i18n/navigation";
-import { useParams } from "next/navigation";
-import { useTransition } from "react";
+import { useLocale } from "next-intl";
+import {  usePathname, Link } from "@/i18n/navigation";
+
+const languages = [
+  { code: "en", name: "EN" },
+  { code: "tr", name: "TR" },
+];
 
 export function LocaleSwitcher() {
-  const router = useRouter();
+  const locale = useLocale();
   const pathname = usePathname();
-  const params = useParams();
-  const [isPending, startTransition] = useTransition();
 
-  const currentLocale = params.locale as string;
-
-  const handleLocaleChange = (newLocale: string) => {
-    startTransition(() => {
-      router.replace(pathname, { locale: newLocale });
-    });
-  };
+  console.log(locale)
 
   return (
-    <div className="flex items-center gap-2">
-      <button
-        onClick={() => handleLocaleChange("tr")}
-        disabled={isPending}
-        className={`px-3 py-1.5 text-sm font-medium rounded-md transition-colors ${
-          currentLocale === "tr"
-            ? "bg-foreground text-background"
-            : "text-foreground/60 hover:text-foreground hover:bg-foreground/10"
-        }`}
-      >
-        TR
-      </button>
-      <button
-        onClick={() => handleLocaleChange("en")}
-        disabled={isPending}
-        className={`px-3 py-1.5 text-sm font-medium rounded-md transition-colors ${
-          currentLocale === "en"
-            ? "bg-foreground text-background"
-            : "text-foreground/60 hover:text-foreground hover:bg-foreground/10"
-        }`}
-      >
-        EN
-      </button>
+    <div className="flex items-center gap-1">
+      {languages.map((lang) => (
+        <Link
+          key={lang.code}
+          className={`px-3 py-1.5 text-sm font-medium rounded-md transition-colors ${
+            locale === lang.code
+              ? "bg-foreground text-background"
+              : "text-muted-foreground hover:text-foreground hover:bg-secondary"
+          }`}
+          href={pathname}
+          locale={lang.code}
+        >
+          {lang.name}
+        </Link>
+      ))}
     </div>
   );
 }
