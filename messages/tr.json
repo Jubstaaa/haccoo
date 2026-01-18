@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "Haccoo - Dijital Çözümler & Yazılım Projeleri",
-    "description": "Haccoo - Dijital çözümler ve yazılım projeleri geliştiren teknoloji firması. Waqt ve Dreamlio gibi yenilikçi projelerimizle dijital dönüşümde yanınızdayız.",
+    "title": "HACCOO - Dijital Çözümler & Yazılım Projeleri",
+    "description": "HACCOO - Dijital çözümler ve yazılım projeleri geliştiren teknoloji firması. Waqt ve Dreamlio gibi yenilikçi projelerimizle dijital dönüşümde yanınızdayız.",
     "keywords": "haccoo, yazılım, teknoloji, dijital çözümler, web geliştirme, mobil uygulama, waqt, dreamlio, hakan balcılar, ilker balcılar"
   },
   "header": {
@@ -19,7 +19,7 @@
       "part1": "Dijital Dünyada",
       "highlight": "Yeni Bir Başlangıç"
     },
-    "subtitle": "Yenilikçi teknoloji çözümleriyle geleceği şekillendiriyoruz. Haccoo olarak, hayallerinizi gerçeğe dönüştürmek için buradayız.",
+    "subtitle": "Yenilikçi teknoloji çözümleriyle geleceği şekillendiriyoruz. HACCOO olarak, hayallerinizi gerçeğe dönüştürmek için buradayız.",
     "cta": {
       "primary": "Projelerimizi Keşfet",
       "secondary": "İletişime Geç"
@@ -43,7 +43,7 @@
       "description": "Namaz vakitleri ve zaman yönetimi uygulaması. Flutter ile geliştirilmiş, iOS ve Android platformlarında kullanıcılara günlük ibadet vakitlerini takip etme, hatırlatmalar ve kıble yönü gibi özellikler sunuyor."
     },
     "haccoo": {
-      "name": "Haccoo",
+      "name": "HACCOO",
       "description": "Firma web sitesi. Next.js ve Tailwind CSS ile modern tasarım prensipleri ve performans odaklı yaklaşımla geliştirilmiş kurumsal web platformu. Çoklu dil desteği ve dark mode özelliklerine sahip."
     },
     "dreamlio": {
@@ -54,15 +54,21 @@
   "team": {
     "title": "Takımımız",
     "subtitle": "Teknoloji ve inovasyon tutkusuyla dolu bir ekip olarak, her projede mükemmelliği hedefliyoruz.",
+    "social": {
+      "github": "GitHub",
+      "linkedin": "LinkedIn",
+      "website": "Web Sitesi",
+      "email": "E-posta"
+    },
     "members": {
       "hakan": {
         "name": "Hakan Berk Balcılar",
-        "role": "Co-Founder & Mobile Developer",
+        "role": "Kurucu Ortak & Mobil Geliştirici",
         "bio": "Flutter ve Kotlin ile mobil uygulama geliştirme uzmanı. End-to-end çözümler sunuyor; backend'den mobil'e tüm katmanlarda proje geliştirebiliyor. .NET Core, RESTful API ve veritabanı mimarisi konularında deneyimli."
       },
       "ilker": {
         "name": "İlker Balcılar",
-        "role": "Co-Founder & Full-Stack Developer",
+        "role": "Kurucu Ortak & Full-Stack Geliştirici",
         "bio": "Full-stack geliştirici; Node.js, Hono, React ve Next.js ile modern web uygulamaları geliştiriyor. API tasarımı, veritabanı optimizasyonu ve sunucu altyapısı konularında uzman. Clean code ve performans odaklı çözümler üretiyor."
       }
     }
@@ -70,6 +76,8 @@
   "contact": {
     "title": "İletişim",
     "subtitle": "Projelerimiz ve iş birliği fırsatları hakkında bilgi almak için bize ulaşabilirsiniz.",
+    "email": "E-posta",
+    "instagram": "Instagram",
     "location": "Konum",
     "locationValue": "İstanbul, Türkiye",
     "personalSites": "Kişisel Siteler"

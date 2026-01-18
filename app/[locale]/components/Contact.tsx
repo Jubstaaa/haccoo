@@ -1,10 +1,10 @@
-import * as React from "react";
-import { useTranslations } from "next-intl";
+import { getTranslations, getLocale } from "next-intl/server";
 import { FaInstagram } from "react-icons/fa";
 import { HiOutlineMail, HiOutlineLocationMarker } from "react-icons/hi";
 
-export function Contact() {
-  const t = useTranslations("contact");
+export async function Contact() {
+  const locale = await getLocale();
+  const t = await getTranslations({ locale, namespace: "contact" });
 
   return (
     <section id="contact" className="py-24 px-6">
@@ -29,7 +29,7 @@ export function Contact() {
             <div className="w-16 h-16 rounded-lg bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center mb-4">
               <HiOutlineMail className="w-8 h-8 text-white" />
             </div>
-            <div className="font-medium mb-1">Email</div>
+            <div className="font-medium mb-1">{t("email")}</div>
             <div className="text-sm text-muted-foreground group-hover:text-primary transition-colors">
               info@haccoo.dev
             </div>
@@ -56,7 +56,7 @@ export function Contact() {
             <div className="w-16 h-16 rounded-lg bg-gradient-to-br from-pink-500 to-indigo-500 flex items-center justify-center mb-4">
               <FaInstagram className="w-8 h-8 text-white" />
             </div>
-            <div className="font-medium mb-1">Instagram</div>
+            <div className="font-medium mb-1">{t("instagram")}</div>
             <div className="text-sm text-muted-foreground group-hover:text-primary transition-colors">
               @haccoo.dev
             </div>

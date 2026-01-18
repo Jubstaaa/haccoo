@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "Haccoo - Digital Solutions & Software Projects",
-    "description": "Haccoo - A technology company developing digital solutions and software projects. We're with you in digital transformation with our innovative projects like Waqt and Dreamlio.",
+    "title": "HACCOO - Digital Solutions & Software Projects",
+    "description": "HACCOO - A technology company developing digital solutions and software projects. We're with you in digital transformation with our innovative projects like Waqt and Dreamlio.",
     "keywords": "haccoo, software, technology, digital solutions, web development, mobile app, waqt, dreamlio, hakan balcilar, ilker balcilar"
   },
   "header": {
@@ -19,7 +19,7 @@
       "part1": "A New Beginning in the",
       "highlight": "Digital World"
     },
-    "subtitle": "We are shaping the future with innovative technology solutions. As Haccoo, we are here to turn your dreams into reality.",
+    "subtitle": "We are shaping the future with innovative technology solutions. As HACCOO, we are here to turn your dreams into reality.",
     "cta": {
       "primary": "Explore Our Projects",
       "secondary": "Get in Touch"
@@ -43,7 +43,7 @@
       "description": "Prayer times and time management app. Developed with Flutter, it offers features like daily prayer time tracking, reminders and qibla direction on iOS and Android platforms."
     },
     "haccoo": {
-      "name": "Haccoo",
+      "name": "HACCOO",
       "description": "Company website. A corporate web platform developed with modern design principles and performance-focused approach using Next.js and Tailwind CSS. Features multi-language support and dark mode."
     },
     "dreamlio": {
@@ -54,6 +54,12 @@
   "team": {
     "title": "Our Team",
     "subtitle": "As a team full of passion for technology and innovation, we aim for excellence in every project.",
+    "social": {
+      "github": "GitHub",
+      "linkedin": "LinkedIn",
+      "website": "Website",
+      "email": "Email"
+    },
     "members": {
       "hakan": {
         "name": "Hakan Berk Balcılar",
@@ -70,6 +76,8 @@
   "contact": {
     "title": "Contact",
     "subtitle": "You can reach us for information about our projects and collaboration opportunities.",
+    "email": "Email",
+    "instagram": "Instagram",
     "location": "Location",
     "locationValue": "Istanbul, Turkey",
     "personalSites": "Personal Websites"

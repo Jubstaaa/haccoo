@@ -12,8 +12,6 @@ export function LocaleSwitcher() {
   const locale = useLocale();
   const pathname = usePathname();
 
-  console.log(locale)
-
   return (
     <div className="flex items-center gap-1">
       {languages.map((lang) => (

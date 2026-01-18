@@ -18,7 +18,7 @@ const geistMono = Geist_Mono({
 });
 
 const siteUrl = "https://haccoo.dev";
-const siteName = "Haccoo";
+const siteName = "HACCOO";
 
 export const dynamic = "force-static";
 
@@ -56,8 +56,8 @@ export async function generateMetadata({
       { name: "Hakan Berk Balcılar", url: "https://hakanberkbalcilar-com.vercel.app" },
       { name: "İlker Balcılar", url: "https://ilkerbalcilar.com" },
     ],
-    creator: "Haccoo",
-    publisher: "Haccoo",
+    creator: "HACCOO",
+    publisher: "HACCOO",
     robots: {
       index: true,
       follow: true,
@@ -97,11 +97,6 @@ export async function generateMetadata({
       images: [`${siteUrl}/og-image.png`],
       creator: "@haccoodev",
     },
-    icons: {
-      icon: "/icon.svg",
-      apple: "/apple-touch-icon.png",
-    },
-    manifest: "/manifest.json",
   };
 }
 
@@ -122,9 +117,8 @@ export default async function LocaleLayout({
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: "Haccoo",
+    name: "HACCOO",
     url: siteUrl,
-    logo: `${siteUrl}/icon.svg`,
     description: t("description"),
     founders: [
       {

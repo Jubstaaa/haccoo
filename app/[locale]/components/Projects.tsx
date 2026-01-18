@@ -1,5 +1,4 @@
-import * as React from "react";
-import { useTranslations } from "next-intl";
+import { getTranslations, getLocale } from "next-intl/server";
 import { HiChevronRight } from "react-icons/hi";
 
 interface Project {
@@ -38,8 +37,9 @@ const projects: Project[] = [
   },
 ];
 
-export function Projects() {
-  const t = useTranslations("projects");
+export async function Projects() {
+  const locale = await getLocale();
+  const t = await getTranslations({ locale, namespace: "projects" });
 
   return (
     <section id="projects" className="py-24 px-6">

@@ -1,10 +1,9 @@
-"use client";
+import { getTranslations, getLocale } from "next-intl/server";
 
-import * as React from "react";
-import { useTranslations } from "next-intl";
+export async function Hero() {
+  const locale = await getLocale();
+  const t = await getTranslations({ locale, namespace: "hero" });
 
-export function Hero() {
-  const t = useTranslations("hero");
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
       <div className="absolute inset-0 bg-gradient-to-br from-background via-background to-[hsl(var(--brand-primary)_/_0.05)]" />

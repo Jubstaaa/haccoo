@@ -1,6 +1,5 @@
-import * as React from "react";
 import Image from "next/image";
-import { useTranslations } from "next-intl";
+import { getTranslations, getLocale } from "next-intl/server";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { HiOutlineGlobeAlt, HiOutlineMail } from "react-icons/hi";
 
@@ -41,8 +40,9 @@ const team: TeamMember[] = [
   },
 ];
 
-export function Team() {
-  const t = useTranslations("team");
+export async function Team() {
+  const locale = await getLocale();
+  const t = await getTranslations({ locale, namespace: "team" });
 
   return (
     <section id="team" className="py-24 px-6 bg-secondary/30">
@@ -115,7 +115,7 @@ export function Team() {
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-10 h-10 rounded-lg bg-secondary hover:bg-primary/10 flex items-center justify-center transition-colors group/social"
-                    title="GitHub"
+                    title={t("social.github")}
                   >
                     <FaGithub className="w-5 h-5 text-muted-foreground group-hover/social:text-primary transition-colors" />
                   </a>
@@ -124,7 +124,7 @@ export function Team() {
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-10 h-10 rounded-lg bg-secondary hover:bg-primary/10 flex items-center justify-center transition-colors group/social"
-                    title="LinkedIn"
+                    title={t("social.linkedin")}
                   >
                     <FaLinkedin className="w-5 h-5 text-muted-foreground group-hover/social:text-primary transition-colors" />
                   </a>
@@ -134,7 +134,7 @@ export function Team() {
                       target="_blank"
                       rel="noopener noreferrer"
                       className="w-10 h-10 rounded-lg bg-secondary hover:bg-primary/10 flex items-center justify-center transition-colors group/social"
-                      title="Website"
+                      title={t("social.website")}
                     >
                       <HiOutlineGlobeAlt className="w-5 h-5 text-muted-foreground group-hover/social:text-primary transition-colors" />
                     </a>
@@ -142,7 +142,7 @@ export function Team() {
                   <a
                     href={`mailto:${member.email}`}
                     className="w-10 h-10 rounded-lg bg-secondary hover:bg-primary/10 flex items-center justify-center transition-colors group/social"
-                    title="Email"
+                    title={t("social.email")}
                   >
                     <HiOutlineMail className="w-5 h-5 text-muted-foreground group-hover/social:text-primary transition-colors" />
                   </a>

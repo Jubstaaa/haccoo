@@ -42,7 +42,7 @@ export function Header() {
         <div className="flex items-center justify-between relative">
           <Link href="/" className="text-2xl font-bold">
             <span className="bg-gradient-to-r from-[hsl(var(--brand-primary))] to-[hsl(var(--brand-secondary))] bg-clip-text text-transparent">
-              Haccoo
+              HACCOO
             </span>
           </Link>
 

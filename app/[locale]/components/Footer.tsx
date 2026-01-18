@@ -1,12 +1,12 @@
-import * as React from "react";
 import Link from "next/link";
-import { useTranslations } from "next-intl";
+import { getTranslations, getLocale } from "next-intl/server";
 import { FaInstagram } from "react-icons/fa";
 
-export function Footer() {
+export async function Footer() {
   const currentYear = new Date().getFullYear();
-  const t = useTranslations("footer");
-  const tContact = useTranslations("contact");
+  const locale = await getLocale();
+  const t = await getTranslations({ locale, namespace: "footer" });
+  const tContact = await getTranslations({ locale, namespace: "contact" });
 
   return (
     <footer className="border-t border-border bg-secondary/20">
@@ -16,7 +16,7 @@ export function Footer() {
           <div className="md:col-span-2">
             <Link href="/" className="text-2xl font-bold inline-block mb-4">
               <span className="bg-gradient-to-r from-[hsl(var(--brand-primary))] to-[hsl(var(--brand-secondary))] bg-clip-text text-transparent">
-                Haccoo
+                HACCOO
               </span>
             </Link>
             <p className="text-sm text-muted-foreground max-w-md">
@@ -90,7 +90,7 @@ export function Footer() {
         {/* Bottom */}
         <div className="pt-8 border-t border-border text-center">
           <p className="text-sm text-muted-foreground">
-            © {currentYear} Haccoo. {t("rights")}
+            © {currentYear} HACCOO. {t("rights")}
           </p>
         </div>
       </div>
