@@ -1,0 +1,9 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Allow: /
+
+# Disallow admin pages (if any in future)
+Disallow: /api/
+
+# Sitemap
+Sitemap: https://haccoo.dev/sitemap.xml

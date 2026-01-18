@@ -1,0 +1,87 @@
+{
+  "metadata": {
+    "title": "Haccoo - Digital Solutions & Software Projects",
+    "description": "Haccoo - A technology company developing digital solutions and software projects. We're with you in digital transformation with our innovative projects like Waqt and Dreamlio.",
+    "keywords": "haccoo, software, technology, digital solutions, web development, mobile app, waqt, dreamlio, hakan balcilar, ilker balcilar"
+  },
+  "header": {
+    "nav": {
+      "home": "Home",
+      "projects": "Projects",
+      "team": "Team",
+      "contact": "Contact",
+      "cta": "Get in Touch"
+    }
+  },
+  "hero": {
+    "badge": "Coming Soon",
+    "title": {
+      "part1": "A New Beginning in the",
+      "highlight": "Digital World"
+    },
+    "subtitle": "We are shaping the future with innovative technology solutions. As Haccoo, we are here to turn your dreams into reality.",
+    "cta": {
+      "primary": "Explore Our Projects",
+      "secondary": "Get in Touch"
+    },
+    "stats": {
+      "projects": "Active Projects",
+      "satisfaction": "Client Satisfaction",
+      "creativity": "Infinite Creativity"
+    }
+  },
+  "projects": {
+    "title": "Our Projects",
+    "subtitle": "We make a difference in the digital world with our projects that we have realized and are working on.",
+    "status": {
+      "active": "Active",
+      "development": "In Development",
+      "planned": "Planned"
+    },
+    "waqt": {
+      "name": "Waqt",
+      "description": "Prayer times and time management app. Developed with Flutter, it offers features like daily prayer time tracking, reminders and qibla direction on iOS and Android platforms."
+    },
+    "haccoo": {
+      "name": "Haccoo",
+      "description": "Company website. A corporate web platform developed with modern design principles and performance-focused approach using Next.js and Tailwind CSS. Features multi-language support and dark mode."
+    },
+    "dreamlio": {
+      "name": "Dreamlio",
+      "description": "Dream journal and analysis platform. An innovative app that allows users to record, categorize and analyze their dreams over time. Being developed with AI-powered dream interpretation feature."
+    }
+  },
+  "team": {
+    "title": "Our Team",
+    "subtitle": "As a team full of passion for technology and innovation, we aim for excellence in every project.",
+    "members": {
+      "hakan": {
+        "name": "Hakan Berk Balcılar",
+        "role": "Co-Founder & Mobile Developer",
+        "bio": "Mobile app development expert with Flutter and Kotlin. Provides end-to-end solutions; can develop projects at all layers from backend to mobile. Experienced in .NET Core, RESTful API and database architecture."
+      },
+      "ilker": {
+        "name": "İlker Balcılar",
+        "role": "Co-Founder & Full-Stack Developer",
+        "bio": "Full-stack developer; builds modern web applications with Node.js, Hono, React and Next.js. Expert in API design, database optimization and server infrastructure. Produces clean code and performance-focused solutions."
+      }
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "You can reach us for information about our projects and collaboration opportunities.",
+    "location": "Location",
+    "locationValue": "Istanbul, Turkey",
+    "personalSites": "Personal Websites"
+  },
+  "footer": {
+    "description": "A technology company developing digital solutions and software projects. We're with you in digital transformation with our innovative projects like Waqt and Dreamlio.",
+    "quickLinks": "Quick Links",
+    "rights": "All rights reserved.",
+    "links": {
+      "projects": "Projects",
+      "team": "Team",
+      "contact": "Contact"
+    }
+  }
+}

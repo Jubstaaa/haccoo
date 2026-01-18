@@ -1,0 +1,87 @@
+{
+  "metadata": {
+    "title": "Haccoo - Dijital Çözümler & Yazılım Projeleri",
+    "description": "Haccoo - Dijital çözümler ve yazılım projeleri geliştiren teknoloji firması. Waqt ve Dreamlio gibi yenilikçi projelerimizle dijital dönüşümde yanınızdayız.",
+    "keywords": "haccoo, yazılım, teknoloji, dijital çözümler, web geliştirme, mobil uygulama, waqt, dreamlio, hakan balcılar, ilker balcılar"
+  },
+  "header": {
+    "nav": {
+      "home": "Ana Sayfa",
+      "projects": "Projeler",
+      "team": "Ekip",
+      "contact": "İletişim",
+      "cta": "İletişime Geç"
+    }
+  },
+  "hero": {
+    "badge": "Yakında",
+    "title": {
+      "part1": "Dijital Dünyada",
+      "highlight": "Yeni Bir Başlangıç"
+    },
+    "subtitle": "Yenilikçi teknoloji çözümleriyle geleceği şekillendiriyoruz. Haccoo olarak, hayallerinizi gerçeğe dönüştürmek için buradayız.",
+    "cta": {
+      "primary": "Projelerimizi Keşfet",
+      "secondary": "İletişime Geç"
+    },
+    "stats": {
+      "projects": "Aktif Proje",
+      "satisfaction": "Müşteri Memnuniyeti",
+      "creativity": "Sınırsız Yaratıcılık"
+    }
+  },
+  "projects": {
+    "title": "Projelerimiz",
+    "subtitle": "Hayata geçirdiğimiz ve üzerinde çalıştığımız projelerle dijital dünyada fark yaratıyoruz.",
+    "status": {
+      "active": "Aktif",
+      "development": "Geliştirme Aşamasında",
+      "planned": "Planlanıyor"
+    },
+    "waqt": {
+      "name": "Waqt",
+      "description": "Namaz vakitleri ve zaman yönetimi uygulaması. Flutter ile geliştirilmiş, iOS ve Android platformlarında kullanıcılara günlük ibadet vakitlerini takip etme, hatırlatmalar ve kıble yönü gibi özellikler sunuyor."
+    },
+    "haccoo": {
+      "name": "Haccoo",
+      "description": "Firma web sitesi. Next.js ve Tailwind CSS ile modern tasarım prensipleri ve performans odaklı yaklaşımla geliştirilmiş kurumsal web platformu. Çoklu dil desteği ve dark mode özelliklerine sahip."
+    },
+    "dreamlio": {
+      "name": "Dreamlio",
+      "description": "Rüya günlüğü ve analiz platformu. Kullanıcıların rüyalarını kaydetmesine, kategorize etmesine ve zaman içinde analiz etmesine olanak tanıyan yenilikçi bir uygulama. AI destekli rüya yorumlama özelliği ile geliştiriliyor."
+    }
+  },
+  "team": {
+    "title": "Takımımız",
+    "subtitle": "Teknoloji ve inovasyon tutkusuyla dolu bir ekip olarak, her projede mükemmelliği hedefliyoruz.",
+    "members": {
+      "hakan": {
+        "name": "Hakan Berk Balcılar",
+        "role": "Co-Founder & Mobile Developer",
+        "bio": "Flutter ve Kotlin ile mobil uygulama geliştirme uzmanı. End-to-end çözümler sunuyor; backend'den mobil'e tüm katmanlarda proje geliştirebiliyor. .NET Core, RESTful API ve veritabanı mimarisi konularında deneyimli."
+      },
+      "ilker": {
+        "name": "İlker Balcılar",
+        "role": "Co-Founder & Full-Stack Developer",
+        "bio": "Full-stack geliştirici; Node.js, Hono, React ve Next.js ile modern web uygulamaları geliştiriyor. API tasarımı, veritabanı optimizasyonu ve sunucu altyapısı konularında uzman. Clean code ve performans odaklı çözümler üretiyor."
+      }
+    }
+  },
+  "contact": {
+    "title": "İletişim",
+    "subtitle": "Projelerimiz ve iş birliği fırsatları hakkında bilgi almak için bize ulaşabilirsiniz.",
+    "location": "Konum",
+    "locationValue": "İstanbul, Türkiye",
+    "personalSites": "Kişisel Siteler"
+  },
+  "footer": {
+    "description": "Dijital çözümler ve yazılım projeleri geliştiren teknoloji firması. Waqt ve Dreamlio gibi yenilikçi projelerimizle dijital dönüşümde yanınızdayız.",
+    "quickLinks": "Hızlı Bağlantılar",
+    "rights": "Tüm hakları saklıdır.",
+    "links": {
+      "projects": "Projeler",
+      "team": "Takım",
+      "contact": "İletişim"
+    }
+  }
+}
