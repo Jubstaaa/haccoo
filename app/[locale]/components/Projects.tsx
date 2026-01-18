@@ -84,8 +84,8 @@ export function Projects() {
                   <span
                     className={`text-xs font-semibold px-3 py-1 rounded-full ${
                       project.statusKey === "active"
-                        ? "bg-emerald-500/20 text-emerald-400"
-                        : "bg-amber-500/20 text-amber-400"
+                        ? "bg-emerald-600/30 text-emerald-300"
+                        : "bg-amber-600/30 text-amber-300"
                     }`}
                   >
                     {t(`status.${project.statusKey}`)}

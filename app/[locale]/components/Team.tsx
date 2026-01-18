@@ -77,8 +77,9 @@ export function Team() {
                     alt={t(`members.${member.key}.name`)}
                     width={80}
                     height={80}
-                    className="rounded-full object-cover ring-2 ring-border"
-                    unoptimized
+                    sizes="80px"
+                    className="w-20 h-20 rounded-full object-cover ring-2 ring-border"
+                    priority={member.id === 1}
                   />
                 </div>
 
