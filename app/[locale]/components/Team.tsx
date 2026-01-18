@@ -1,4 +1,5 @@
 import * as React from "react";
+import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { HiOutlineGlobeAlt, HiOutlineMail } from "react-icons/hi";
@@ -61,7 +62,7 @@ export function Team() {
           {team.map((member) => (
             <div
               key={member.id}
-              className="group relative p-8 rounded-2xl bg-card border border-border hover:border-[hsl(var(--brand-primary)_/_0.5)] transition-all duration-300 hover:shadow-xl hover:shadow-[hsl(var(--brand-primary)_/_0.1)]"
+              className="group relative p-8 rounded-2xl bg-card border border-border hover:border-primary/50 transition-all duration-300 hover:shadow-xl hover:shadow-primary/10"
             >
               {/* Gradient background */}
               <div
@@ -71,10 +72,13 @@ export function Team() {
               <div className="relative">
                 {/* Avatar */}
                 <div className="mb-6">
-                  <img
+                  <Image
                     src={member.avatar}
                     alt={t(`members.${member.key}.name`)}
-                    className="w-20 h-20 rounded-full object-cover ring-2 ring-border"
+                    width={80}
+                    height={80}
+                    className="rounded-full object-cover ring-2 ring-border"
+                    unoptimized
                   />
                 </div>
 
@@ -82,7 +86,7 @@ export function Team() {
                 <h3 className="text-2xl font-bold mb-2">
                   {t(`members.${member.key}.name`)}
                 </h3>
-                <p className="text-sm font-medium text-[hsl(var(--brand-primary))] mb-4">
+                <p className="text-sm font-semibold text-primary mb-4">
                   {t(`members.${member.key}.role`)}
                 </p>
 
@@ -109,37 +113,37 @@ export function Team() {
                     href={member.github}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-10 h-10 rounded-lg bg-secondary hover:bg-[hsl(var(--brand-primary)_/_0.1)] flex items-center justify-center transition-colors group/social"
+                    className="w-10 h-10 rounded-lg bg-secondary hover:bg-primary/10 flex items-center justify-center transition-colors group/social"
                     title="GitHub"
                   >
-                    <FaGithub className="w-5 h-5 text-muted-foreground group-hover/social:text-[hsl(var(--brand-primary))] transition-colors" />
+                    <FaGithub className="w-5 h-5 text-muted-foreground group-hover/social:text-primary transition-colors" />
                   </a>
                   <a
                     href={member.linkedin}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-10 h-10 rounded-lg bg-secondary hover:bg-[hsl(var(--brand-primary)_/_0.1)] flex items-center justify-center transition-colors group/social"
+                    className="w-10 h-10 rounded-lg bg-secondary hover:bg-primary/10 flex items-center justify-center transition-colors group/social"
                     title="LinkedIn"
                   >
-                    <FaLinkedin className="w-5 h-5 text-muted-foreground group-hover/social:text-[hsl(var(--brand-primary))] transition-colors" />
+                    <FaLinkedin className="w-5 h-5 text-muted-foreground group-hover/social:text-primary transition-colors" />
                   </a>
                   {member.website && (
                     <a
                       href={member.website}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="w-10 h-10 rounded-lg bg-secondary hover:bg-[hsl(var(--brand-primary)_/_0.1)] flex items-center justify-center transition-colors group/social"
+                      className="w-10 h-10 rounded-lg bg-secondary hover:bg-primary/10 flex items-center justify-center transition-colors group/social"
                       title="Website"
                     >
-                      <HiOutlineGlobeAlt className="w-5 h-5 text-muted-foreground group-hover/social:text-[hsl(var(--brand-primary))] transition-colors" />
+                      <HiOutlineGlobeAlt className="w-5 h-5 text-muted-foreground group-hover/social:text-primary transition-colors" />
                     </a>
                   )}
                   <a
                     href={`mailto:${member.email}`}
-                    className="w-10 h-10 rounded-lg bg-secondary hover:bg-[hsl(var(--brand-primary)_/_0.1)] flex items-center justify-center transition-colors group/social"
+                    className="w-10 h-10 rounded-lg bg-secondary hover:bg-primary/10 flex items-center justify-center transition-colors group/social"
                     title="Email"
                   >
-                    <HiOutlineMail className="w-5 h-5 text-muted-foreground group-hover/social:text-[hsl(var(--brand-primary))] transition-colors" />
+                    <HiOutlineMail className="w-5 h-5 text-muted-foreground group-hover/social:text-primary transition-colors" />
                   </a>
                 </div>
               </div>

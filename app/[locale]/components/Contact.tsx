@@ -26,18 +26,18 @@ export function Contact() {
             href="mailto:info@haccoo.dev"
             className="flex flex-col items-center text-center p-6 rounded-xl hover:bg-secondary/50 transition-colors group"
           >
-            <div className="w-16 h-16 rounded-lg bg-gradient-to-br from-[hsl(var(--brand-primary))] to-[hsl(var(--brand-secondary))] flex items-center justify-center mb-4">
+            <div className="w-16 h-16 rounded-lg bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center mb-4">
               <HiOutlineMail className="w-8 h-8 text-white" />
             </div>
             <div className="font-medium mb-1">Email</div>
-            <div className="text-sm text-muted-foreground group-hover:text-[hsl(var(--brand-primary))] transition-colors">
+            <div className="text-sm text-muted-foreground group-hover:text-primary transition-colors">
               info@haccoo.dev
             </div>
           </a>
 
           {/* Location */}
           <div className="flex flex-col items-center text-center p-6 rounded-xl">
-            <div className="w-16 h-16 rounded-lg bg-gradient-to-br from-[hsl(var(--brand-secondary))] to-[hsl(var(--brand-accent))] flex items-center justify-center mb-4">
+            <div className="w-16 h-16 rounded-lg bg-gradient-to-br from-purple-600 to-pink-500 flex items-center justify-center mb-4">
               <HiOutlineLocationMarker className="w-8 h-8 text-white" />
             </div>
             <div className="font-medium mb-1">{t("location")}</div>
@@ -53,11 +53,11 @@ export function Contact() {
             rel="noopener noreferrer"
             className="flex flex-col items-center text-center p-6 rounded-xl hover:bg-secondary/50 transition-colors group"
           >
-            <div className="w-16 h-16 rounded-lg bg-gradient-to-br from-[hsl(var(--brand-accent))] to-[hsl(var(--brand-primary))] flex items-center justify-center mb-4">
+            <div className="w-16 h-16 rounded-lg bg-gradient-to-br from-pink-500 to-indigo-500 flex items-center justify-center mb-4">
               <FaInstagram className="w-8 h-8 text-white" />
             </div>
             <div className="font-medium mb-1">Instagram</div>
-            <div className="text-sm text-muted-foreground group-hover:text-[hsl(var(--brand-primary))] transition-colors">
+            <div className="text-sm text-muted-foreground group-hover:text-primary transition-colors">
               @haccoo.dev
             </div>
           </a>

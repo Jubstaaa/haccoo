@@ -69,7 +69,7 @@ export function Projects() {
                 } : {})}
                 className={`group relative p-6 rounded-2xl bg-card border border-border transition-all duration-300 ${
                   project.link
-                    ? "hover:border-[hsl(var(--brand-primary)_/_0.5)] hover:shadow-xl hover:shadow-[hsl(var(--brand-primary)_/_0.1)] hover:-translate-y-1 cursor-pointer"
+                    ? "hover:border-primary/50 hover:shadow-xl hover:shadow-primary/10 hover:-translate-y-1 cursor-pointer"
                     : "cursor-default"
                 }`}
               >
@@ -82,10 +82,10 @@ export function Projects() {
                 {/* Status badge */}
                 <div className="flex items-center justify-between mb-4">
                   <span
-                    className={`text-xs font-medium px-3 py-1 rounded-full ${
+                    className={`text-xs font-semibold px-3 py-1 rounded-full ${
                       project.statusKey === "active"
-                        ? "bg-[hsl(var(--brand-accent)_/_0.1)] text-[hsl(var(--brand-accent))]"
-                        : "bg-[hsl(var(--brand-secondary)_/_0.1)] text-[hsl(var(--brand-secondary))]"
+                        ? "bg-emerald-500/20 text-emerald-400"
+                        : "bg-amber-500/20 text-amber-400"
                     }`}
                   >
                     {t(`status.${project.statusKey}`)}
@@ -93,7 +93,7 @@ export function Projects() {
                 </div>
 
                 {/* Project name */}
-                <h3 className="text-2xl font-bold mb-3 group-hover:text-[hsl(var(--brand-primary))] transition-colors">
+                <h3 className="text-2xl font-bold mb-3 group-hover:text-primary transition-colors">
                   {t(`${project.key}.name`)}
                 </h3>
 
@@ -117,7 +117,7 @@ export function Projects() {
                 {/* Arrow icon */}
                 {project.link && (
                   <div className="mt-4 flex items-center justify-end">
-                    <HiChevronRight className="w-5 h-5 text-muted-foreground group-hover:text-[hsl(var(--brand-primary))] group-hover:translate-x-1 transition-all" />
+                    <HiChevronRight className="w-5 h-5 text-muted-foreground group-hover:text-primary group-hover:translate-x-1 transition-all" />
                   </div>
                 )}
               </div>

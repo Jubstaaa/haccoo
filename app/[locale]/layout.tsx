@@ -34,9 +34,14 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "metadata" });
 
+  // Default locale (en) için prefix yok, diğerleri için var
+  const isDefaultLocale = locale === routing.defaultLocale;
+  const canonicalUrl = isDefaultLocale ? siteUrl : `${siteUrl}/${locale}`;
+
   const alternateLanguages: Record<string, string> = {};
   routing.locales.forEach((loc) => {
-    alternateLanguages[loc] = `${siteUrl}/${loc}`;
+    const isDefault = loc === routing.defaultLocale;
+    alternateLanguages[loc] = isDefault ? siteUrl : `${siteUrl}/${loc}`;
   });
 
   return {
@@ -65,14 +70,14 @@ export async function generateMetadata({
       },
     },
     alternates: {
-      canonical: `${siteUrl}/${locale}`,
+      canonical: canonicalUrl,
       languages: alternateLanguages,
     },
     openGraph: {
       type: "website",
       locale: locale === "tr" ? "tr_TR" : "en_US",
       alternateLocale: locale === "tr" ? "en_US" : "tr_TR",
-      url: `${siteUrl}/${locale}`,
+      url: canonicalUrl,
       siteName,
       title: t("title"),
       description: t("description"),
