@@ -11,9 +11,14 @@ import { useTheme } from "next-themes";
 
 export function Header() {
   const [isScrolled, setIsScrolled] = React.useState(false);
-  const { theme } = useTheme();
+  const [isMounted, setIsMounted] = React.useState(false);
+  const { resolvedTheme } = useTheme();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = React.useState(false);
   const t = useTranslations("header.nav");
+
+  React.useEffect(() => {
+    setIsMounted(true);
+  }, []);
 
   React.useEffect(() => {
     const handleScroll = () => {
@@ -43,8 +48,15 @@ export function Header() {
     >
       <nav className="container mx-auto px-6 py-4">
         <div className="flex items-center justify-between relative">
-          <Link href="/" className="text-2xl font-bold">
-           <Image src={theme === "dark" ? "/logo_dark.webp" : "/logo_light.webp"} alt="HACCOO" width={100} height={100} />
+          <Link href="/" className="flex items-center">
+            <Image
+              src={isMounted && resolvedTheme === "dark" ? "/logo_dark.webp" : "/logo_light.webp"}
+              alt="HACCOO"
+              width={120}
+              height={20}
+              className="h-5 w-auto"
+              priority
+            />
           </Link>
 
           {/* Desktop Navigation */}

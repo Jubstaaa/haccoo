@@ -5,12 +5,18 @@ import { useTranslations } from "next-intl";
 import { FaInstagram } from "react-icons/fa";
 import { useTheme } from "next-themes";
 import Image from "next/image";
+import * as React from "react";
 
 export function Footer() {
-  const { theme } = useTheme();
+  const [isMounted, setIsMounted] = React.useState(false);
+  const { resolvedTheme } = useTheme();
   const currentYear = new Date().getFullYear();
   const t = useTranslations("footer");
   const tContact = useTranslations("contact");
+
+  React.useEffect(() => {
+    setIsMounted(true);
+  }, []);
 
   return (
     <footer className="border-t border-border bg-secondary/20">
@@ -18,8 +24,14 @@ export function Footer() {
         <div className="grid md:grid-cols-4 gap-8 mb-8">
           {/* Brand */}
           <div className="md:col-span-2">
-            <Link href="/" className="text-2xl font-bold inline-block mb-4">
-              <Image src={theme === "dark" ? "/logo_dark.webp" : "/logo_light.webp"} alt="HACCOO" width={100} height={100} />
+            <Link href="/" className="inline-block mb-4">
+              <Image
+                src={isMounted && resolvedTheme === "dark" ? "/logo_dark.webp" : "/logo_light.webp"}
+                alt="HACCOO"
+                width={120}
+                height={20}
+                className="h-5 w-auto"
+              />
             </Link>
             <p className="text-sm text-muted-foreground max-w-md">
               {t("description")}
