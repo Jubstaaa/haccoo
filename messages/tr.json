@@ -63,12 +63,12 @@
     "members": {
       "hakan": {
         "name": "Hakan Berk Balcılar",
-        "role": "Kurucu Ortak & Mobil Geliştirici",
+        "role": "Kurucu Ortak & Yazılım Mühendisi",
         "bio": "Flutter ve Kotlin ile mobil uygulama geliştirme uzmanı. End-to-end çözümler sunuyor; backend'den mobil'e tüm katmanlarda proje geliştirebiliyor. .NET Core, RESTful API ve veritabanı mimarisi konularında deneyimli."
       },
       "ilker": {
         "name": "İlker Balcılar",
-        "role": "Kurucu Ortak & Full-Stack Geliştirici",
+        "role": "Kurucu Ortak & Yazılım Geliştirici",
         "bio": "Full-stack geliştirici; Node.js, Hono, React ve Next.js ile modern web uygulamaları geliştiriyor. API tasarımı, veritabanı optimizasyonu ve sunucu altyapısı konularında uzman. Clean code ve performans odaklı çözümler üretiyor."
       }
     }

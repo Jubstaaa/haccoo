@@ -63,12 +63,12 @@
     "members": {
       "hakan": {
         "name": "Hakan Berk Balcılar",
-        "role": "Co-Founder & Mobile Developer",
+        "role": "Co-Founder & Software Engineer",
         "bio": "Mobile app development expert with Flutter and Kotlin. Provides end-to-end solutions; can develop projects at all layers from backend to mobile. Experienced in .NET Core, RESTful API and database architecture."
       },
       "ilker": {
         "name": "İlker Balcılar",
-        "role": "Co-Founder & Full-Stack Developer",
+        "role": "Co-Founder & Software Developer",
         "bio": "Full-stack developer; builds modern web applications with Node.js, Hono, React and Next.js. Expert in API design, database optimization and server infrastructure. Produces clean code and performance-focused solutions."
       }
     }
