@@ -1,12 +1,16 @@
-import Link from "next/link";
-import { getTranslations, getLocale } from "next-intl/server";
-import { FaInstagram } from "react-icons/fa";
+"use client";
 
-export async function Footer() {
+import Link from "next/link";
+import { useTranslations } from "next-intl";
+import { FaInstagram } from "react-icons/fa";
+import { useTheme } from "next-themes";
+import Image from "next/image";
+
+export function Footer() {
+  const { theme } = useTheme();
   const currentYear = new Date().getFullYear();
-  const locale = await getLocale();
-  const t = await getTranslations({ locale, namespace: "footer" });
-  const tContact = await getTranslations({ locale, namespace: "contact" });
+  const t = useTranslations("footer");
+  const tContact = useTranslations("contact");
 
   return (
     <footer className="border-t border-border bg-secondary/20">
@@ -15,9 +19,7 @@ export async function Footer() {
           {/* Brand */}
           <div className="md:col-span-2">
             <Link href="/" className="text-2xl font-bold inline-block mb-4">
-              <span className="bg-gradient-to-r from-[hsl(var(--brand-primary))] to-[hsl(var(--brand-secondary))] bg-clip-text text-transparent">
-                HACCOO
-              </span>
+              <Image src={theme === "dark" ? "/logo_dark.webp" : "/logo_light.webp"} alt="HACCOO" width={100} height={100} />
             </Link>
             <p className="text-sm text-muted-foreground max-w-md">
               {t("description")}
