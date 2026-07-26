@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import { GoogleAnalytics } from "@next/third-parties/google";
 import { NextIntlClientProvider } from "next-intl";
 import { getTranslations, getMessages, setRequestLocale } from "next-intl/server";
 import { Providers } from "./components/Providers";
@@ -34,14 +33,13 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "metadata" });
 
-  // Default locale (en) için prefix yok, diğerleri için var
-  const isDefaultLocale = locale === routing.defaultLocale;
-  const canonicalUrl = isDefaultLocale ? siteUrl : `${siteUrl}/${locale}`;
+  const canonicalUrl = `${siteUrl}/${locale}`;
 
-  const alternateLanguages: Record<string, string> = {};
+  const alternateLanguages: Record<string, string> = {
+    "x-default": `${siteUrl}/${routing.defaultLocale}`,
+  };
   routing.locales.forEach((loc) => {
-    const isDefault = loc === routing.defaultLocale;
-    alternateLanguages[loc] = isDefault ? siteUrl : `${siteUrl}/${loc}`;
+    alternateLanguages[loc] = `${siteUrl}/${loc}`;
   });
 
   return {
@@ -165,10 +163,7 @@ export default async function LocaleLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         <NextIntlClientProvider locale={locale} messages={messages}>
-          <Providers>
-            {children}
-            <GoogleAnalytics gaId="G-K38YCV38KM" />
-          </Providers>
+          <Providers>{children}</Providers>
         </NextIntlClientProvider>
       </body>
     </html>
