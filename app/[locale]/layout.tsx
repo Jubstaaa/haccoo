@@ -129,7 +129,7 @@ export default async function LocaleLayout({
         "@type": "Person",
         name: "İlker Balcılar",
         url: "https://ilkerbalcilar.com",
-        jobTitle: "Co-Founder & Full-Stack Developer",
+        jobTitle: "Co-Founder & Software Engineer",
       },
     ],
     contactPoint: {
