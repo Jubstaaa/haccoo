@@ -1,6 +1,7 @@
 "use client";
 
 import * as React from "react";
+import { useIsMounted } from "./use-is-mounted";
 import { Link } from "@/i18n/navigation";
 import { useTranslations } from "next-intl";
 import { LocaleSwitcher } from "./LocaleSwitcher";
@@ -11,14 +12,10 @@ import { useTheme } from "next-themes";
 
 export function Header() {
   const [isScrolled, setIsScrolled] = React.useState(false);
-  const [isMounted, setIsMounted] = React.useState(false);
+  const isMounted = useIsMounted();
   const { resolvedTheme } = useTheme();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = React.useState(false);
   const t = useTranslations("header.nav");
-
-  React.useEffect(() => {
-    setIsMounted(true);
-  }, []);
 
   React.useEffect(() => {
     const handleScroll = () => {

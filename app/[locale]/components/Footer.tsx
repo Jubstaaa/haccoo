@@ -6,17 +6,14 @@ import { FaInstagram } from "react-icons/fa";
 import { useTheme } from "next-themes";
 import Image from "next/image";
 import * as React from "react";
+import { useIsMounted } from "./use-is-mounted";
 
 export function Footer() {
-  const [isMounted, setIsMounted] = React.useState(false);
+  const isMounted = useIsMounted();
   const { resolvedTheme } = useTheme();
   const currentYear = new Date().getFullYear();
   const t = useTranslations("footer");
   const tContact = useTranslations("contact");
-
-  React.useEffect(() => {
-    setIsMounted(true);
-  }, []);
 
   return (
     <footer className="border-t border-border bg-secondary/20">
