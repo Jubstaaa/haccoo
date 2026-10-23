@@ -58,24 +58,24 @@ export function Header() {
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center gap-8 absolute left-1/2 -translate-x-1/2">
-            <a
-              href="#projects"
+            <Link
+              href="/#projects"
               className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
             >
               {t("projects")}
-            </a>
-            <a
-              href="#team"
+            </Link>
+            <Link
+              href="/#team"
               className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
             >
               {t("team")}
-            </a>
-            <a
-              href="#contact"
+            </Link>
+            <Link
+              href="/#contact"
               className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
             >
               {t("contact")}
-            </a>
+            </Link>
           </div>
 
           <div className="flex items-center gap-3">
@@ -101,27 +101,27 @@ export function Header() {
         {isMobileMenuOpen && (
           <div className="md:hidden mt-4 pb-4 border-t border-border pt-4">
             <div className="flex flex-col gap-4">
-              <a
-                href="#projects"
+              <Link
+                href="/#projects"
                 onClick={handleLinkClick}
                 className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors py-2"
               >
                 {t("projects")}
-              </a>
-              <a
-                href="#team"
+              </Link>
+              <Link
+                href="/#team"
                 onClick={handleLinkClick}
                 className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors py-2"
               >
                 {t("team")}
-              </a>
-              <a
-                href="#contact"
+              </Link>
+              <Link
+                href="/#contact"
                 onClick={handleLinkClick}
                 className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors py-2"
               >
                 {t("contact")}
-              </a>
+              </Link>
             </div>
           </div>
         )}
