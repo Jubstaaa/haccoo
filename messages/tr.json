@@ -49,6 +49,10 @@
     "dreamlio": {
       "name": "Dreamlio",
       "description": "Rüya günlüğü ve analiz platformu. Kullanıcıların rüyalarını kaydetmesine, kategorize etmesine ve zaman içinde analiz etmesine olanak tanıyan yenilikçi bir uygulama. AI destekli rüya yorumlama özelliği ile geliştiriliyor."
+    },
+    "medievalAge": {
+      "name": "Medieval Age",
+      "description": "Orta Çağ kıtası Varneth'te geçen, hikâye odaklı bir ticaret ve krallık yönetimi oyunu. On yedi kasaba arasında ticaret yap, ordu kur, evlen ve bir hanedan kur; el boyaması el yazması tarzında 1.100'den fazla elle yazılmış hikâyeyle."
     }
   },
   "team": {

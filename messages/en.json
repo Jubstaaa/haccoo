@@ -49,6 +49,10 @@
     "dreamlio": {
       "name": "Dreamlio",
       "description": "Dream journal and analysis platform. An innovative app that allows users to record, categorize and analyze their dreams over time. Being developed with AI-powered dream interpretation feature."
+    },
+    "medievalAge": {
+      "name": "Medieval Age",
+      "description": "A story-rich trading and kingdom-management game set on the medieval continent of Varneth. Trade between seventeen towns, raise an army, marry and found a dynasty, through over 1,100 hand-written stories in a hand-painted manuscript style."
     }
   },
   "team": {

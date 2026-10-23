@@ -35,6 +35,14 @@ const projects: Project[] = [
     gradient: "from-purple-500 to-pink-500",
     link: null,
   },
+  {
+    id: 4,
+    key: "medievalAge",
+    tags: ["Mobile", "Game", "Strategy", "RPG"],
+    statusKey: "development",
+    gradient: "from-amber-500 to-orange-600",
+    link: null,
+  },
 ];
 
 export async function Projects() {
