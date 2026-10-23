@@ -89,7 +89,122 @@
     "links": {
       "projects": "Projeler",
       "team": "Takım",
-      "contact": "İletişim"
+      "contact": "İletişim",
+      "privacy": "Gizlilik Politikası"
     }
+  },
+  "privacy": {
+    "metadata": {
+      "title": "Gizlilik Politikası",
+      "description": "HACCOO mobil uygulamalarının bilgilerinizi nasıl topladığı, kullandığı ve koruduğu."
+    },
+    "title": "Gizlilik Politikası",
+    "effective": "Yürürlük tarihi: 23 Ekim 2026",
+    "intro": "Bu gizlilik politikası, HACCOO'nun (\"biz\") yayımladığı ve bu sayfaya bağlantı veren mobil uygulamalar (her biri \"Uygulama\") için geçerlidir. Uygulamalar ücretsiz olarak sunulur, bazıları reklamlarla desteklenir ve \"olduğu gibi\" sağlanır. Kendi gizlilik politikası olan uygulamalarda o politika geçerlidir.",
+    "sections": [
+      {
+        "title": "Topladığımız bilgiler",
+        "paragraphs": [
+          "Bir Uygulamayı indirip kullandığınızda Uygulama şu gibi bilgileri otomatik olarak toplayabilir:"
+        ],
+        "items": [
+          "Cihazınızın İnternet Protokolü (IP) adresi",
+          "Uygulamada ziyaret ettiğiniz ekranlar, ziyaret tarihi ve saati ile bu ekranlarda geçirdiğiniz süre",
+          "Uygulamada geçirdiğiniz süre",
+          "Cihazınızın işletim sistemi"
+        ]
+      },
+      {
+        "title": "Konum",
+        "paragraphs": [
+          "Bazı Uygulamalar, özelliklerini sunmak için cihazınızın yaklaşık konumunu kullanır; örneğin bulunduğunuz yere göre vakitleri veya içerikleri göstermek için. Uygulama konumunuza erişmeden önce izninizi ister ve konum erişimini istediğiniz zaman cihaz ayarlarından kapatabilirsiniz. Uygulamalar arka planda kesin konumunuzu toplamaz.",
+          "Konum kullanan bir Uygulama bu bilgiyi şu amaçlarla kullanabilir:"
+        ],
+        "items": [
+          "Konuma dayalı özellikler: kişiselleştirilmiş içerik, ilgili öneriler ve bulunduğunuz yere bağlı diğer özellikler.",
+          "Analiz ve iyileştirme: toplu ve anonimleştirilmiş konum verileri, kullanımı anlamamıza, eğilimleri görmemize ve Uygulamayı iyileştirmemize yardımcı olur.",
+          "Üçüncü taraf hizmetler: Uygulamayı iyileştirmemize yardımcı olan harici hizmetlerle zaman zaman anonimleştirilmiş konum verisi paylaşabiliriz."
+        ]
+      },
+      {
+        "title": "Sizin verdiğiniz bilgiler",
+        "paragraphs": [
+          "Bazı Uygulamalar hesap oluşturmanıza veya bizimle iletişime geçmenize izin verir. Bu durumda e-posta adresiniz, adınız, soyadınız ve şifreniz gibi kişisel bilgilerinizi isteyebiliriz. Bu bilgileri saklar ve bu politikada anlatıldığı şekilde kullanırız; buna size önemli bilgileri, zorunlu bildirimleri ve izin verilen durumlarda Uygulama ile ilgili güncellemeleri göndermek de dahildir."
+        ]
+      },
+      {
+        "title": "Üçüncü taraf hizmetler",
+        "paragraphs": [
+          "Uygulamaları iyileştirmek için harici hizmetlerle yalnızca toplu ve anonimleştirilmiş veriler zaman zaman paylaşılır. Uygulamaya göre, kendi gizlilik politikaları olan şu üçüncü taraf hizmetler kullanılabilir:"
+        ],
+        "links": [
+          {
+            "label": "Google Play Hizmetleri",
+            "href": "https://policies.google.com/privacy"
+          },
+          {
+            "label": "AdMob",
+            "href": "https://support.google.com/admob/answer/6128543"
+          },
+          {
+            "label": "Mapbox",
+            "href": "https://www.mapbox.com/legal/privacy"
+          }
+        ]
+      },
+      {
+        "title": "Bilgilerin açıklanması",
+        "paragraphs": [
+          "Sizin verdiğiniz ve otomatik olarak toplanan bilgileri şu durumlarda açıklayabiliriz:"
+        ],
+        "items": [
+          "yasaların gerektirdiği hallerde, örneğin bir mahkeme celbine veya benzeri bir yasal sürece uymak için;",
+          "haklarımızı korumak, sizin veya başkalarının güvenliğini sağlamak, dolandırıcılığı araştırmak ya da bir resmî talebe yanıt vermek için açıklamanın gerekli olduğuna iyi niyetle inandığımızda;",
+          "bizim adımıza çalışan, bilgileri kendi amaçları için kullanmayan ve bu politikadaki kurallara uymayı kabul etmiş güvenilir hizmet sağlayıcılarla."
+        ]
+      },
+      {
+        "title": "Vazgeçme hakkı",
+        "paragraphs": [
+          "Bir Uygulamayı cihazınızın veya uygulama mağazasının standart kaldırma yöntemiyle silerek o Uygulamanın tüm bilgi toplamasını durdurabilirsiniz."
+        ]
+      },
+      {
+        "title": "Saklama ve silme",
+        "paragraphs": [
+          "Sizin verdiğiniz bilgileri Uygulamayı kullandığınız süre boyunca ve sonrasında makul bir süre saklarız. Silinmesini istiyorsanız info@haccoo.dev adresine e-posta gönderin; makul bir süre içinde yanıt veririz."
+        ]
+      },
+      {
+        "title": "Çocuklar",
+        "paragraphs": [
+          "Uygulamalar 13 yaşın altındaki çocuklara yönelik değildir ve onlardan bilerek kişisel bilgi toplamayız. 13 yaşın altındaki bir çocuğun kişisel bilgi paylaştığını öğrenirsek bu bilgiyi sunucularımızdan hemen sileriz. Ebeveyn veya vasiyseniz ve çocuğunuzun bize kişisel bilgi verdiğini biliyorsanız lütfen info@haccoo.dev adresinden bize ulaşın."
+        ]
+      },
+      {
+        "title": "Güvenlik",
+        "paragraphs": [
+          "Bilgilerinizin gizliliğini önemsiyor, işlediğimiz ve sakladığımız bilgileri korumak için fiziksel, elektronik ve idari önlemler alıyoruz."
+        ]
+      },
+      {
+        "title": "Değişiklikler",
+        "paragraphs": [
+          "Bu politikayı zaman zaman güncelleyebiliriz. Değişiklikleri bu sayfayı güncelleyerek duyururuz, bu yüzden sayfayı düzenli olarak gözden geçirmenizi öneririz. Bir değişiklikten sonra Uygulamayı kullanmaya devam etmeniz, güncel politikayı kabul ettiğiniz anlamına gelir."
+        ]
+      },
+      {
+        "title": "Onayınız",
+        "paragraphs": [
+          "Bir Uygulamayı kullanarak bilgilerinizin bu politikada ve politikanın güncel halinde anlatıldığı şekilde işlenmesine onay vermiş olursunuz."
+        ]
+      },
+      {
+        "title": "Bize ulaşın",
+        "paragraphs": [
+          "Uygulamalarımızdaki gizlilikle veya bu uygulamalarla ilgili sorularınız için info@haccoo.dev adresinden bize e-posta gönderebilirsiniz."
+        ]
+      }
+    ]
   }
 }

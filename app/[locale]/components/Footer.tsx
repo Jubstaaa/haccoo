@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { useTranslations } from "next-intl";
 import { FaInstagram } from "react-icons/fa";
 import { useTheme } from "next-themes";
@@ -41,7 +41,7 @@ export function Footer() {
             <ul className="space-y-2">
               <li>
                 <Link
-                  href="#projects"
+                  href="/#projects"
                   className="text-sm text-muted-foreground hover:text-foreground transition-colors"
                 >
                   {t("links.projects")}
@@ -49,7 +49,7 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  href="#team"
+                  href="/#team"
                   className="text-sm text-muted-foreground hover:text-foreground transition-colors"
                 >
                   {t("links.team")}
@@ -57,10 +57,18 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  href="#contact"
+                  href="/#contact"
                   className="text-sm text-muted-foreground hover:text-foreground transition-colors"
                 >
                   {t("links.contact")}
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/privacy"
+                  className="text-sm text-muted-foreground hover:text-foreground transition-colors"
+                >
+                  {t("links.privacy")}
                 </Link>
               </li>
             </ul>

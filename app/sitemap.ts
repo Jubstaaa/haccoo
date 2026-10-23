@@ -7,10 +7,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const siteUrl = "https://haccoo.dev";
   const lastModified = new Date();
 
-  return routing.locales.map((locale) => ({
-    url: `${siteUrl}/${locale}/`,
-    lastModified,
-    changeFrequency: "weekly" as const,
-    priority: locale === routing.defaultLocale ? 1 : 0.9,
-  }));
+  return routing.locales.flatMap((locale) => [
+    {
+      url: `${siteUrl}/${locale}/`,
+      lastModified,
+      changeFrequency: "weekly" as const,
+      priority: locale === routing.defaultLocale ? 1 : 0.9,
+    },
+    {
+      url: `${siteUrl}/${locale}/privacy/`,
+      lastModified,
+      changeFrequency: "yearly" as const,
+      priority: 0.3,
+    },
+  ]);
 }
