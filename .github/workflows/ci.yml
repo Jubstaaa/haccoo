@@ -1,0 +1,39 @@
+name: CI
+
+on:
+    push:
+        branches: [main]
+    pull_request:
+        branches: [main]
+    workflow_dispatch:
+
+concurrency:
+    group: ci-${{ github.ref }}
+    cancel-in-progress: true
+
+jobs:
+    build:
+        runs-on: ubuntu-latest
+        steps:
+            - uses: actions/checkout@v7
+            - uses: oven-sh/setup-bun@v2
+              with:
+                  bun-version: latest
+
+            # --ignore-scripts because husky/sharp postinstalls are not needed to
+            # produce a static export and only slow the job down.
+            - run: bun install --frozen-lockfile --ignore-scripts
+            # `output: "export"` means this writes plain files to out/ — there is
+            # no server to run and nothing to containerise.
+            - run: bun run build
+            - run: bunx tsc -p worker/tsconfig.json
+
+            # Guards before a deploy: an empty or half-written export would
+            # otherwise replace the live site. There is no out/index.html because
+            # every locale is prefixed, so /en/ is the real entry point.
+            - name: Sanity-check the export
+              run: |
+                  test -s out/en/index.html
+                  test -s out/tr/index.html
+                  test "$(find out -type f | wc -l)" -ge 10
+                  grep -q 'HACCOO' out/en/index.html
