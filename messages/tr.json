@@ -94,7 +94,8 @@
       "projects": "Projeler",
       "team": "Takım",
       "contact": "İletişim",
-      "privacy": "Gizlilik Politikası"
+      "privacy": "Gizlilik Politikası",
+      "terms": "Kullanım Koşulları"
     }
   },
   "privacy": {
@@ -207,6 +208,109 @@
         "title": "Bize ulaşın",
         "paragraphs": [
           "Uygulamalarımızdaki gizlilikle veya bu uygulamalarla ilgili sorularınız için info@haccoo.dev adresinden bize e-posta gönderebilirsiniz."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "metadata": {
+      "title": "Kullanım Koşulları",
+      "description": "HACCOO mobil uygulamalarının son kullanıcı lisans sözleşmesi ve kullanım koşulları."
+    },
+    "title": "Son Kullanıcı Lisans Sözleşmesi ve Kullanım Koşulları",
+    "effective": "Son güncelleme: 5 Kasım 2026",
+    "intro": "Bu Son Kullanıcı Lisans Sözleşmesi (\"Sözleşme\"), sizinle HACCOO (Hakan Berk Balcılar tarafından temsil edilir) arasında bağlayıcı bir hukuki sözleşmedir. HACCOO'nun yayımladığı, bu sayfaya bağlantı veren ve Apple App Store veya Google Play Store üzerinden sunulan mobil uygulamaların (her biri \"Uygulama\") kullanımını düzenler. Kendi koşulları olan uygulamalarda o koşullar geçerlidir. Bir Uygulamayı yükleyerek veya kullanarak bu Sözleşmeyle bağlı olmayı kabul edersiniz.",
+    "sections": [
+      {
+        "title": "1. Kabul ve taraflar",
+        "paragraphs": [
+          "Bu Sözleşme Apple Inc. (\"Apple\") veya Google LLC (\"Google\") ile değil, yalnızca sizinle HACCOO arasında yapılmıştır. Uygulamadan ve içeriğinden Apple veya Google değil, yalnızca HACCOO sorumludur."
+        ]
+      },
+      {
+        "title": "2. Lisansın kapsamı",
+        "paragraphs": [
+          "HACCOO size, Uygulamayı sahip olduğunuz veya kontrol ettiğiniz mobil cihazlarda kişisel ve ticari olmayan amaçlarla kullanmanız için sınırlı, münhasır olmayan, devredilemez ve geri alınabilir bir lisans verir.",
+          "iOS kullanıcıları için: bu lisans, Apple Medya Hizmetleri Hüküm ve Koşulları'ndaki Kullanım Kuralları'na tabidir. Uygulamaya, satın alan kişiyle Aile Paylaşımı veya toplu satın alma yoluyla ilişkilendirilmiş diğer hesaplar da erişebilir ve kullanabilir.",
+          "Android kullanıcıları için: bu lisans Google Play Hizmet Şartları'na tabidir."
+        ]
+      },
+      {
+        "title": "3. Abonelikler ve ödemeler",
+        "paragraphs": [
+          "Bir Uygulamanın bazı özellikleri abonelik usulüyle ücretlendirilebilir."
+        ],
+        "items": [
+          "Faturalandırma: ödeme, satın alma onaylandığında Apple Hesabınızdan veya Google Play Hesabınızdan tahsil edilir.",
+          "Otomatik yenileme: otomatik yenileme mevcut dönemin bitiminden en az 24 saat önce kapatılmadıkça aboneliğiniz otomatik olarak yenilenir.",
+          "Yönetim: satın aldıktan sonra ilgili mağazadaki hesap ayarlarınızdan aboneliğinizi yönetebilir ve otomatik yenilemeyi kapatabilirsiniz.",
+          "Fiyat değişiklikleri: fiyatları istediğimiz zaman değiştirme hakkımız saklıdır."
+        ]
+      },
+      {
+        "title": "4. Ömür boyu erişim (tek seferlik satın alma)",
+        "paragraphs": [
+          "\"Ömür boyu\" planı satın alırsanız, satın alma anında mevcut olan premium özelliklere, Uygulama HACCOO tarafından sunulduğu ve desteklendiği sürece (\"Hizmet Ömrü\") erişim lisansı verilir."
+        ],
+        "items": [
+          "Ömür boyunun tanımı: \"Ömür boyu\", kullanıcının değil Uygulamanın çalışır durumda kaldığı süreyi ifade eder. Hizmetin süresiz olarak var olacağı anlamına gelmez.",
+          "Hizmetin sona ermesi: HACCOO, ticari veya teknik nedenlerle Uygulamayı ya da hizmeti istediği zaman değiştirebilir, askıya alabilir veya sonlandırabilir. Uygulamanın sonlandırılması halinde ömür boyu erişiminiz sona erer ve tek seferlik ücretin iadesine hak kazanmazsınız.",
+          "Gelecekteki özellikler: ömür boyu erişim, mevcut premium özellikleri ve HACCOO'nun takdirine bağlı olarak plana dahil etmeye karar verdiği gelecek güncellemeleri kapsar. Gelecekteki büyük özelliklere, önemli sürekli maliyeti olan bulut tabanlı hizmetlere veya ayrı ek ürünlere erişimi garanti etmez."
+        ]
+      },
+      {
+        "title": "5. Bakım ve destek",
+        "paragraphs": [
+          "Uygulamaya ilişkin bakım ve destek hizmetlerini sağlamaktan yalnızca HACCOO sorumludur. Apple ve Google'ın Uygulama için bakım ve destek hizmeti sağlama yükümlülüğü yoktur."
+        ]
+      },
+      {
+        "title": "6. Garanti",
+        "paragraphs": [
+          "Açık veya kanunen zımni ürün garantilerinden yalnızca HACCOO sorumludur.",
+          "iOS kullanıcıları için: Uygulama geçerli bir garantiye uymazsa Apple'a bildirebilirsiniz; Apple da Uygulamanın satın alma bedelini size iade eder. Yasaların izin verdiği azami ölçüde, Apple'ın Uygulamayla ilgili başka bir garanti yükümlülüğü yoktur."
+        ]
+      },
+      {
+        "title": "7. Ürün talepleri",
+        "paragraphs": [
+          "Siz ve HACCOO, Uygulamayla veya Uygulamaya sahip olmanız ya da onu kullanmanızla ilgili taleplerin Apple veya Google tarafından değil HACCOO tarafından ele alınacağını kabul edersiniz. Bunlara şunlar dahildir: (i) ürün sorumluluğu talepleri; (ii) Uygulamanın geçerli bir yasal veya düzenleyici gerekliliğe uymadığına dair talepler; ve (iii) tüketicinin korunması veya gizlilik mevzuatından doğan talepler."
+        ]
+      },
+      {
+        "title": "8. Fikri mülkiyet hakları",
+        "paragraphs": [
+          "Uygulamanın üçüncü bir tarafın fikri mülkiyet haklarını ihlal ettiğine dair bir talep olması halinde, talebin araştırılması, savunulması, uzlaşılması ve sonuçlandırılmasından Apple veya Google değil, yalnızca HACCOO sorumludur."
+        ]
+      },
+      {
+        "title": "9. Yasal uyumluluk",
+        "paragraphs": [
+          "(i) ABD Hükümeti ambargosuna tabi olan veya ABD Hükümeti tarafından \"terörü destekleyen\" ülke olarak belirlenmiş bir ülkede bulunmadığınızı ve (ii) ABD Hükümeti'nin yasaklı veya kısıtlı taraflar listelerinin hiçbirinde yer almadığınızı beyan ve taahhüt edersiniz."
+        ]
+      },
+      {
+        "title": "10. Üçüncü taraf koşulları",
+        "paragraphs": [
+          "Uygulamayı kullanırken geçerli üçüncü taraf sözleşme koşullarına uymanız gerekir (örneğin kablosuz veri hizmeti sözleşmenizi ihlal etmemelisiniz)."
+        ]
+      },
+      {
+        "title": "11. Üçüncü taraf lehtar",
+        "paragraphs": [
+          "iOS kullanıcıları için: Apple'ın ve Apple'ın bağlı şirketlerinin bu Sözleşmenin üçüncü taraf lehtarları olduğunu kabul edersiniz. Bu Sözleşmeyi kabul etmenizle birlikte Apple, üçüncü taraf lehtar olarak bu Sözleşmeyi size karşı uygulama hakkına sahip olur (ve bu hakkı kabul etmiş sayılır)."
+        ]
+      },
+      {
+        "title": "12. İletişim bilgileri",
+        "paragraphs": [
+          "Bir Uygulamayla ilgili soru, şikayet veya talepleriniz için bize ulaşın:"
+        ],
+        "items": [
+          "Geliştirici: HACCOO (Hakan Berk Balcılar)",
+          "Adres: İstanbul, Türkiye",
+          "E-posta: info@haccoo.dev",
+          "Web: https://haccoo.dev"
         ]
       }
     ]

@@ -71,6 +71,14 @@ export function Footer() {
                   {t("links.privacy")}
                 </Link>
               </li>
+              <li>
+                <Link
+                  href="/terms"
+                  className="text-sm text-muted-foreground hover:text-foreground transition-colors"
+                >
+                  {t("links.terms")}
+                </Link>
+              </li>
             </ul>
           </div>
 

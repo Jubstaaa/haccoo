@@ -14,11 +14,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly" as const,
       priority: locale === routing.defaultLocale ? 1 : 0.9,
     },
-    {
-      url: `${siteUrl}/${locale}/privacy/`,
+    ...["privacy", "terms"].map((page) => ({
+      url: `${siteUrl}/${locale}/${page}/`,
       lastModified,
       changeFrequency: "yearly" as const,
       priority: 0.3,
-    },
+    })),
   ]);
 }
