@@ -1,40 +1,42 @@
 {
-  "name": "haccoo",
-  "version": "0.1.0",
-  "private": true,
-  "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "eslint",
-    "deploy": "next build && bunx wrangler deploy"
-  },
-  "dependencies": {
-    "@next/third-parties": "^16.1.3",
-    "next": "16.4.3",
-    "next-intl": "^4.7.0",
-    "next-themes": "^0.4.6",
-    "react": "19.2.3",
-    "react-dom": "19.2.3",
-    "react-icons": "^5.5.0"
-  },
-  "devDependencies": {
-    "@tailwindcss/postcss": "^4",
-    "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "eslint": "^9",
-    "eslint-config-next": "16.4.3",
-    "tailwindcss": "^4",
-    "typescript": "^5",
-    "wrangler": "^4.152.0"
-  },
-  "ignoreScripts": [
-    "sharp",
-    "unrs-resolver"
-  ],
-  "trustedDependencies": [
-    "sharp",
-    "unrs-resolver"
-  ]
+    "name": "haccoo",
+    "version": "0.1.0",
+    "private": true,
+    "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start",
+        "lint": "eslint",
+        "deploy": "next build && bunx wrangler deploy"
+    },
+    "dependencies": {
+        "@next/third-parties": "^16.1.3",
+        "next": "16.4.6",
+        "next-intl": "^4.7.0",
+        "next-themes": "^0.4.6",
+        "react": "19.2.3",
+        "react-dom": "19.2.3",
+        "react-icons": "^5.5.0"
+    },
+    "devDependencies": {
+        "@jubstaaa/config": "github:Jubstaaa/configs#80d67f7e1374bd492a10ffdc5409d8ca51cdc723",
+        "@tailwindcss/postcss": "^4",
+        "@types/node": "^20",
+        "@types/react": "^19",
+        "@types/react-dom": "^19",
+        "eslint": "^9",
+        "eslint-config-next": "16.4.3",
+        "eslint-plugin-jsx-a11y": "^6.10.2",
+        "tailwindcss": "^4",
+        "typescript": "^5",
+        "wrangler": "^4.152.0"
+    },
+    "ignoreScripts": [
+        "sharp",
+        "unrs-resolver"
+    ],
+    "trustedDependencies": [
+        "sharp",
+        "unrs-resolver"
+    ]
 }

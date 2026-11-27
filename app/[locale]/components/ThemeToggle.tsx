@@ -1,31 +1,31 @@
-"use client";
+'use client'
 
-import * as React from "react";
-import { useIsMounted } from "./use-is-mounted";
-import { useTheme } from "next-themes";
-import { HiOutlineSun, HiOutlineMoon } from "react-icons/hi";
+import { useTheme } from 'next-themes'
+import * as React from 'react'
+import { HiOutlineMoon, HiOutlineSun } from 'react-icons/hi'
+
+import { useIsMounted } from './use-is-mounted'
 
 export function ThemeToggle() {
-  const { theme, setTheme } = useTheme();
-  const mounted = useIsMounted();
+    const { setTheme, theme } = useTheme()
+    const mounted = useIsMounted()
 
-  if (!mounted) {
+    if (!mounted) {
+        return <button className="p-2 rounded-lg bg-secondary/50 w-10 h-10" />
+    }
+
     return (
-      <button className="p-2 rounded-lg bg-secondary/50 w-10 h-10" />
-    );
-  }
-
-  return (
-    <button
-      onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
-      className="p-2 rounded-lg bg-secondary/50 hover:bg-secondary transition-colors"
-      aria-label="Toggle theme"
-    >
-      {theme === "dark" ? (
-        <HiOutlineSun className="w-5 h-5" />
-      ) : (
-        <HiOutlineMoon className="w-5 h-5" />
-      )}
-    </button>
-  );
+        <button
+            aria-label="Toggle theme"
+            className="p-2 rounded-lg bg-secondary/50 hover:bg-secondary transition-colors"
+            onClick={() => {
+                setTheme(theme === 'dark' ? 'light' : 'dark')
+            }}>
+            {theme === 'dark' ? (
+                <HiOutlineSun className="w-5 h-5" />
+            ) : (
+                <HiOutlineMoon className="w-5 h-5" />
+            )}
+        </button>
+    )
 }
