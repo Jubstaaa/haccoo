@@ -1,0 +1,18 @@
+name: Deploy
+
+on:
+    push:
+        branches: [main]
+    workflow_dispatch:
+
+permissions:
+    contents: read
+
+jobs:
+    deploy:
+        uses: Jubstaaa/deploy-actions/.github/workflows/cloudflare-deploy.yml@1664882ede71ddc6aca9cffdf9a7e46fce56d1dc
+        with:
+            verify: verify:export
+        secrets:
+            CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+            CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
