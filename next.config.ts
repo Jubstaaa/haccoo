@@ -1,18 +1,19 @@
-import type { NextConfig } from "next";
-import createNextIntlPlugin from "next-intl/plugin";
+import type { NextConfig } from 'next'
 
-const withNextIntl = createNextIntlPlugin("./i18n/request.ts");
+import createNextIntlPlugin from 'next-intl/plugin'
+
+const withNextIntl = createNextIntlPlugin('./i18n/request.ts')
 
 const nextConfig: NextConfig = {
-  output: "export",
-  trailingSlash: true,
-  poweredByHeader: false,
-  images: {
-    unoptimized: true,
-  },
-  experimental: {
-    optimizePackageImports: ["react-icons"],
-  },
-};
+    experimental: {
+        optimizePackageImports: ['react-icons'],
+    },
+    images: {
+        unoptimized: true,
+    },
+    output: 'export',
+    poweredByHeader: false,
+    trailingSlash: true,
+}
 
-export default withNextIntl(nextConfig);
+export default withNextIntl(nextConfig)

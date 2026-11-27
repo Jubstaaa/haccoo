@@ -1,126 +1,134 @@
-import type { Metadata } from "next";
-import { getTranslations, setRequestLocale } from "next-intl/server";
-import { Header } from "./Header";
-import { Footer } from "./Footer";
-import { routing } from "@/i18n/routing";
+import type { Metadata } from 'next'
 
-const siteUrl = "https://haccoo.dev";
-const email = "info@haccoo.dev";
+import { getTranslations, setRequestLocale } from 'next-intl/server'
 
-interface Section {
-  title: string;
-  paragraphs: string[];
-  items?: string[];
-  links?: { label: string; href: string }[];
-}
+import { routing } from '@/i18n/routing'
+
+import { Footer } from './Footer'
+import { Header } from './Header'
+
+const siteUrl = 'https://haccoo.dev'
+const email = 'info@haccoo.dev'
 
 interface LegalPageProps {
-  locale: string;
-  namespace: "privacy" | "terms";
+    locale: string
+    namespace: 'privacy' | 'terms'
+}
+
+interface Section {
+    items?: string[]
+    links?: { href: string; label: string }[]
+    paragraphs: string[]
+    title: string
 }
 
 export async function generateLegalMetadata({
-  locale,
-  namespace,
+    locale,
+    namespace,
 }: LegalPageProps): Promise<Metadata> {
-  const t = await getTranslations({ locale, namespace: `${namespace}.metadata` });
+    const t = await getTranslations({
+        locale,
+        namespace: `${namespace}.metadata`,
+    })
 
-  const languages: Record<string, string> = {
-    "x-default": `${siteUrl}/${routing.defaultLocale}/${namespace}/`,
-  };
-  routing.locales.forEach((loc) => {
-    languages[loc] = `${siteUrl}/${loc}/${namespace}/`;
-  });
+    const languages: Record<string, string> = {
+        'x-default': `${siteUrl}/${routing.defaultLocale}/${namespace}/`,
+    }
+    routing.locales.forEach(loc => {
+        languages[loc] = `${siteUrl}/${loc}/${namespace}/`
+    })
 
-  return {
-    title: t("title"),
-    description: t("description"),
-    alternates: {
-      canonical: `${siteUrl}/${locale}/${namespace}/`,
-      languages,
-    },
-  };
-}
-
-function withEmailLink(text: string) {
-  return text.split(email).flatMap((part, index) =>
-    index === 0
-      ? [part]
-      : [
-          <a
-            key={index}
-            href={`mailto:${email}`}
-            className="font-medium text-foreground underline underline-offset-4"
-          >
-            {email}
-          </a>,
-          part,
-        ]
-  );
+    return {
+        alternates: {
+            canonical: `${siteUrl}/${locale}/${namespace}/`,
+            languages,
+        },
+        description: t('description'),
+        title: t('title'),
+    }
 }
 
 export async function LegalPage({ locale, namespace }: LegalPageProps) {
-  setRequestLocale(locale);
+    // eslint-disable-next-line @typescript-eslint/no-deprecated -- next-intl points at next/root-params, which is a routing change and belongs in its own PR
+    setRequestLocale(locale)
 
-  const t = await getTranslations({ locale, namespace });
-  const sections = t.raw("sections") as Section[];
+    const t = await getTranslations({ locale, namespace })
+    const sections = t.raw('sections') as Section[]
 
-  return (
-    <>
-      <Header />
-      <main className="container mx-auto px-6 pt-32 pb-20">
-        <article className="mx-auto max-w-3xl">
-          <h1 className="text-3xl md:text-4xl font-bold tracking-tight mb-3">
-            {t("title")}
-          </h1>
-          <p className="text-sm text-muted-foreground mb-10">
-            {t("effective")}
-          </p>
-          <p className="text-muted-foreground leading-relaxed mb-10">
-            {t("intro")}
-          </p>
+    return (
+        <>
+            <Header />
+            <main className="container mx-auto px-6 pt-32 pb-20">
+                <article className="mx-auto max-w-3xl">
+                    <h1 className="text-3xl md:text-4xl font-bold tracking-tight mb-3">
+                        {t('title')}
+                    </h1>
+                    <p className="text-sm text-muted-foreground mb-10">
+                        {t('effective')}
+                    </p>
+                    <p className="text-muted-foreground leading-relaxed mb-10">
+                        {t('intro')}
+                    </p>
 
-          {sections.map((section) => (
-            <section key={section.title} className="mb-10">
-              <h2 className="text-xl font-semibold mb-3">{section.title}</h2>
-              {section.paragraphs.map((paragraph) => (
-                <p
-                  key={paragraph}
-                  className="text-muted-foreground leading-relaxed mb-3"
-                >
-                  {withEmailLink(paragraph)}
-                </p>
-              ))}
-              {section.items && (
-                <ul className="list-disc pl-6 space-y-2 text-muted-foreground">
-                  {section.items.map((item) => (
-                    <li key={item} className="leading-relaxed">
-                      {withEmailLink(item)}
-                    </li>
-                  ))}
-                </ul>
-              )}
-              {section.links && (
-                <ul className="list-disc pl-6 space-y-2 text-muted-foreground">
-                  {section.links.map((link) => (
-                    <li key={link.href}>
-                      <a
-                        href={link.href}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="font-medium text-foreground underline underline-offset-4"
-                      >
-                        {link.label}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              )}
-            </section>
-          ))}
-        </article>
-      </main>
-      <Footer />
-    </>
-  );
+                    {sections.map(section => (
+                        <section className="mb-10" key={section.title}>
+                            <h2 className="text-xl font-semibold mb-3">
+                                {section.title}
+                            </h2>
+                            {section.paragraphs.map(paragraph => (
+                                <p
+                                    className="text-muted-foreground leading-relaxed mb-3"
+                                    key={paragraph}>
+                                    {withEmailLink(paragraph)}
+                                </p>
+                            ))}
+                            {section.items && (
+                                <ul className="list-disc pl-6 space-y-2 text-muted-foreground">
+                                    {section.items.map(item => (
+                                        <li
+                                            className="leading-relaxed"
+                                            key={item}>
+                                            {withEmailLink(item)}
+                                        </li>
+                                    ))}
+                                </ul>
+                            )}
+                            {section.links && (
+                                <ul className="list-disc pl-6 space-y-2 text-muted-foreground">
+                                    {section.links.map(link => (
+                                        <li key={link.href}>
+                                            <a
+                                                className="font-medium text-foreground underline underline-offset-4"
+                                                href={link.href}
+                                                rel="noopener noreferrer"
+                                                target="_blank">
+                                                {link.label}
+                                            </a>
+                                        </li>
+                                    ))}
+                                </ul>
+                            )}
+                        </section>
+                    ))}
+                </article>
+            </main>
+            <Footer />
+        </>
+    )
+}
+
+function withEmailLink(text: string) {
+    return text.split(email).flatMap((part, index) =>
+        index === 0
+            ? [part]
+            : [
+                  <a
+                      className="font-medium text-foreground underline underline-offset-4"
+                      href={`mailto:${email}`}
+                      key={index}>
+                      {email}
+                  </a>,
+                  part,
+              ]
+    )
 }

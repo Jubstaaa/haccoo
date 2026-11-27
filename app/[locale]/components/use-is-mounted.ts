@@ -1,11 +1,11 @@
-import * as React from "react";
+import * as React from 'react'
 
-const subscribe = () => () => {};
+const subscribe = () => () => {}
 
 export function useIsMounted() {
-  return React.useSyncExternalStore(
-    subscribe,
-    () => true,
-    () => false
-  );
+    return React.useSyncExternalStore(
+        subscribe,
+        () => true,
+        () => false
+    )
 }

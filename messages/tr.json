@@ -1,318 +1,318 @@
 {
-  "metadata": {
-    "title": "HACCOO - Dijital Çözümler & Yazılım Projeleri",
-    "description": "HACCOO - Dijital çözümler ve yazılım projeleri geliştiren teknoloji firması. Waqt ve Dreamlio gibi yenilikçi projelerimizle dijital dönüşümde yanınızdayız.",
-    "keywords": "haccoo, yazılım, teknoloji, dijital çözümler, web geliştirme, mobil uygulama, waqt, dreamlio, hakan balcılar, ilker balcılar"
-  },
-  "header": {
-    "nav": {
-      "home": "Ana Sayfa",
-      "projects": "Projeler",
-      "team": "Ekip",
-      "contact": "İletişim",
-      "cta": "İletişime Geç"
-    }
-  },
-  "hero": {
-    "badge": "Yakında",
-    "title": {
-      "part1": "Dijital Dünyada",
-      "highlight": "Yeni Bir Başlangıç"
-    },
-    "subtitle": "Yenilikçi teknoloji çözümleriyle geleceği şekillendiriyoruz. HACCOO olarak, hayallerinizi gerçeğe dönüştürmek için buradayız.",
-    "cta": {
-      "primary": "Projelerimizi Keşfet",
-      "secondary": "İletişime Geç"
-    },
-    "stats": {
-      "projects": "Aktif Proje",
-      "satisfaction": "Müşteri Memnuniyeti",
-      "creativity": "Sınırsız Yaratıcılık"
-    }
-  },
-  "projects": {
-    "title": "Projelerimiz",
-    "subtitle": "Hayata geçirdiğimiz ve üzerinde çalıştığımız projelerle dijital dünyada fark yaratıyoruz.",
-    "status": {
-      "active": "Aktif",
-      "development": "Geliştirme Aşamasında",
-      "planned": "Planlanıyor"
-    },
-    "waqt": {
-      "name": "Waqt",
-      "description": "Namaz vakitleri ve zaman yönetimi uygulaması. Flutter ile geliştirilmiş, iOS ve Android platformlarında kullanıcılara günlük ibadet vakitlerini takip etme, hatırlatmalar ve kıble yönü gibi özellikler sunuyor."
-    },
-    "haccoo": {
-      "name": "HACCOO",
-      "description": "Firma web sitesi. Next.js ve Tailwind CSS ile modern tasarım prensipleri ve performans odaklı yaklaşımla geliştirilmiş kurumsal web platformu. Çoklu dil desteği ve dark mode özelliklerine sahip."
-    },
-    "dreamlio": {
-      "name": "Dreamlio",
-      "description": "Rüya günlüğü ve analiz platformu. Kullanıcıların rüyalarını kaydetmesine, kategorize etmesine ve zaman içinde analiz etmesine olanak tanıyan yenilikçi bir uygulama. AI destekli rüya yorumlama özelliği ile geliştiriliyor."
-    },
-    "medievalAge": {
-      "name": "Medieval Age",
-      "description": "Orta Çağ kıtası Varneth'te geçen, hikâye odaklı bir ticaret ve krallık yönetimi oyunu. On yedi kasaba arasında ticaret yap, ordu kur, evlen ve bir hanedan kur; el boyaması el yazması tarzında 1.100'den fazla elle yazılmış hikâyeyle."
-    }
-  },
-  "team": {
-    "title": "Takımımız",
-    "subtitle": "Teknoloji ve inovasyon tutkusuyla dolu bir ekip olarak, her projede mükemmelliği hedefliyoruz.",
-    "social": {
-      "github": "GitHub",
-      "linkedin": "LinkedIn",
-      "website": "Web Sitesi",
-      "email": "E-posta"
-    },
-    "members": {
-      "hakan": {
-        "name": "Hakan Berk Balcılar",
-        "role": "Kurucu Ortak & Baş Yazılım Geliştirici",
-        "bio": "Flutter ve Kotlin ile mobil uygulama geliştirme uzmanı. End-to-end çözümler sunuyor; backend'den mobil'e tüm katmanlarda proje geliştirebiliyor. .NET Core, RESTful API ve veritabanı mimarisi konularında deneyimli."
-      },
-      "ilker": {
-        "name": "İlker Balcılar",
-        "role": "Kurucu Ortak & Yazılım Mühendisi",
-        "bio": "Full-stack mühendis; Node.js, Hono, React ve Next.js ile modern web uygulamaları geliştiriyor. API tasarımı, veritabanı optimizasyonu ve sunucu altyapısı konularında uzman. Clean code ve performans odaklı çözümler üretiyor."
-      }
-    }
-  },
-  "contact": {
-    "title": "İletişim",
-    "subtitle": "Projelerimiz ve iş birliği fırsatları hakkında bilgi almak için bize ulaşabilirsiniz.",
-    "email": "E-posta",
-    "instagram": "Instagram",
-    "location": "Konum",
-    "locationValue": "İstanbul, Türkiye",
-    "personalSites": "Kişisel Siteler"
-  },
-  "footer": {
-    "description": "Dijital çözümler ve yazılım projeleri geliştiren teknoloji firması. Waqt ve Dreamlio gibi yenilikçi projelerimizle dijital dönüşümde yanınızdayız.",
-    "quickLinks": "Hızlı Bağlantılar",
-    "rights": "Tüm hakları saklıdır.",
-    "links": {
-      "projects": "Projeler",
-      "team": "Takım",
-      "contact": "İletişim",
-      "privacy": "Gizlilik Politikası",
-      "terms": "Kullanım Koşulları"
-    }
-  },
-  "privacy": {
     "metadata": {
-      "title": "Gizlilik Politikası",
-      "description": "HACCOO mobil uygulamalarının bilgilerinizi nasıl topladığı, kullandığı ve koruduğu."
+        "title": "HACCOO - Dijital Çözümler & Yazılım Projeleri",
+        "description": "HACCOO - Dijital çözümler ve yazılım projeleri geliştiren teknoloji firması. Waqt ve Dreamlio gibi yenilikçi projelerimizle dijital dönüşümde yanınızdayız.",
+        "keywords": "haccoo, yazılım, teknoloji, dijital çözümler, web geliştirme, mobil uygulama, waqt, dreamlio, hakan balcılar, ilker balcılar"
     },
-    "title": "Gizlilik Politikası",
-    "effective": "Yürürlük tarihi: 23 Ekim 2026",
-    "intro": "Bu gizlilik politikası, HACCOO'nun (\"biz\") yayımladığı ve bu sayfaya bağlantı veren mobil uygulamalar (her biri \"Uygulama\") için geçerlidir. Uygulamalar ücretsiz olarak sunulur, bazıları reklamlarla desteklenir ve \"olduğu gibi\" sağlanır. Kendi gizlilik politikası olan uygulamalarda o politika geçerlidir.",
-    "sections": [
-      {
-        "title": "Topladığımız bilgiler",
-        "paragraphs": [
-          "Bir Uygulamayı indirip kullandığınızda Uygulama şu gibi bilgileri otomatik olarak toplayabilir:"
-        ],
-        "items": [
-          "Cihazınızın İnternet Protokolü (IP) adresi",
-          "Uygulamada ziyaret ettiğiniz ekranlar, ziyaret tarihi ve saati ile bu ekranlarda geçirdiğiniz süre",
-          "Uygulamada geçirdiğiniz süre",
-          "Cihazınızın işletim sistemi"
-        ]
-      },
-      {
-        "title": "Konum",
-        "paragraphs": [
-          "Bazı Uygulamalar, özelliklerini sunmak için cihazınızın yaklaşık konumunu kullanır; örneğin bulunduğunuz yere göre vakitleri veya içerikleri göstermek için. Uygulama konumunuza erişmeden önce izninizi ister ve konum erişimini istediğiniz zaman cihaz ayarlarından kapatabilirsiniz. Uygulamalar arka planda kesin konumunuzu toplamaz.",
-          "Konum kullanan bir Uygulama bu bilgiyi şu amaçlarla kullanabilir:"
-        ],
-        "items": [
-          "Konuma dayalı özellikler: kişiselleştirilmiş içerik, ilgili öneriler ve bulunduğunuz yere bağlı diğer özellikler.",
-          "Analiz ve iyileştirme: toplu ve anonimleştirilmiş konum verileri, kullanımı anlamamıza, eğilimleri görmemize ve Uygulamayı iyileştirmemize yardımcı olur.",
-          "Üçüncü taraf hizmetler: Uygulamayı iyileştirmemize yardımcı olan harici hizmetlerle zaman zaman anonimleştirilmiş konum verisi paylaşabiliriz."
-        ]
-      },
-      {
-        "title": "Sizin verdiğiniz bilgiler",
-        "paragraphs": [
-          "Bazı Uygulamalar hesap oluşturmanıza veya bizimle iletişime geçmenize izin verir. Bu durumda e-posta adresiniz, adınız, soyadınız ve şifreniz gibi kişisel bilgilerinizi isteyebiliriz. Bu bilgileri saklar ve bu politikada anlatıldığı şekilde kullanırız; buna size önemli bilgileri, zorunlu bildirimleri ve izin verilen durumlarda Uygulama ile ilgili güncellemeleri göndermek de dahildir."
-        ]
-      },
-      {
-        "title": "Üçüncü taraf hizmetler",
-        "paragraphs": [
-          "Uygulamaları iyileştirmek için harici hizmetlerle yalnızca toplu ve anonimleştirilmiş veriler zaman zaman paylaşılır. Uygulamaya göre, kendi gizlilik politikaları olan şu üçüncü taraf hizmetler kullanılabilir:"
-        ],
-        "links": [
-          {
-            "label": "Google Play Hizmetleri",
-            "href": "https://policies.google.com/privacy"
-          },
-          {
-            "label": "AdMob",
-            "href": "https://support.google.com/admob/answer/6128543"
-          },
-          {
-            "label": "Mapbox",
-            "href": "https://www.mapbox.com/legal/privacy"
-          }
-        ]
-      },
-      {
-        "title": "Bilgilerin açıklanması",
-        "paragraphs": [
-          "Sizin verdiğiniz ve otomatik olarak toplanan bilgileri şu durumlarda açıklayabiliriz:"
-        ],
-        "items": [
-          "yasaların gerektirdiği hallerde, örneğin bir mahkeme celbine veya benzeri bir yasal sürece uymak için;",
-          "haklarımızı korumak, sizin veya başkalarının güvenliğini sağlamak, dolandırıcılığı araştırmak ya da bir resmî talebe yanıt vermek için açıklamanın gerekli olduğuna iyi niyetle inandığımızda;",
-          "bizim adımıza çalışan, bilgileri kendi amaçları için kullanmayan ve bu politikadaki kurallara uymayı kabul etmiş güvenilir hizmet sağlayıcılarla."
-        ]
-      },
-      {
-        "title": "Vazgeçme hakkı",
-        "paragraphs": [
-          "Bir Uygulamayı cihazınızın veya uygulama mağazasının standart kaldırma yöntemiyle silerek o Uygulamanın tüm bilgi toplamasını durdurabilirsiniz."
-        ]
-      },
-      {
-        "title": "Saklama ve silme",
-        "paragraphs": [
-          "Sizin verdiğiniz bilgileri Uygulamayı kullandığınız süre boyunca ve sonrasında makul bir süre saklarız. Silinmesini istiyorsanız info@haccoo.dev adresine e-posta gönderin; makul bir süre içinde yanıt veririz."
-        ]
-      },
-      {
-        "title": "Çocuklar",
-        "paragraphs": [
-          "Uygulamalar 13 yaşın altındaki çocuklara yönelik değildir ve onlardan bilerek kişisel bilgi toplamayız. 13 yaşın altındaki bir çocuğun kişisel bilgi paylaştığını öğrenirsek bu bilgiyi sunucularımızdan hemen sileriz. Ebeveyn veya vasiyseniz ve çocuğunuzun bize kişisel bilgi verdiğini biliyorsanız lütfen info@haccoo.dev adresinden bize ulaşın."
-        ]
-      },
-      {
-        "title": "Güvenlik",
-        "paragraphs": [
-          "Bilgilerinizin gizliliğini önemsiyor, işlediğimiz ve sakladığımız bilgileri korumak için fiziksel, elektronik ve idari önlemler alıyoruz."
-        ]
-      },
-      {
-        "title": "Değişiklikler",
-        "paragraphs": [
-          "Bu politikayı zaman zaman güncelleyebiliriz. Değişiklikleri bu sayfayı güncelleyerek duyururuz, bu yüzden sayfayı düzenli olarak gözden geçirmenizi öneririz. Bir değişiklikten sonra Uygulamayı kullanmaya devam etmeniz, güncel politikayı kabul ettiğiniz anlamına gelir."
-        ]
-      },
-      {
-        "title": "Onayınız",
-        "paragraphs": [
-          "Bir Uygulamayı kullanarak bilgilerinizin bu politikada ve politikanın güncel halinde anlatıldığı şekilde işlenmesine onay vermiş olursunuz."
-        ]
-      },
-      {
-        "title": "Bize ulaşın",
-        "paragraphs": [
-          "Uygulamalarımızdaki gizlilikle veya bu uygulamalarla ilgili sorularınız için info@haccoo.dev adresinden bize e-posta gönderebilirsiniz."
-        ]
-      }
-    ]
-  },
-  "terms": {
-    "metadata": {
-      "title": "Kullanım Koşulları",
-      "description": "HACCOO mobil uygulamalarının son kullanıcı lisans sözleşmesi ve kullanım koşulları."
+    "header": {
+        "nav": {
+            "home": "Ana Sayfa",
+            "projects": "Projeler",
+            "team": "Ekip",
+            "contact": "İletişim",
+            "cta": "İletişime Geç"
+        }
     },
-    "title": "Son Kullanıcı Lisans Sözleşmesi ve Kullanım Koşulları",
-    "effective": "Son güncelleme: 5 Kasım 2026",
-    "intro": "Bu Son Kullanıcı Lisans Sözleşmesi (\"Sözleşme\"), sizinle HACCOO (Hakan Berk Balcılar tarafından temsil edilir) arasında bağlayıcı bir hukuki sözleşmedir. HACCOO'nun yayımladığı, bu sayfaya bağlantı veren ve Apple App Store veya Google Play Store üzerinden sunulan mobil uygulamaların (her biri \"Uygulama\") kullanımını düzenler. Kendi koşulları olan uygulamalarda o koşullar geçerlidir. Bir Uygulamayı yükleyerek veya kullanarak bu Sözleşmeyle bağlı olmayı kabul edersiniz.",
-    "sections": [
-      {
-        "title": "1. Kabul ve taraflar",
-        "paragraphs": [
-          "Bu Sözleşme Apple Inc. (\"Apple\") veya Google LLC (\"Google\") ile değil, yalnızca sizinle HACCOO arasında yapılmıştır. Uygulamadan ve içeriğinden Apple veya Google değil, yalnızca HACCOO sorumludur."
+    "hero": {
+        "badge": "Yakında",
+        "title": {
+            "part1": "Dijital Dünyada",
+            "highlight": "Yeni Bir Başlangıç"
+        },
+        "subtitle": "Yenilikçi teknoloji çözümleriyle geleceği şekillendiriyoruz. HACCOO olarak, hayallerinizi gerçeğe dönüştürmek için buradayız.",
+        "cta": {
+            "primary": "Projelerimizi Keşfet",
+            "secondary": "İletişime Geç"
+        },
+        "stats": {
+            "projects": "Aktif Proje",
+            "satisfaction": "Müşteri Memnuniyeti",
+            "creativity": "Sınırsız Yaratıcılık"
+        }
+    },
+    "projects": {
+        "title": "Projelerimiz",
+        "subtitle": "Hayata geçirdiğimiz ve üzerinde çalıştığımız projelerle dijital dünyada fark yaratıyoruz.",
+        "status": {
+            "active": "Aktif",
+            "development": "Geliştirme Aşamasında",
+            "planned": "Planlanıyor"
+        },
+        "waqt": {
+            "name": "Waqt",
+            "description": "Namaz vakitleri ve zaman yönetimi uygulaması. Flutter ile geliştirilmiş, iOS ve Android platformlarında kullanıcılara günlük ibadet vakitlerini takip etme, hatırlatmalar ve kıble yönü gibi özellikler sunuyor."
+        },
+        "haccoo": {
+            "name": "HACCOO",
+            "description": "Firma web sitesi. Next.js ve Tailwind CSS ile modern tasarım prensipleri ve performans odaklı yaklaşımla geliştirilmiş kurumsal web platformu. Çoklu dil desteği ve dark mode özelliklerine sahip."
+        },
+        "dreamlio": {
+            "name": "Dreamlio",
+            "description": "Rüya günlüğü ve analiz platformu. Kullanıcıların rüyalarını kaydetmesine, kategorize etmesine ve zaman içinde analiz etmesine olanak tanıyan yenilikçi bir uygulama. AI destekli rüya yorumlama özelliği ile geliştiriliyor."
+        },
+        "medievalAge": {
+            "name": "Medieval Age",
+            "description": "Orta Çağ kıtası Varneth'te geçen, hikâye odaklı bir ticaret ve krallık yönetimi oyunu. On yedi kasaba arasında ticaret yap, ordu kur, evlen ve bir hanedan kur; el boyaması el yazması tarzında 1.100'den fazla elle yazılmış hikâyeyle."
+        }
+    },
+    "team": {
+        "title": "Takımımız",
+        "subtitle": "Teknoloji ve inovasyon tutkusuyla dolu bir ekip olarak, her projede mükemmelliği hedefliyoruz.",
+        "social": {
+            "github": "GitHub",
+            "linkedin": "LinkedIn",
+            "website": "Web Sitesi",
+            "email": "E-posta"
+        },
+        "members": {
+            "hakan": {
+                "name": "Hakan Berk Balcılar",
+                "role": "Kurucu Ortak & Baş Yazılım Geliştirici",
+                "bio": "Flutter ve Kotlin ile mobil uygulama geliştirme uzmanı. End-to-end çözümler sunuyor; backend'den mobil'e tüm katmanlarda proje geliştirebiliyor. .NET Core, RESTful API ve veritabanı mimarisi konularında deneyimli."
+            },
+            "ilker": {
+                "name": "İlker Balcılar",
+                "role": "Kurucu Ortak & Yazılım Mühendisi",
+                "bio": "Full-stack mühendis; Node.js, Hono, React ve Next.js ile modern web uygulamaları geliştiriyor. API tasarımı, veritabanı optimizasyonu ve sunucu altyapısı konularında uzman. Clean code ve performans odaklı çözümler üretiyor."
+            }
+        }
+    },
+    "contact": {
+        "title": "İletişim",
+        "subtitle": "Projelerimiz ve iş birliği fırsatları hakkında bilgi almak için bize ulaşabilirsiniz.",
+        "email": "E-posta",
+        "instagram": "Instagram",
+        "location": "Konum",
+        "locationValue": "İstanbul, Türkiye",
+        "personalSites": "Kişisel Siteler"
+    },
+    "footer": {
+        "description": "Dijital çözümler ve yazılım projeleri geliştiren teknoloji firması. Waqt ve Dreamlio gibi yenilikçi projelerimizle dijital dönüşümde yanınızdayız.",
+        "quickLinks": "Hızlı Bağlantılar",
+        "rights": "Tüm hakları saklıdır.",
+        "links": {
+            "projects": "Projeler",
+            "team": "Takım",
+            "contact": "İletişim",
+            "privacy": "Gizlilik Politikası",
+            "terms": "Kullanım Koşulları"
+        }
+    },
+    "privacy": {
+        "metadata": {
+            "title": "Gizlilik Politikası",
+            "description": "HACCOO mobil uygulamalarının bilgilerinizi nasıl topladığı, kullandığı ve koruduğu."
+        },
+        "title": "Gizlilik Politikası",
+        "effective": "Yürürlük tarihi: 23 Ekim 2026",
+        "intro": "Bu gizlilik politikası, HACCOO'nun (\"biz\") yayımladığı ve bu sayfaya bağlantı veren mobil uygulamalar (her biri \"Uygulama\") için geçerlidir. Uygulamalar ücretsiz olarak sunulur, bazıları reklamlarla desteklenir ve \"olduğu gibi\" sağlanır. Kendi gizlilik politikası olan uygulamalarda o politika geçerlidir.",
+        "sections": [
+            {
+                "title": "Topladığımız bilgiler",
+                "paragraphs": [
+                    "Bir Uygulamayı indirip kullandığınızda Uygulama şu gibi bilgileri otomatik olarak toplayabilir:"
+                ],
+                "items": [
+                    "Cihazınızın İnternet Protokolü (IP) adresi",
+                    "Uygulamada ziyaret ettiğiniz ekranlar, ziyaret tarihi ve saati ile bu ekranlarda geçirdiğiniz süre",
+                    "Uygulamada geçirdiğiniz süre",
+                    "Cihazınızın işletim sistemi"
+                ]
+            },
+            {
+                "title": "Konum",
+                "paragraphs": [
+                    "Bazı Uygulamalar, özelliklerini sunmak için cihazınızın yaklaşık konumunu kullanır; örneğin bulunduğunuz yere göre vakitleri veya içerikleri göstermek için. Uygulama konumunuza erişmeden önce izninizi ister ve konum erişimini istediğiniz zaman cihaz ayarlarından kapatabilirsiniz. Uygulamalar arka planda kesin konumunuzu toplamaz.",
+                    "Konum kullanan bir Uygulama bu bilgiyi şu amaçlarla kullanabilir:"
+                ],
+                "items": [
+                    "Konuma dayalı özellikler: kişiselleştirilmiş içerik, ilgili öneriler ve bulunduğunuz yere bağlı diğer özellikler.",
+                    "Analiz ve iyileştirme: toplu ve anonimleştirilmiş konum verileri, kullanımı anlamamıza, eğilimleri görmemize ve Uygulamayı iyileştirmemize yardımcı olur.",
+                    "Üçüncü taraf hizmetler: Uygulamayı iyileştirmemize yardımcı olan harici hizmetlerle zaman zaman anonimleştirilmiş konum verisi paylaşabiliriz."
+                ]
+            },
+            {
+                "title": "Sizin verdiğiniz bilgiler",
+                "paragraphs": [
+                    "Bazı Uygulamalar hesap oluşturmanıza veya bizimle iletişime geçmenize izin verir. Bu durumda e-posta adresiniz, adınız, soyadınız ve şifreniz gibi kişisel bilgilerinizi isteyebiliriz. Bu bilgileri saklar ve bu politikada anlatıldığı şekilde kullanırız; buna size önemli bilgileri, zorunlu bildirimleri ve izin verilen durumlarda Uygulama ile ilgili güncellemeleri göndermek de dahildir."
+                ]
+            },
+            {
+                "title": "Üçüncü taraf hizmetler",
+                "paragraphs": [
+                    "Uygulamaları iyileştirmek için harici hizmetlerle yalnızca toplu ve anonimleştirilmiş veriler zaman zaman paylaşılır. Uygulamaya göre, kendi gizlilik politikaları olan şu üçüncü taraf hizmetler kullanılabilir:"
+                ],
+                "links": [
+                    {
+                        "label": "Google Play Hizmetleri",
+                        "href": "https://policies.google.com/privacy"
+                    },
+                    {
+                        "label": "AdMob",
+                        "href": "https://support.google.com/admob/answer/6128543"
+                    },
+                    {
+                        "label": "Mapbox",
+                        "href": "https://www.mapbox.com/legal/privacy"
+                    }
+                ]
+            },
+            {
+                "title": "Bilgilerin açıklanması",
+                "paragraphs": [
+                    "Sizin verdiğiniz ve otomatik olarak toplanan bilgileri şu durumlarda açıklayabiliriz:"
+                ],
+                "items": [
+                    "yasaların gerektirdiği hallerde, örneğin bir mahkeme celbine veya benzeri bir yasal sürece uymak için;",
+                    "haklarımızı korumak, sizin veya başkalarının güvenliğini sağlamak, dolandırıcılığı araştırmak ya da bir resmî talebe yanıt vermek için açıklamanın gerekli olduğuna iyi niyetle inandığımızda;",
+                    "bizim adımıza çalışan, bilgileri kendi amaçları için kullanmayan ve bu politikadaki kurallara uymayı kabul etmiş güvenilir hizmet sağlayıcılarla."
+                ]
+            },
+            {
+                "title": "Vazgeçme hakkı",
+                "paragraphs": [
+                    "Bir Uygulamayı cihazınızın veya uygulama mağazasının standart kaldırma yöntemiyle silerek o Uygulamanın tüm bilgi toplamasını durdurabilirsiniz."
+                ]
+            },
+            {
+                "title": "Saklama ve silme",
+                "paragraphs": [
+                    "Sizin verdiğiniz bilgileri Uygulamayı kullandığınız süre boyunca ve sonrasında makul bir süre saklarız. Silinmesini istiyorsanız info@haccoo.dev adresine e-posta gönderin; makul bir süre içinde yanıt veririz."
+                ]
+            },
+            {
+                "title": "Çocuklar",
+                "paragraphs": [
+                    "Uygulamalar 13 yaşın altındaki çocuklara yönelik değildir ve onlardan bilerek kişisel bilgi toplamayız. 13 yaşın altındaki bir çocuğun kişisel bilgi paylaştığını öğrenirsek bu bilgiyi sunucularımızdan hemen sileriz. Ebeveyn veya vasiyseniz ve çocuğunuzun bize kişisel bilgi verdiğini biliyorsanız lütfen info@haccoo.dev adresinden bize ulaşın."
+                ]
+            },
+            {
+                "title": "Güvenlik",
+                "paragraphs": [
+                    "Bilgilerinizin gizliliğini önemsiyor, işlediğimiz ve sakladığımız bilgileri korumak için fiziksel, elektronik ve idari önlemler alıyoruz."
+                ]
+            },
+            {
+                "title": "Değişiklikler",
+                "paragraphs": [
+                    "Bu politikayı zaman zaman güncelleyebiliriz. Değişiklikleri bu sayfayı güncelleyerek duyururuz, bu yüzden sayfayı düzenli olarak gözden geçirmenizi öneririz. Bir değişiklikten sonra Uygulamayı kullanmaya devam etmeniz, güncel politikayı kabul ettiğiniz anlamına gelir."
+                ]
+            },
+            {
+                "title": "Onayınız",
+                "paragraphs": [
+                    "Bir Uygulamayı kullanarak bilgilerinizin bu politikada ve politikanın güncel halinde anlatıldığı şekilde işlenmesine onay vermiş olursunuz."
+                ]
+            },
+            {
+                "title": "Bize ulaşın",
+                "paragraphs": [
+                    "Uygulamalarımızdaki gizlilikle veya bu uygulamalarla ilgili sorularınız için info@haccoo.dev adresinden bize e-posta gönderebilirsiniz."
+                ]
+            }
         ]
-      },
-      {
-        "title": "2. Lisansın kapsamı",
-        "paragraphs": [
-          "HACCOO size, Uygulamayı sahip olduğunuz veya kontrol ettiğiniz mobil cihazlarda kişisel ve ticari olmayan amaçlarla kullanmanız için sınırlı, münhasır olmayan, devredilemez ve geri alınabilir bir lisans verir.",
-          "iOS kullanıcıları için: bu lisans, Apple Medya Hizmetleri Hüküm ve Koşulları'ndaki Kullanım Kuralları'na tabidir. Uygulamaya, satın alan kişiyle Aile Paylaşımı veya toplu satın alma yoluyla ilişkilendirilmiş diğer hesaplar da erişebilir ve kullanabilir.",
-          "Android kullanıcıları için: bu lisans Google Play Hizmet Şartları'na tabidir."
+    },
+    "terms": {
+        "metadata": {
+            "title": "Kullanım Koşulları",
+            "description": "HACCOO mobil uygulamalarının son kullanıcı lisans sözleşmesi ve kullanım koşulları."
+        },
+        "title": "Son Kullanıcı Lisans Sözleşmesi ve Kullanım Koşulları",
+        "effective": "Son güncelleme: 5 Kasım 2026",
+        "intro": "Bu Son Kullanıcı Lisans Sözleşmesi (\"Sözleşme\"), sizinle HACCOO (Hakan Berk Balcılar tarafından temsil edilir) arasında bağlayıcı bir hukuki sözleşmedir. HACCOO'nun yayımladığı, bu sayfaya bağlantı veren ve Apple App Store veya Google Play Store üzerinden sunulan mobil uygulamaların (her biri \"Uygulama\") kullanımını düzenler. Kendi koşulları olan uygulamalarda o koşullar geçerlidir. Bir Uygulamayı yükleyerek veya kullanarak bu Sözleşmeyle bağlı olmayı kabul edersiniz.",
+        "sections": [
+            {
+                "title": "1. Kabul ve taraflar",
+                "paragraphs": [
+                    "Bu Sözleşme Apple Inc. (\"Apple\") veya Google LLC (\"Google\") ile değil, yalnızca sizinle HACCOO arasında yapılmıştır. Uygulamadan ve içeriğinden Apple veya Google değil, yalnızca HACCOO sorumludur."
+                ]
+            },
+            {
+                "title": "2. Lisansın kapsamı",
+                "paragraphs": [
+                    "HACCOO size, Uygulamayı sahip olduğunuz veya kontrol ettiğiniz mobil cihazlarda kişisel ve ticari olmayan amaçlarla kullanmanız için sınırlı, münhasır olmayan, devredilemez ve geri alınabilir bir lisans verir.",
+                    "iOS kullanıcıları için: bu lisans, Apple Medya Hizmetleri Hüküm ve Koşulları'ndaki Kullanım Kuralları'na tabidir. Uygulamaya, satın alan kişiyle Aile Paylaşımı veya toplu satın alma yoluyla ilişkilendirilmiş diğer hesaplar da erişebilir ve kullanabilir.",
+                    "Android kullanıcıları için: bu lisans Google Play Hizmet Şartları'na tabidir."
+                ]
+            },
+            {
+                "title": "3. Abonelikler ve ödemeler",
+                "paragraphs": [
+                    "Bir Uygulamanın bazı özellikleri abonelik usulüyle ücretlendirilebilir."
+                ],
+                "items": [
+                    "Faturalandırma: ödeme, satın alma onaylandığında Apple Hesabınızdan veya Google Play Hesabınızdan tahsil edilir.",
+                    "Otomatik yenileme: otomatik yenileme mevcut dönemin bitiminden en az 24 saat önce kapatılmadıkça aboneliğiniz otomatik olarak yenilenir.",
+                    "Yönetim: satın aldıktan sonra ilgili mağazadaki hesap ayarlarınızdan aboneliğinizi yönetebilir ve otomatik yenilemeyi kapatabilirsiniz.",
+                    "Fiyat değişiklikleri: fiyatları istediğimiz zaman değiştirme hakkımız saklıdır."
+                ]
+            },
+            {
+                "title": "4. Ömür boyu erişim (tek seferlik satın alma)",
+                "paragraphs": [
+                    "\"Ömür boyu\" planı satın alırsanız, satın alma anında mevcut olan premium özelliklere, Uygulama HACCOO tarafından sunulduğu ve desteklendiği sürece (\"Hizmet Ömrü\") erişim lisansı verilir."
+                ],
+                "items": [
+                    "Ömür boyunun tanımı: \"Ömür boyu\", kullanıcının değil Uygulamanın çalışır durumda kaldığı süreyi ifade eder. Hizmetin süresiz olarak var olacağı anlamına gelmez.",
+                    "Hizmetin sona ermesi: HACCOO, ticari veya teknik nedenlerle Uygulamayı ya da hizmeti istediği zaman değiştirebilir, askıya alabilir veya sonlandırabilir. Uygulamanın sonlandırılması halinde ömür boyu erişiminiz sona erer ve tek seferlik ücretin iadesine hak kazanmazsınız.",
+                    "Gelecekteki özellikler: ömür boyu erişim, mevcut premium özellikleri ve HACCOO'nun takdirine bağlı olarak plana dahil etmeye karar verdiği gelecek güncellemeleri kapsar. Gelecekteki büyük özelliklere, önemli sürekli maliyeti olan bulut tabanlı hizmetlere veya ayrı ek ürünlere erişimi garanti etmez."
+                ]
+            },
+            {
+                "title": "5. Bakım ve destek",
+                "paragraphs": [
+                    "Uygulamaya ilişkin bakım ve destek hizmetlerini sağlamaktan yalnızca HACCOO sorumludur. Apple ve Google'ın Uygulama için bakım ve destek hizmeti sağlama yükümlülüğü yoktur."
+                ]
+            },
+            {
+                "title": "6. Garanti",
+                "paragraphs": [
+                    "Açık veya kanunen zımni ürün garantilerinden yalnızca HACCOO sorumludur.",
+                    "iOS kullanıcıları için: Uygulama geçerli bir garantiye uymazsa Apple'a bildirebilirsiniz; Apple da Uygulamanın satın alma bedelini size iade eder. Yasaların izin verdiği azami ölçüde, Apple'ın Uygulamayla ilgili başka bir garanti yükümlülüğü yoktur."
+                ]
+            },
+            {
+                "title": "7. Ürün talepleri",
+                "paragraphs": [
+                    "Siz ve HACCOO, Uygulamayla veya Uygulamaya sahip olmanız ya da onu kullanmanızla ilgili taleplerin Apple veya Google tarafından değil HACCOO tarafından ele alınacağını kabul edersiniz. Bunlara şunlar dahildir: (i) ürün sorumluluğu talepleri; (ii) Uygulamanın geçerli bir yasal veya düzenleyici gerekliliğe uymadığına dair talepler; ve (iii) tüketicinin korunması veya gizlilik mevzuatından doğan talepler."
+                ]
+            },
+            {
+                "title": "8. Fikri mülkiyet hakları",
+                "paragraphs": [
+                    "Uygulamanın üçüncü bir tarafın fikri mülkiyet haklarını ihlal ettiğine dair bir talep olması halinde, talebin araştırılması, savunulması, uzlaşılması ve sonuçlandırılmasından Apple veya Google değil, yalnızca HACCOO sorumludur."
+                ]
+            },
+            {
+                "title": "9. Yasal uyumluluk",
+                "paragraphs": [
+                    "(i) ABD Hükümeti ambargosuna tabi olan veya ABD Hükümeti tarafından \"terörü destekleyen\" ülke olarak belirlenmiş bir ülkede bulunmadığınızı ve (ii) ABD Hükümeti'nin yasaklı veya kısıtlı taraflar listelerinin hiçbirinde yer almadığınızı beyan ve taahhüt edersiniz."
+                ]
+            },
+            {
+                "title": "10. Üçüncü taraf koşulları",
+                "paragraphs": [
+                    "Uygulamayı kullanırken geçerli üçüncü taraf sözleşme koşullarına uymanız gerekir (örneğin kablosuz veri hizmeti sözleşmenizi ihlal etmemelisiniz)."
+                ]
+            },
+            {
+                "title": "11. Üçüncü taraf lehtar",
+                "paragraphs": [
+                    "iOS kullanıcıları için: Apple'ın ve Apple'ın bağlı şirketlerinin bu Sözleşmenin üçüncü taraf lehtarları olduğunu kabul edersiniz. Bu Sözleşmeyi kabul etmenizle birlikte Apple, üçüncü taraf lehtar olarak bu Sözleşmeyi size karşı uygulama hakkına sahip olur (ve bu hakkı kabul etmiş sayılır)."
+                ]
+            },
+            {
+                "title": "12. İletişim bilgileri",
+                "paragraphs": [
+                    "Bir Uygulamayla ilgili soru, şikayet veya talepleriniz için bize ulaşın:"
+                ],
+                "items": [
+                    "Geliştirici: HACCOO (Hakan Berk Balcılar)",
+                    "Adres: İstanbul, Türkiye",
+                    "E-posta: info@haccoo.dev",
+                    "Web: https://haccoo.dev"
+                ]
+            }
         ]
-      },
-      {
-        "title": "3. Abonelikler ve ödemeler",
-        "paragraphs": [
-          "Bir Uygulamanın bazı özellikleri abonelik usulüyle ücretlendirilebilir."
-        ],
-        "items": [
-          "Faturalandırma: ödeme, satın alma onaylandığında Apple Hesabınızdan veya Google Play Hesabınızdan tahsil edilir.",
-          "Otomatik yenileme: otomatik yenileme mevcut dönemin bitiminden en az 24 saat önce kapatılmadıkça aboneliğiniz otomatik olarak yenilenir.",
-          "Yönetim: satın aldıktan sonra ilgili mağazadaki hesap ayarlarınızdan aboneliğinizi yönetebilir ve otomatik yenilemeyi kapatabilirsiniz.",
-          "Fiyat değişiklikleri: fiyatları istediğimiz zaman değiştirme hakkımız saklıdır."
-        ]
-      },
-      {
-        "title": "4. Ömür boyu erişim (tek seferlik satın alma)",
-        "paragraphs": [
-          "\"Ömür boyu\" planı satın alırsanız, satın alma anında mevcut olan premium özelliklere, Uygulama HACCOO tarafından sunulduğu ve desteklendiği sürece (\"Hizmet Ömrü\") erişim lisansı verilir."
-        ],
-        "items": [
-          "Ömür boyunun tanımı: \"Ömür boyu\", kullanıcının değil Uygulamanın çalışır durumda kaldığı süreyi ifade eder. Hizmetin süresiz olarak var olacağı anlamına gelmez.",
-          "Hizmetin sona ermesi: HACCOO, ticari veya teknik nedenlerle Uygulamayı ya da hizmeti istediği zaman değiştirebilir, askıya alabilir veya sonlandırabilir. Uygulamanın sonlandırılması halinde ömür boyu erişiminiz sona erer ve tek seferlik ücretin iadesine hak kazanmazsınız.",
-          "Gelecekteki özellikler: ömür boyu erişim, mevcut premium özellikleri ve HACCOO'nun takdirine bağlı olarak plana dahil etmeye karar verdiği gelecek güncellemeleri kapsar. Gelecekteki büyük özelliklere, önemli sürekli maliyeti olan bulut tabanlı hizmetlere veya ayrı ek ürünlere erişimi garanti etmez."
-        ]
-      },
-      {
-        "title": "5. Bakım ve destek",
-        "paragraphs": [
-          "Uygulamaya ilişkin bakım ve destek hizmetlerini sağlamaktan yalnızca HACCOO sorumludur. Apple ve Google'ın Uygulama için bakım ve destek hizmeti sağlama yükümlülüğü yoktur."
-        ]
-      },
-      {
-        "title": "6. Garanti",
-        "paragraphs": [
-          "Açık veya kanunen zımni ürün garantilerinden yalnızca HACCOO sorumludur.",
-          "iOS kullanıcıları için: Uygulama geçerli bir garantiye uymazsa Apple'a bildirebilirsiniz; Apple da Uygulamanın satın alma bedelini size iade eder. Yasaların izin verdiği azami ölçüde, Apple'ın Uygulamayla ilgili başka bir garanti yükümlülüğü yoktur."
-        ]
-      },
-      {
-        "title": "7. Ürün talepleri",
-        "paragraphs": [
-          "Siz ve HACCOO, Uygulamayla veya Uygulamaya sahip olmanız ya da onu kullanmanızla ilgili taleplerin Apple veya Google tarafından değil HACCOO tarafından ele alınacağını kabul edersiniz. Bunlara şunlar dahildir: (i) ürün sorumluluğu talepleri; (ii) Uygulamanın geçerli bir yasal veya düzenleyici gerekliliğe uymadığına dair talepler; ve (iii) tüketicinin korunması veya gizlilik mevzuatından doğan talepler."
-        ]
-      },
-      {
-        "title": "8. Fikri mülkiyet hakları",
-        "paragraphs": [
-          "Uygulamanın üçüncü bir tarafın fikri mülkiyet haklarını ihlal ettiğine dair bir talep olması halinde, talebin araştırılması, savunulması, uzlaşılması ve sonuçlandırılmasından Apple veya Google değil, yalnızca HACCOO sorumludur."
-        ]
-      },
-      {
-        "title": "9. Yasal uyumluluk",
-        "paragraphs": [
-          "(i) ABD Hükümeti ambargosuna tabi olan veya ABD Hükümeti tarafından \"terörü destekleyen\" ülke olarak belirlenmiş bir ülkede bulunmadığınızı ve (ii) ABD Hükümeti'nin yasaklı veya kısıtlı taraflar listelerinin hiçbirinde yer almadığınızı beyan ve taahhüt edersiniz."
-        ]
-      },
-      {
-        "title": "10. Üçüncü taraf koşulları",
-        "paragraphs": [
-          "Uygulamayı kullanırken geçerli üçüncü taraf sözleşme koşullarına uymanız gerekir (örneğin kablosuz veri hizmeti sözleşmenizi ihlal etmemelisiniz)."
-        ]
-      },
-      {
-        "title": "11. Üçüncü taraf lehtar",
-        "paragraphs": [
-          "iOS kullanıcıları için: Apple'ın ve Apple'ın bağlı şirketlerinin bu Sözleşmenin üçüncü taraf lehtarları olduğunu kabul edersiniz. Bu Sözleşmeyi kabul etmenizle birlikte Apple, üçüncü taraf lehtar olarak bu Sözleşmeyi size karşı uygulama hakkına sahip olur (ve bu hakkı kabul etmiş sayılır)."
-        ]
-      },
-      {
-        "title": "12. İletişim bilgileri",
-        "paragraphs": [
-          "Bir Uygulamayla ilgili soru, şikayet veya talepleriniz için bize ulaşın:"
-        ],
-        "items": [
-          "Geliştirici: HACCOO (Hakan Berk Balcılar)",
-          "Adres: İstanbul, Türkiye",
-          "E-posta: info@haccoo.dev",
-          "Web: https://haccoo.dev"
-        ]
-      }
-    ]
-  }
+    }
 }
