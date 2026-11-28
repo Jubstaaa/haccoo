@@ -22,7 +22,24 @@ interface Section {
     title: string
 }
 
-export async function generateLegalMetadata({
+export function createLegalRoute(namespace: LegalPageProps['namespace']) {
+    interface Props {
+        params: Promise<{ locale: string }>
+    }
+
+    return {
+        generateMetadata: async ({ params }: Props): Promise<Metadata> => {
+            const { locale } = await params
+            return generateLegalMetadata({ locale, namespace })
+        },
+        Page: async ({ params }: Props) => {
+            const { locale } = await params
+            return <LegalPage locale={locale} namespace={namespace} />
+        },
+    }
+}
+
+async function generateLegalMetadata({
     locale,
     namespace,
 }: LegalPageProps): Promise<Metadata> {
@@ -48,7 +65,7 @@ export async function generateLegalMetadata({
     }
 }
 
-export async function LegalPage({ locale, namespace }: LegalPageProps) {
+async function LegalPage({ locale, namespace }: LegalPageProps) {
     // eslint-disable-next-line @typescript-eslint/no-deprecated -- next-intl points at next/root-params, which is a routing change and belongs in its own PR
     setRequestLocale(locale)
 
