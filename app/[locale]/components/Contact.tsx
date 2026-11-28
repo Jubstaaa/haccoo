@@ -2,6 +2,8 @@ import { getLocale, getTranslations } from 'next-intl/server'
 import { FaInstagram } from 'react-icons/fa'
 import { HiOutlineLocationMarker, HiOutlineMail } from 'react-icons/hi'
 
+import { SectionHeader } from './SectionHeader'
+
 export async function Contact() {
     const locale = await getLocale()
     const t = await getTranslations({ locale, namespace: 'contact' })
@@ -9,14 +11,7 @@ export async function Contact() {
     return (
         <section className="py-24 px-6" id="contact">
             <div className="container mx-auto max-w-4xl">
-                <div className="text-center mb-16">
-                    <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4">
-                        {t('title')}
-                    </h2>
-                    <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-                        {t('subtitle')}
-                    </p>
-                </div>
+                <SectionHeader subtitle={t('subtitle')} title={t('title')} />
 
                 <div className="grid md:grid-cols-3 gap-8 max-w-3xl mx-auto">
                     <a
