@@ -1,39 +1,31 @@
 name: CI
 
 on:
-    push:
-        branches: [main]
     pull_request:
-        branches: [main]
-    workflow_dispatch:
 
-concurrency:
-    group: ci-${{ github.ref }}
-    cancel-in-progress: true
+permissions:
+    contents: read
 
 jobs:
-    build:
+    check:
+        uses: Jubstaaa/deploy-actions/.github/workflows/quality-gate.yml@2ab539d8d52edc5455a6e36e3846d9670c9d5bfc # v1.10.1
+        with:
+            test: false
+            knip: false
+            jscpd: false
+            depcruise: false
+            scripts: |
+                verify:export
+
+    worker:
         runs-on: ubuntu-latest
+        timeout-minutes: 10
         steps:
-            - uses: actions/checkout@v7
-            - uses: oven-sh/setup-bun@v2
+            - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
               with:
-                  bun-version: latest
-
-            # --ignore-scripts because husky/sharp postinstalls are not needed to
-            # produce a static export and only slow the job down.
-            - run: bun install --frozen-lockfile --ignore-scripts
-            # `output: "export"` means this writes plain files to out/ — there is
-            # no server to run and nothing to containerise.
-            - run: bun run build
+                  persist-credentials: false
+            - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+              with:
+                  bun-version-file: package.json
+            - run: bun install --frozen-lockfile
             - run: bunx tsc -p worker/tsconfig.json
-
-            # Guards before a deploy: an empty or half-written export would
-            # otherwise replace the live site. There is no out/index.html because
-            # every locale is prefixed, so /en/ is the real entry point.
-            - name: Sanity-check the export
-              run: |
-                  test -s out/en/index.html
-                  test -s out/tr/index.html
-                  test "$(find out -type f | wc -l)" -ge 10
-                  grep -q 'HACCOO' out/en/index.html
