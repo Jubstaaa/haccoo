@@ -1,3 +1,8 @@
+import type { StaticImageData } from 'next/image'
+
+import hakanAvatar from '@/app/assets/team/hakan.webp'
+import ilkerAvatar from '@/app/assets/team/ilker.webp'
+
 interface Project {
     gradient: string
     key: string
@@ -7,7 +12,7 @@ interface Project {
 }
 
 interface TeamMember {
-    avatar: string
+    avatar: StaticImageData
     email: string
     github: string
     gradient: string
@@ -50,7 +55,7 @@ export const projects: Project[] = [
 
 export const team: TeamMember[] = [
     {
-        avatar: 'https://github.com/hakanberkbalcilar.png',
+        avatar: hakanAvatar,
         email: 'hakanberkbalcilar@gmail.com',
         github: 'https://github.com/hakanberkbalcilar',
         gradient: 'from-blue-500 to-cyan-500',
@@ -60,7 +65,7 @@ export const team: TeamMember[] = [
         website: 'https://hakanberkbalcilar-com.vercel.app',
     },
     {
-        avatar: 'https://github.com/Jubstaaa.png',
+        avatar: ilkerAvatar,
         email: 'ilkerbalcilar@gmail.com',
         github: 'https://github.com/Jubstaaa',
         gradient: 'from-purple-500 to-pink-500',

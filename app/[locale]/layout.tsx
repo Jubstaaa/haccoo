@@ -157,14 +157,6 @@ export default async function LocaleLayout({
     return (
         <html lang={locale} suppressHydrationWarning>
             <head>
-                <link
-                    href="https://avatars.githubusercontent.com"
-                    rel="preconnect"
-                />
-                <link
-                    href="https://avatars.githubusercontent.com"
-                    rel="dns-prefetch"
-                />
                 <script
                     dangerouslySetInnerHTML={{ __html: jsonLdScript(jsonLd) }}
                     type="application/ld+json"

@@ -32,7 +32,6 @@ export async function Team() {
                                         className="w-20 h-20 rounded-full object-cover ring-2 ring-border"
                                         height={80}
                                         priority={index === 0}
-                                        sizes="80px"
                                         src={member.avatar}
                                         width={80}
                                     />
