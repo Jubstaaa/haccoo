@@ -2,10 +2,13 @@
     "name": "haccoo",
     "version": "0.1.0",
     "private": true,
+    "engines": {
+        "node": ">=24"
+    },
     "scripts": {
         "audit": "bun audit --audit-level=high",
         "build": "next build",
-        "depcruise": "depcruise app i18n worker",
+        "depcruise": "depcruise --config .dependency-cruiser.ts app i18n worker",
         "deploy": "next build && bunx wrangler deploy",
         "dev": "next dev",
         "format": "prettier . --write",
@@ -26,7 +29,7 @@
         "react-icons": "^5.5.0"
     },
     "devDependencies": {
-        "@jubstaa/config": "^3.3.0",
+        "@jubstaa/config": "^3.5.0",
         "@tailwindcss/postcss": "^4",
         "@types/node": "^20",
         "@types/react": "^19",
