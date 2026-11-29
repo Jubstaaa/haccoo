@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 
 import { getTranslations, setRequestLocale } from 'next-intl/server'
 
+import { parseLegalSections } from '@/lib/legal'
 import { alternatesFor, EMAIL } from '@/lib/site'
 
 import { Footer } from '../_components/Footer'
@@ -10,13 +11,6 @@ import { Header } from '../_components/Header'
 interface LegalPageProps {
     locale: string
     namespace: 'privacy' | 'terms'
-}
-
-interface Section {
-    items?: string[]
-    links?: { href: string; label: string }[]
-    paragraphs: string[]
-    title: string
 }
 
 export function createLegalRoute(namespace: LegalPageProps['namespace']) {
@@ -57,7 +51,7 @@ async function LegalPage({ locale, namespace }: LegalPageProps) {
     setRequestLocale(locale)
 
     const t = await getTranslations({ locale, namespace })
-    const sections = t.raw('sections') as Section[]
+    const sections = parseLegalSections(t.raw('sections'))
 
     return (
         <>

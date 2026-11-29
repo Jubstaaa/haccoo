@@ -13,6 +13,7 @@
         "react": "19.2.3",
         "react-dom": "19.2.3",
         "react-icons": "^5.5.0",
+        "zod": "^4.6.7",
       },
       "devDependencies": {
         "@jubstaa/config": "^3.9.0",
