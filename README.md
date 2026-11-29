@@ -9,6 +9,7 @@ bun install
 bun run dev
 bun run build    # static export to out/
 bun run lint
+bun run test
 ```
 
 No environment variables are needed to build the site.
@@ -22,11 +23,19 @@ No environment variables are needed to build the site.
 - next-intl (`messages/en.json`, `messages/tr.json`)
 - next-themes
 - Tailwind CSS 4
+- Tailwind `dark:` variants follow the `.dark` class set by next-themes
+- Vitest for the shared site helpers and the locale negotiation
 - Bun as package manager
+
+### Layout
+
+- `app/[locale]/_components/` page sections and shared UI, `app/[locale]/_legal/` the privacy and terms route factory
+- `lib/site.ts` origin, email, Instagram and hreflang helpers used by the layout, legal pages, sitemap and worker; `lib/content.ts` the project and team data
+- `i18n/` routing and `Accept-Language` negotiation (`@formatjs/intl-localematcher` with `negotiator`), shared with the worker
 
 ## Deployment
 
-The site is served by Cloudflare Workers static assets (`wrangler.jsonc`, Worker `haccoo`) on the `haccoo.dev` and `www.haccoo.dev` custom domains. `worker/index.ts` redirects `www.haccoo.dev` to `haccoo.dev` (301, path and query kept) and sends `/` to `/tr/` or `/en/` based on `Accept-Language`; everything else is a file from `out/`, with cache headers from `public/_headers`.
+The site is served by Cloudflare Workers static assets (`wrangler.jsonc`, Worker `haccoo`) on the `haccoo.dev` and `www.haccoo.dev` custom domains. `worker/index.ts` redirects `www.haccoo.dev` to `haccoo.dev` (301, path and query kept) and sends `/` to the best matching locale of `Accept-Language` (`/en/` when nothing matches); everything else is a file from `out/`, with cache headers from `public/_headers`.
 
 A push to `main` runs `.github/workflows/deploy.yml`: it installs, builds the static export, runs `verify:export` and hands the result to [`Jubstaaa/deploy-actions/cloudflare`](https://github.com/Jubstaaa/deploy-actions), which runs `wrangler deploy`. The workflow reads the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` repository secrets. Until this existed the deploy ran from a laptop, so nothing recorded which commit was live. `.github/workflows/ci.yml` runs the quality gate, `verify:export` and the worker typecheck on every pull request, and `.github/workflows/rollback.yml` serves a previous version on demand (manual run, empty version rolls back one step).
 

@@ -9,5 +9,10 @@
         "noEmit": true,
         "skipLibCheck": true
     },
-    "include": ["./**/*.ts"]
+    "include": [
+        "./**/*.ts",
+        "../i18n/routing.ts",
+        "../i18n/negotiate.ts",
+        "../lib/site.ts"
+    ]
 }

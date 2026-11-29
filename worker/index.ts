@@ -1,8 +1,11 @@
+import { preferredLocale } from '../i18n/negotiate'
+import { SITE_URL } from '../lib/site'
+
 interface Env {
     ASSETS: Fetcher
 }
 
-const CANONICAL_HOST = 'haccoo.dev'
+const CANONICAL_HOST = new URL(SITE_URL).hostname
 
 export default {
     async fetch(request, env) {
@@ -14,15 +17,10 @@ export default {
         }
 
         if (url.pathname === '/') {
-            const locale = /^tr/i.test(
-                request.headers.get('Accept-Language') ?? ''
-            )
-                ? 'tr'
-                : 'en'
             return new Response(null, {
                 headers: {
                     'Cache-Control': 'no-store',
-                    'Location': `/${locale}/`,
+                    'Location': `/${preferredLocale(request.headers.get('Accept-Language'))}/`,
                 },
                 status: 302,
             })

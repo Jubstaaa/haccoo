@@ -3,11 +3,7 @@
 import { useLocale } from 'next-intl'
 
 import { Link, usePathname } from '@/i18n/navigation'
-
-const languages = [
-    { code: 'en', name: 'EN' },
-    { code: 'tr', name: 'TR' },
-]
+import { routing } from '@/i18n/routing'
 
 export function LocaleSwitcher() {
     const locale = useLocale()
@@ -15,17 +11,17 @@ export function LocaleSwitcher() {
 
     return (
         <div className="flex items-center gap-1">
-            {languages.map(lang => (
+            {routing.locales.map(code => (
                 <Link
                     className={`px-3 py-1.5 text-sm font-medium rounded-md transition-colors ${
-                        locale === lang.code
+                        locale === code
                             ? 'bg-foreground text-background'
                             : 'text-muted-foreground hover:text-foreground hover:bg-secondary'
                     }`}
                     href={pathname}
-                    key={lang.code}
-                    locale={lang.code}>
-                    {lang.name}
+                    key={code}
+                    locale={code}>
+                    {code.toUpperCase()}
                 </Link>
             ))}
         </div>

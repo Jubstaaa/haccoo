@@ -2,13 +2,10 @@ import type { Metadata } from 'next'
 
 import { getTranslations, setRequestLocale } from 'next-intl/server'
 
-import { routing } from '@/i18n/routing'
+import { alternatesFor, EMAIL } from '@/lib/site'
 
-import { Footer } from './Footer'
-import { Header } from './Header'
-
-const siteUrl = 'https://haccoo.dev'
-const email = 'info@haccoo.dev'
+import { Footer } from '../_components/Footer'
+import { Header } from '../_components/Header'
 
 interface LegalPageProps {
     locale: string
@@ -48,18 +45,8 @@ async function generateLegalMetadata({
         namespace: `${namespace}.metadata`,
     })
 
-    const languages: Record<string, string> = {
-        'x-default': `${siteUrl}/${routing.defaultLocale}/${namespace}/`,
-    }
-    routing.locales.forEach(loc => {
-        languages[loc] = `${siteUrl}/${loc}/${namespace}/`
-    })
-
     return {
-        alternates: {
-            canonical: `${siteUrl}/${locale}/${namespace}/`,
-            languages,
-        },
+        alternates: alternatesFor(locale, `/${namespace}/`),
         description: t('description'),
         title: t('title'),
     }
@@ -135,15 +122,15 @@ async function LegalPage({ locale, namespace }: LegalPageProps) {
 }
 
 function withEmailLink(text: string) {
-    return text.split(email).flatMap((part, index) =>
+    return text.split(EMAIL).flatMap((part, index) =>
         index === 0
             ? [part]
             : [
                   <a
                       className="font-medium text-foreground underline underline-offset-4"
-                      href={`mailto:${email}`}
+                      href={`mailto:${EMAIL}`}
                       key={index}>
-                      {email}
+                      {EMAIL}
                   </a>,
                   part,
               ]
