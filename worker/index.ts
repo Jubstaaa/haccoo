@@ -21,6 +21,7 @@ export default {
                 headers: {
                     'Cache-Control': 'no-store',
                     'Location': `/${preferredLocale(request.headers.get('Accept-Language'))}/`,
+                    'Vary': 'Accept-Language',
                 },
                 status: 302,
             })
