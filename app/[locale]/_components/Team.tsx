@@ -3,44 +3,9 @@ import Image from 'next/image'
 import { FaGithub, FaLinkedin } from 'react-icons/fa'
 import { HiOutlineGlobeAlt, HiOutlineMail } from 'react-icons/hi'
 
+import { team } from '@/lib/content'
+
 import { SectionHeader } from './SectionHeader'
-
-interface TeamMember {
-    avatar: string
-    email: string
-    github: string
-    gradient: string
-    id: number
-    key: string
-    linkedin: string
-    skills: string[]
-    website: null | string
-}
-
-const team: TeamMember[] = [
-    {
-        avatar: 'https://github.com/hakanberkbalcilar.png',
-        email: 'hakanberkbalcilar@gmail.com',
-        github: 'https://github.com/hakanberkbalcilar',
-        gradient: 'from-blue-500 to-cyan-500',
-        id: 1,
-        key: 'hakan',
-        linkedin: 'https://www.linkedin.com/in/hakanberkbalcilar/',
-        skills: ['Flutter', 'Kotlin', '.NET Core', 'REST API', 'SQL/NoSQL'],
-        website: 'https://hakanberkbalcilar-com.vercel.app',
-    },
-    {
-        avatar: 'https://github.com/Jubstaaa.png',
-        email: 'ilkerbalcilar@gmail.com',
-        github: 'https://github.com/Jubstaaa',
-        gradient: 'from-purple-500 to-pink-500',
-        id: 2,
-        key: 'ilker',
-        linkedin: 'https://www.linkedin.com/in/ilker-balcilar/',
-        skills: ['Node.js', 'React', 'Next.js', 'TypeScript', 'PostgreSQL'],
-        website: 'https://ilkerbalcilar.com',
-    },
-]
 
 export async function Team() {
     const locale = await getLocale()
@@ -52,10 +17,10 @@ export async function Team() {
                 <SectionHeader subtitle={t('subtitle')} title={t('title')} />
 
                 <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-                    {team.map(member => (
+                    {team.map((member, index) => (
                         <div
                             className="group relative p-8 rounded-2xl bg-card border border-border hover:border-primary/50 transition-all duration-300 hover:shadow-xl hover:shadow-primary/10"
-                            key={member.id}>
+                            key={member.key}>
                             <div
                                 className={`absolute inset-0 rounded-2xl bg-gradient-to-br ${member.gradient} opacity-0 group-hover:opacity-5 transition-opacity duration-300`}
                             />
@@ -66,7 +31,7 @@ export async function Team() {
                                         alt={t(`members.${member.key}.name`)}
                                         className="w-20 h-20 rounded-full object-cover ring-2 ring-border"
                                         height={80}
-                                        priority={member.id === 1}
+                                        priority={index === 0}
                                         sizes="80px"
                                         src={member.avatar}
                                         width={80}

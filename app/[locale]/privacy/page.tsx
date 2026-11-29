@@ -1,4 +1,4 @@
-import { createLegalRoute } from '../components/LegalPage'
+import { createLegalRoute } from '../_legal/legal-route'
 
 const { generateMetadata, Page } = createLegalRoute('privacy')
 

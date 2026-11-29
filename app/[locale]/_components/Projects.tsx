@@ -1,51 +1,9 @@
 import { getLocale, getTranslations } from 'next-intl/server'
 import { HiChevronRight } from 'react-icons/hi'
 
+import { projects } from '@/lib/content'
+
 import { SectionHeader } from './SectionHeader'
-
-interface Project {
-    gradient: string
-    id: number
-    key: string
-    link: null | string
-    statusKey: string
-    tags: string[]
-}
-
-const projects: Project[] = [
-    {
-        gradient: 'from-blue-500 to-cyan-500',
-        id: 1,
-        key: 'waqt',
-        link: 'https://waqt.haccoo.dev',
-        statusKey: 'active',
-        tags: ['Mobile', 'Flutter', 'Dart', 'Firebase'],
-    },
-    {
-        gradient: 'from-emerald-500 to-teal-500',
-        id: 2,
-        key: 'haccoo',
-        link: 'https://haccoo.dev',
-        statusKey: 'active',
-        tags: ['Web', 'Next.js', 'Tailwind CSS', 'TypeScript'],
-    },
-    {
-        gradient: 'from-purple-500 to-pink-500',
-        id: 3,
-        key: 'dreamlio',
-        link: null,
-        statusKey: 'development',
-        tags: ['Mobile', 'Flutter', 'AI', 'Firebase'],
-    },
-    {
-        gradient: 'from-amber-500 to-orange-600',
-        id: 4,
-        key: 'medievalAge',
-        link: null,
-        statusKey: 'development',
-        tags: ['Mobile', 'Game', 'Strategy', 'RPG'],
-    },
-]
 
 export async function Projects() {
     const locale = await getLocale()
@@ -62,7 +20,7 @@ export async function Projects() {
 
                         return (
                             <Component
-                                key={project.id}
+                                key={project.key}
                                 {...(project.link
                                     ? {
                                           href: project.link,

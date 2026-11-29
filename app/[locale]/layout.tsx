@@ -9,9 +9,17 @@ import {
 import { Geist, Geist_Mono } from 'next/font/google'
 
 import { routing } from '@/i18n/routing'
+import {
+    alternatesFor,
+    EMAIL,
+    INSTAGRAM_URL,
+    jsonLdScript,
+    SITE_NAME,
+    SITE_URL,
+} from '@/lib/site'
 
 import '../globals.css'
-import { Providers } from './components/Providers'
+import { Providers } from './_components/Providers'
 
 const geistSans = Geist({
     subsets: ['latin'],
@@ -23,9 +31,6 @@ const geistMono = Geist_Mono({
     variable: '--font-geist-mono',
 })
 
-const siteUrl = 'https://haccoo.dev'
-const siteName = 'HACCOO'
-
 export const dynamic = 'force-static'
 
 export async function generateMetadata({
@@ -36,20 +41,10 @@ export async function generateMetadata({
     const { locale } = await params
     const t = await getTranslations({ locale, namespace: 'metadata' })
 
-    const canonicalUrl = `${siteUrl}/${locale}`
-
-    const alternateLanguages: Record<string, string> = {
-        'x-default': `${siteUrl}/${routing.defaultLocale}`,
-    }
-    routing.locales.forEach(loc => {
-        alternateLanguages[loc] = `${siteUrl}/${loc}`
-    })
+    const alternates = alternatesFor(locale)
 
     return {
-        alternates: {
-            canonical: canonicalUrl,
-            languages: alternateLanguages,
-        },
+        alternates,
         authors: [
             {
                 name: 'Hakan Berk Balcılar',
@@ -57,10 +52,10 @@ export async function generateMetadata({
             },
             { name: 'İlker Balcılar', url: 'https://ilkerbalcilar.com' },
         ],
-        creator: 'HACCOO',
+        creator: SITE_NAME,
         description: t('description'),
         keywords: t('keywords').split(', '),
-        metadataBase: new URL(siteUrl),
+        metadataBase: new URL(SITE_URL),
         openGraph: {
             alternateLocale: locale === 'tr' ? 'en_US' : 'tr_TR',
             description: t('description'),
@@ -68,17 +63,17 @@ export async function generateMetadata({
                 {
                     alt: t('title'),
                     height: 630,
-                    url: `${siteUrl}/og-image.png`,
+                    url: `${SITE_URL}/og-image.png`,
                     width: 1200,
                 },
             ],
             locale: locale === 'tr' ? 'tr_TR' : 'en_US',
-            siteName,
+            siteName: SITE_NAME,
             title: t('title'),
             type: 'website',
-            url: canonicalUrl,
+            url: alternates.canonical,
         },
-        publisher: 'HACCOO',
+        publisher: SITE_NAME,
         robots: {
             follow: true,
             googleBot: {
@@ -92,13 +87,13 @@ export async function generateMetadata({
         },
         title: {
             default: t('title'),
-            template: `%s | ${siteName}`,
+            template: `%s | ${SITE_NAME}`,
         },
         twitter: {
             card: 'summary_large_image',
             creator: '@haccoodev',
             description: t('description'),
-            images: [`${siteUrl}/og-image.png`],
+            images: [`${SITE_URL}/og-image.png`],
             title: t('title'),
         },
     }
@@ -133,7 +128,7 @@ export default async function LocaleLayout({
         'contactPoint': {
             '@type': 'ContactPoint',
             'contactType': 'customer service',
-            'email': 'info@haccoo.dev',
+            'email': EMAIL,
         },
         'description': t('description'),
         'founders': [
@@ -150,13 +145,13 @@ export default async function LocaleLayout({
                 'url': 'https://ilkerbalcilar.com',
             },
         ],
-        'name': 'HACCOO',
+        'name': SITE_NAME,
         'sameAs': [
-            'https://www.instagram.com/haccoo.dev/',
+            INSTAGRAM_URL,
             'https://github.com/hakanberkbalcilar',
             'https://github.com/Jubstaaa',
         ],
-        'url': siteUrl,
+        'url': SITE_URL,
     }
 
     return (
@@ -171,7 +166,7 @@ export default async function LocaleLayout({
                     rel="dns-prefetch"
                 />
                 <script
-                    dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+                    dangerouslySetInnerHTML={{ __html: jsonLdScript(jsonLd) }}
                     type="application/ld+json"
                 />
             </head>

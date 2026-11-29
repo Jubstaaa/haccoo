@@ -1,18 +1,14 @@
 'use client'
 
 import { useTranslations } from 'next-intl'
-import { useTheme } from 'next-themes'
-import Image from 'next/image'
-import * as React from 'react'
 import { FaInstagram } from 'react-icons/fa'
 
 import { Link } from '@/i18n/navigation'
+import { EMAIL, INSTAGRAM_HANDLE, INSTAGRAM_URL } from '@/lib/site'
 
-import { useIsMounted } from './use-is-mounted'
+import { ThemeLogo } from './ThemeLogo'
 
 export function Footer() {
-    const isMounted = useIsMounted()
-    const { resolvedTheme } = useTheme()
     const currentYear = new Date().getFullYear()
     const t = useTranslations('footer')
     const tContact = useTranslations('contact')
@@ -23,17 +19,7 @@ export function Footer() {
                 <div className="grid md:grid-cols-4 gap-8 mb-8">
                     <div className="md:col-span-2">
                         <Link className="inline-block mb-4" href="/">
-                            <Image
-                                alt="HACCOO"
-                                className="h-5 w-auto"
-                                height={20}
-                                src={
-                                    isMounted && resolvedTheme === 'dark'
-                                        ? '/logo_dark.webp'
-                                        : '/logo_light.webp'
-                                }
-                                width={120}
-                            />
+                            <ThemeLogo />
                         </Link>
                         <p className="text-sm text-muted-foreground max-w-md">
                             {t('description')}
@@ -91,18 +77,18 @@ export function Footer() {
                             <li>
                                 <a
                                     className="text-sm text-muted-foreground hover:text-foreground transition-colors"
-                                    href="mailto:info@haccoo.dev">
-                                    info@haccoo.dev
+                                    href={`mailto:${EMAIL}`}>
+                                    {EMAIL}
                                 </a>
                             </li>
                             <li>
                                 <a
                                     className="text-sm text-muted-foreground hover:text-foreground transition-colors inline-flex items-center gap-1"
-                                    href="https://www.instagram.com/haccoo.dev/"
+                                    href={INSTAGRAM_URL}
                                     rel="noopener noreferrer"
                                     target="_blank">
                                     <FaInstagram className="w-4 h-4" />
-                                    @haccoo.dev
+                                    {INSTAGRAM_HANDLE}
                                 </a>
                             </li>
                             <li>
