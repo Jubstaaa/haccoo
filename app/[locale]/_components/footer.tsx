@@ -6,7 +6,7 @@ import { FaInstagram } from 'react-icons/fa'
 import { Link } from '@/i18n/navigation'
 import { EMAIL, INSTAGRAM_HANDLE, INSTAGRAM_URL } from '@/lib/site'
 
-import { ThemeLogo } from './ThemeLogo'
+import { ThemeLogo } from './theme-logo'
 
 export function Footer() {
     const currentYear = new Date().getFullYear()

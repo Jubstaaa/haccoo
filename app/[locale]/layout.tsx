@@ -19,7 +19,7 @@ import {
 } from '@/lib/site'
 
 import '../globals.css'
-import { Providers } from './_components/Providers'
+import { Providers } from './_components/providers'
 
 const geistSans = Geist({
     subsets: ['latin'],

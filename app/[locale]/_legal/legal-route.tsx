@@ -5,8 +5,8 @@ import { getTranslations, setRequestLocale } from 'next-intl/server'
 import { parseLegalSections } from '@/lib/legal'
 import { alternatesFor, EMAIL } from '@/lib/site'
 
-import { Footer } from '../_components/Footer'
-import { Header } from '../_components/Header'
+import { Footer } from '../_components/footer'
+import { Header } from '../_components/header'
 
 interface LegalPageProps {
     locale: string
