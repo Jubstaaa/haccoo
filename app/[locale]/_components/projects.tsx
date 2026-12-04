@@ -3,7 +3,7 @@ import { HiChevronRight } from 'react-icons/hi'
 
 import { projects } from '@/lib/content'
 
-import { SectionHeader } from './SectionHeader'
+import { SectionHeader } from './section-header'
 
 export async function Projects() {
     const locale = await getLocale()
