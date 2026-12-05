@@ -4,7 +4,7 @@ import { HiOutlineLocationMarker, HiOutlineMail } from 'react-icons/hi'
 
 import { EMAIL, INSTAGRAM_HANDLE, INSTAGRAM_URL } from '@/lib/site'
 
-import { SectionHeader } from './SectionHeader'
+import { SectionHeader } from './section-header'
 
 export async function Contact() {
     const locale = await getLocale()

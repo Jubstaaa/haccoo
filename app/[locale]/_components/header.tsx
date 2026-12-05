@@ -6,9 +6,9 @@ import { HiOutlineMenu, HiOutlineX } from 'react-icons/hi'
 
 import { Link } from '@/i18n/navigation'
 
-import { LocaleSwitcher } from './LocaleSwitcher'
-import { ThemeLogo } from './ThemeLogo'
-import { ThemeToggle } from './ThemeToggle'
+import { LocaleSwitcher } from './locale-switcher'
+import { ThemeLogo } from './theme-logo'
+import { ThemeToggle } from './theme-toggle'
 
 const NAV = ['projects', 'team', 'contact'] as const
 

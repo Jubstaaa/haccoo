@@ -18,6 +18,7 @@
         "format:check": "prettier . --check",
         "jscpd": "jscpd",
         "knip": "knip",
+        "lighthouse": "lhci autorun",
         "lint": "eslint",
         "start": "next start",
         "test": "vitest run",
@@ -36,7 +37,8 @@
         "zod": "^4.6.7"
     },
     "devDependencies": {
-        "@jubstaa/config": "^3.11.0",
+        "@jubstaa/config": "^3.15.1",
+        "@lhci/cli": "0.16.1",
         "@tailwindcss/postcss": "^4",
         "@types/negotiator": "^0.6.5",
         "@types/node": "^26",

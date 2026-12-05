@@ -1,11 +1,11 @@
 import { setRequestLocale } from 'next-intl/server'
 
-import { Contact } from './_components/Contact'
-import { Footer } from './_components/Footer'
-import { Header } from './_components/Header'
-import { Hero } from './_components/Hero'
-import { Projects } from './_components/Projects'
-import { Team } from './_components/Team'
+import { Contact } from './_components/contact'
+import { Footer } from './_components/footer'
+import { Header } from './_components/header'
+import { Hero } from './_components/hero'
+import { Projects } from './_components/projects'
+import { Team } from './_components/team'
 
 interface Props {
     params: Promise<{ locale: string }>

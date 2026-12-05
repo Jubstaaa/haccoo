@@ -5,7 +5,7 @@ import { HiOutlineGlobeAlt, HiOutlineMail } from 'react-icons/hi'
 
 import { team } from '@/lib/content'
 
-import { SectionHeader } from './SectionHeader'
+import { SectionHeader } from './section-header'
 
 export async function Team() {
     const locale = await getLocale()
