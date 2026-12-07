@@ -1,53 +1,46 @@
 # HACCOO
 
-Company website for HACCOO, a small software studio. It is a single localized landing page with hero, projects (Waqt, Dreamlio and the site itself), team and contact sections, available in English and Turkish with a light/dark theme toggle.
+Company website for HACCOO, a small software studio: one localized landing page with projects, team and contact sections, in English and Turkish with a light and dark theme.
+
+## Architecture
+
+```mermaid
+flowchart LR
+    visitor[Visitor] --> worker[Cloudflare Worker haccoo]
+    worker -->|www| redirect[301 to haccoo.dev]
+    worker -->|/| locale[Accept-Language to /en/ or /tr/]
+    worker --> assets[Static assets from out/]
+    build[next build, output export] --> assets
+    content[messages/*.json, lib/content.ts] --> build
+```
+
+A Next.js static export served by Workers static assets. The only code at the edge is `worker/index.ts`, which redirects `www` and picks the locale for `/`; it shares `i18n/` negotiation and `lib/site.ts` with the site, so both agree on locales and URLs. Cache headers come from `public/_headers`.
 
 ## Getting started
 
 ```sh
 bun install
 bun run dev
-bun run build    # static export to out/
-bun run lint
-bun run test
 ```
 
 No environment variables are needed to build the site.
 
 ## Development
 
-### Stack
+```sh
+bun run lint
+bun run typecheck
+bun run test
+bun run build && bun run verify:export && bun run lighthouse
+```
 
-- Next.js 16 (App Router, `output: "export"`)
-- React 19, TypeScript
-- next-intl (`messages/en.json`, `messages/tr.json`)
-- next-themes
-- Tailwind CSS 4
-- Tailwind `dark:` variants follow the `.dark` class set by next-themes
-- Vitest for the shared site helpers and the locale negotiation
-- Bun as package manager
-
-### Layout
-
-- `app/[locale]/_components/` page sections and shared UI, `app/[locale]/_legal/` the privacy and terms route factory
-- `lib/site.ts` origin, email, Instagram and hreflang helpers used by the layout, legal pages, sitemap and worker; `lib/content.ts` the project and team data
-- `i18n/` routing and `Accept-Language` negotiation (`@formatjs/intl-localematcher` with `negotiator`), shared with the worker
+`verify:export` is a script, not workflow shell, because a half-written export replaces the live site as happily as a whole one, and a script also runs locally.
 
 ## Deployment
 
-The site is served by Cloudflare Workers static assets (`wrangler.jsonc`, Worker `haccoo`) on the `haccoo.dev` and `www.haccoo.dev` custom domains. `worker/index.ts` redirects `www.haccoo.dev` to `haccoo.dev` (301, path and query kept) and sends `/` to the best matching locale of `Accept-Language` (`/en/` when nothing matches); everything else is a file from `out/`, with cache headers from `public/_headers`.
+A push to `main` runs `deploy.yml`: it builds, runs `verify:export` and deploys through the `cloudflare` action of [deploy-actions](https://github.com/Jubstaaa/deploy-actions), with the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` secrets. Pull requests run the quality gate, the worker typecheck and Lighthouse CI.
 
-A push to `main` runs `.github/workflows/deploy.yml`: it installs, builds the static export, runs `verify:export` and hands the result to [`Jubstaaa/deploy-actions/cloudflare`](https://github.com/Jubstaaa/deploy-actions), which runs `wrangler deploy`. The workflow reads the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` repository secrets. Until this existed the deploy ran from a laptop, so nothing recorded which commit was live. `.github/workflows/ci.yml` runs the quality gate, `verify:export`, the worker typecheck and Lighthouse CI on every pull request, and `.github/workflows/rollback.yml` serves a previous version on demand (manual run, empty version rolls back one step).
-
-Lighthouse CI (`bun run lighthouse` after a build; `lighthouserc.json`) audits the English and Turkish home pages and the privacy page from `out/` and fails below 0.9 for performance, 0.95 for accessibility and best practices, and 1 for SEO. CI runs it through the shared `lighthouse` workflow of deploy-actions, one parallel job per page.
-
-`verify:export` is a script rather than a block of shell inside the workflow because the thing it guards against is real: a half-written export replaces the live site exactly as happily as a whole one. Being a script, it also runs locally before you push.
-
-As a fallback, deploy by hand with:
-
-```sh
-CLOUDFLARE_ACCOUNT_ID=3f3477575d9d049c84f20acfccb9a89a bun run deploy
-```
+To roll back, run the `rollback.yml` workflow; an empty version goes back one step. As a fallback, deploy by hand with `bun run deploy` and `CLOUDFLARE_ACCOUNT_ID` set.
 
 ## License
 
