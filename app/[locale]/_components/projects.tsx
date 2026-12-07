@@ -1,5 +1,5 @@
+import { ChevronRight } from 'lucide-react'
 import { getLocale, getTranslations } from 'next-intl/server'
-import { HiChevronRight } from 'react-icons/hi'
 
 import { projects } from '@/lib/content'
 
@@ -69,7 +69,7 @@ export async function Projects() {
 
                                     {project.link && (
                                         <div className="mt-4 flex items-center justify-end">
-                                            <HiChevronRight className="w-5 h-5 text-muted-foreground group-hover:text-primary group-hover:translate-x-1 transition-all" />
+                                            <ChevronRight className="w-5 h-5 text-muted-foreground group-hover:text-primary group-hover:translate-x-1 transition-all" />
                                         </div>
                                     )}
                                 </div>

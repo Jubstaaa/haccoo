@@ -1,7 +1,8 @@
+import { faGithub, faLinkedin } from '@fortawesome/free-brands-svg-icons'
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
+import { Globe, Mail } from 'lucide-react'
 import { getLocale, getTranslations } from 'next-intl/server'
 import Image from 'next/image'
-import { FaGithub, FaLinkedin } from 'react-icons/fa'
-import { HiOutlineGlobeAlt, HiOutlineMail } from 'react-icons/hi'
 
 import { team } from '@/lib/content'
 
@@ -65,7 +66,10 @@ export async function Team() {
                                         rel="noopener noreferrer"
                                         target="_blank"
                                         title={t('social.github')}>
-                                        <FaGithub className="w-5 h-5 text-muted-foreground group-hover/social:text-primary transition-colors" />
+                                        <FontAwesomeIcon
+                                            className="w-5 h-5 text-muted-foreground group-hover/social:text-primary transition-colors"
+                                            icon={faGithub}
+                                        />
                                     </a>
                                     <a
                                         className="w-10 h-10 rounded-lg bg-secondary hover:bg-primary/10 flex items-center justify-center transition-colors group/social"
@@ -73,7 +77,10 @@ export async function Team() {
                                         rel="noopener noreferrer"
                                         target="_blank"
                                         title={t('social.linkedin')}>
-                                        <FaLinkedin className="w-5 h-5 text-muted-foreground group-hover/social:text-primary transition-colors" />
+                                        <FontAwesomeIcon
+                                            className="w-5 h-5 text-muted-foreground group-hover/social:text-primary transition-colors"
+                                            icon={faLinkedin}
+                                        />
                                     </a>
                                     {member.website && (
                                         <a
@@ -82,14 +89,14 @@ export async function Team() {
                                             rel="noopener noreferrer"
                                             target="_blank"
                                             title={t('social.website')}>
-                                            <HiOutlineGlobeAlt className="w-5 h-5 text-muted-foreground group-hover/social:text-primary transition-colors" />
+                                            <Globe className="w-5 h-5 text-muted-foreground group-hover/social:text-primary transition-colors" />
                                         </a>
                                     )}
                                     <a
                                         className="w-10 h-10 rounded-lg bg-secondary hover:bg-primary/10 flex items-center justify-center transition-colors group/social"
                                         href={`mailto:${member.email}`}
                                         title={t('social.email')}>
-                                        <HiOutlineMail className="w-5 h-5 text-muted-foreground group-hover/social:text-primary transition-colors" />
+                                        <Mail className="w-5 h-5 text-muted-foreground group-hover/social:text-primary transition-colors" />
                                     </a>
                                 </div>
                             </div>

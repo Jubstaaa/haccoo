@@ -1,7 +1,8 @@
 'use client'
 
+import { faInstagram } from '@fortawesome/free-brands-svg-icons'
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { useTranslations } from 'next-intl'
-import { FaInstagram } from 'react-icons/fa'
 
 import { Link } from '@/i18n/navigation'
 import { EMAIL, INSTAGRAM_HANDLE, INSTAGRAM_URL } from '@/lib/site'
@@ -87,7 +88,10 @@ export function Footer() {
                                     href={INSTAGRAM_URL}
                                     rel="noopener noreferrer"
                                     target="_blank">
-                                    <FaInstagram className="w-4 h-4" />
+                                    <FontAwesomeIcon
+                                        className="w-4 h-4"
+                                        icon={faInstagram}
+                                    />
                                     {INSTAGRAM_HANDLE}
                                 </a>
                             </li>

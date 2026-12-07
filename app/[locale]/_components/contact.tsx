@@ -1,6 +1,7 @@
+import { faInstagram } from '@fortawesome/free-brands-svg-icons'
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
+import { Mail, MapPin } from 'lucide-react'
 import { getLocale, getTranslations } from 'next-intl/server'
-import { FaInstagram } from 'react-icons/fa'
-import { HiOutlineLocationMarker, HiOutlineMail } from 'react-icons/hi'
 
 import { EMAIL, INSTAGRAM_HANDLE, INSTAGRAM_URL } from '@/lib/site'
 
@@ -20,7 +21,7 @@ export async function Contact() {
                         className="flex flex-col items-center text-center p-6 rounded-xl hover:bg-secondary/50 transition-colors group"
                         href={`mailto:${EMAIL}`}>
                         <div className="w-16 h-16 rounded-lg bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center mb-4">
-                            <HiOutlineMail className="w-8 h-8 text-white" />
+                            <Mail className="w-8 h-8 text-white" />
                         </div>
                         <div className="font-medium mb-1">{t('email')}</div>
                         <div className="text-sm text-muted-foreground group-hover:text-primary transition-colors">
@@ -30,7 +31,7 @@ export async function Contact() {
 
                     <div className="flex flex-col items-center text-center p-6 rounded-xl">
                         <div className="w-16 h-16 rounded-lg bg-gradient-to-br from-purple-600 to-pink-500 flex items-center justify-center mb-4">
-                            <HiOutlineLocationMarker className="w-8 h-8 text-white" />
+                            <MapPin className="w-8 h-8 text-white" />
                         </div>
                         <div className="font-medium mb-1">{t('location')}</div>
                         <div className="text-sm text-muted-foreground">
@@ -44,7 +45,10 @@ export async function Contact() {
                         rel="noopener noreferrer"
                         target="_blank">
                         <div className="w-16 h-16 rounded-lg bg-gradient-to-br from-pink-500 to-indigo-500 flex items-center justify-center mb-4">
-                            <FaInstagram className="w-8 h-8 text-white" />
+                            <FontAwesomeIcon
+                                className="w-8 h-8 text-white"
+                                icon={faInstagram}
+                            />
                         </div>
                         <div className="font-medium mb-1">{t('instagram')}</div>
                         <div className="text-sm text-muted-foreground group-hover:text-primary transition-colors">

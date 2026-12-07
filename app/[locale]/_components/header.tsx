@@ -1,9 +1,15 @@
 'use client'
 
+import { Menu, X } from 'lucide-react'
 import { useTranslations } from 'next-intl'
 import * as React from 'react'
-import { HiOutlineMenu, HiOutlineX } from 'react-icons/hi'
 
+import { Button } from '@/components/ui/button'
+import {
+    Collapsible,
+    CollapsibleContent,
+    CollapsibleTrigger,
+} from '@/components/ui/collapsible'
 import { Link } from '@/i18n/navigation'
 
 import { LocaleSwitcher } from './locale-switcher'
@@ -36,44 +42,48 @@ export function Header() {
                     ? 'bg-background/80 backdrop-blur-md border-b border-border'
                     : 'bg-transparent'
             }`}>
-            <nav className="container mx-auto px-6 py-4">
-                <div className="flex items-center justify-between relative">
-                    <Link className="flex items-center" href="/">
-                        <ThemeLogo priority />
-                    </Link>
+            <Collapsible
+                asChild
+                onOpenChange={setIsMobileMenuOpen}
+                open={isMobileMenuOpen}>
+                <nav className="container mx-auto px-6 py-4">
+                    <div className="flex items-center justify-between relative">
+                        <Link className="flex items-center" href="/">
+                            <ThemeLogo priority />
+                        </Link>
 
-                    <div className="hidden md:flex items-center gap-8 absolute left-1/2 -translate-x-1/2">
-                        {NAV.map(item => (
-                            <Link
-                                className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
-                                href={`/#${item}`}
-                                key={item}>
-                                {t(item)}
-                            </Link>
-                        ))}
+                        <div className="hidden md:flex items-center gap-8 absolute left-1/2 -translate-x-1/2">
+                            {NAV.map(item => (
+                                <Link
+                                    className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
+                                    href={`/#${item}`}
+                                    key={item}>
+                                    {t(item)}
+                                </Link>
+                            ))}
+                        </div>
+
+                        <div className="flex items-center gap-3">
+                            <ThemeToggle />
+                            <LocaleSwitcher />
+
+                            <CollapsibleTrigger asChild>
+                                <Button
+                                    aria-label="Toggle menu"
+                                    className="border-0 bg-secondary/50 text-foreground hover:bg-secondary md:hidden"
+                                    size="icon-lg"
+                                    variant="secondary">
+                                    {isMobileMenuOpen ? (
+                                        <X className="size-5" />
+                                    ) : (
+                                        <Menu className="size-5" />
+                                    )}
+                                </Button>
+                            </CollapsibleTrigger>
+                        </div>
                     </div>
 
-                    <div className="flex items-center gap-3">
-                        <ThemeToggle />
-                        <LocaleSwitcher />
-
-                        <button
-                            aria-label="Toggle menu"
-                            className="md:hidden p-2 rounded-lg bg-secondary/50 hover:bg-secondary transition-colors"
-                            onClick={() => {
-                                setIsMobileMenuOpen(open => !open)
-                            }}>
-                            {isMobileMenuOpen ? (
-                                <HiOutlineX className="w-5 h-5" />
-                            ) : (
-                                <HiOutlineMenu className="w-5 h-5" />
-                            )}
-                        </button>
-                    </div>
-                </div>
-
-                {isMobileMenuOpen && (
-                    <div className="md:hidden mt-4 pb-4 border-t border-border pt-4">
+                    <CollapsibleContent className="md:hidden mt-4 pb-4 border-t border-border pt-4">
                         <div className="flex flex-col gap-4">
                             {NAV.map(item => (
                                 <Link
@@ -87,9 +97,9 @@ export function Header() {
                                 </Link>
                             ))}
                         </div>
-                    </div>
-                )}
-            </nav>
+                    </CollapsibleContent>
+                </nav>
+            </Collapsible>
         </header>
     )
 }

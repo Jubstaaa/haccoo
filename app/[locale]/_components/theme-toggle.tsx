@@ -1,20 +1,24 @@
 'use client'
 
+import { Moon, Sun } from 'lucide-react'
 import { useTheme } from 'next-themes'
-import { HiOutlineMoon, HiOutlineSun } from 'react-icons/hi'
+
+import { Button } from '@/components/ui/button'
 
 export function ThemeToggle() {
     const { resolvedTheme, setTheme } = useTheme()
 
     return (
-        <button
+        <Button
             aria-label="Toggle theme"
-            className="p-2 rounded-lg bg-secondary/50 hover:bg-secondary transition-colors"
+            className="border-0 bg-secondary/50 text-foreground hover:bg-secondary"
             onClick={() => {
                 setTheme(resolvedTheme === 'dark' ? 'light' : 'dark')
-            }}>
-            <HiOutlineSun className="hidden w-5 h-5 dark:block" />
-            <HiOutlineMoon className="w-5 h-5 dark:hidden" />
-        </button>
+            }}
+            size="icon-lg"
+            variant="secondary">
+            <Sun className="hidden size-5 dark:block" />
+            <Moon className="size-5 dark:hidden" />
+        </Button>
     )
 }
