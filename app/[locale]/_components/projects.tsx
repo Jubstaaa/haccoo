@@ -42,8 +42,8 @@ export async function Projects() {
                                         <span
                                             className={`text-xs font-semibold px-3 py-1 rounded-full ${
                                                 project.statusKey === 'active'
-                                                    ? 'bg-emerald-500 text-white'
-                                                    : 'bg-amber-500 text-white'
+                                                    ? 'bg-emerald-700 text-white'
+                                                    : 'bg-amber-700 text-white'
                                             }`}>
                                             {t(`status.${project.statusKey}`)}
                                         </span>
