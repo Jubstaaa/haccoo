@@ -195,36 +195,40 @@ html {
     }
 }
 
-.animate-fade-in {
-    animation: fade-in 0.5s ease-out;
-}
+/* Entrance animations run only for visitors who have not asked for reduced motion;
+   the others get the final state at once. */
+@media (prefers-reduced-motion: no-preference) {
+    .animate-fade-in {
+        animation: fade-in 0.5s ease-out;
+    }
 
-.animate-fade-in-up {
-    animation: fade-in-up 0.6s ease-out;
-}
+    .animate-fade-in-up {
+        animation: fade-in-up 0.6s ease-out;
+    }
 
-.animate-fade-in-down {
-    animation: fade-in-down 0.6s ease-out;
-}
+    .animate-fade-in-down {
+        animation: fade-in-down 0.6s ease-out;
+    }
 
-.delay-200 {
-    animation-delay: 0.2s;
-    opacity: 0;
-    animation-fill-mode: forwards;
-}
+    .delay-200 {
+        animation-delay: 0.2s;
+        opacity: 0;
+        animation-fill-mode: forwards;
+    }
 
-.delay-300 {
-    animation-delay: 0.3s;
-    opacity: 0;
-    animation-fill-mode: forwards;
-}
+    .delay-300 {
+        animation-delay: 0.3s;
+        opacity: 0;
+        animation-fill-mode: forwards;
+    }
 
-.delay-500 {
-    animation-delay: 0.5s;
-    opacity: 0;
-    animation-fill-mode: forwards;
-}
+    .delay-500 {
+        animation-delay: 0.5s;
+        opacity: 0;
+        animation-fill-mode: forwards;
+    }
 
-.delay-1000 {
-    animation-delay: 1s;
+    .delay-1000 {
+        animation-delay: 1s;
+    }
 }
