@@ -22,7 +22,7 @@ jobs:
     deploy:
         needs: ci
         if: ${{ !cancelled() }}
-        uses: Jubstaaa/deploy-actions/.github/workflows/cloudflare-deploy.yml@3ce19a37c595d20ba351a5ee97a060daaf795ef1 # v6.2.1
+        uses: Jubstaaa/deploy-actions/.github/workflows/cloudflare-deploy.yml@9aa13499d2d2d49bc3994a87456b7347c8bf4ffc # v7.0.0
         permissions:
             contents: read
             issues: write
@@ -34,3 +34,17 @@ jobs:
         secrets:
             CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
             CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
+    smoke:
+        needs: deploy
+        if: ${{ needs.deploy.result == 'success' }}
+        permissions:
+            contents: read
+        uses: Jubstaaa/deploy-actions/.github/workflows/playwright-smoke.yml@9aa13499d2d2d49bc3994a87456b7347c8bf4ffc # v7.0.0
+        with:
+            base-urls: https://haccoo.dev
+            wait-for-url: 60
+            paths: |
+                /en/
+                /tr/
+                /en/privacy/
