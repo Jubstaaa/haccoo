@@ -5,6 +5,8 @@
         "keywords": "haccoo, yazılım, teknoloji, dijital çözümler, web geliştirme, mobil uygulama, waqt, dreamlio, hakan balcılar, ilker balcılar"
     },
     "header": {
+        "toggleMenu": "Menüyü aç veya kapat",
+        "toggleTheme": "Temayı değiştir",
         "nav": {
             "home": "Ana Sayfa",
             "projects": "Projeler",

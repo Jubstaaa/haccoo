@@ -21,7 +21,7 @@ const NAV = ['projects', 'team', 'contact'] as const
 export function Header() {
     const [isScrolled, setIsScrolled] = React.useState(false)
     const [isMobileMenuOpen, setIsMobileMenuOpen] = React.useState(false)
-    const t = useTranslations('header.nav')
+    const t = useTranslations('header')
 
     React.useEffect(() => {
         const handleScroll = () => {
@@ -49,7 +49,7 @@ export function Header() {
                 <nav className="container mx-auto px-6 py-4">
                     <div className="flex items-center justify-between relative">
                         <Link className="flex items-center" href="/">
-                            <ThemeLogo priority />
+                            <ThemeLogo />
                         </Link>
 
                         <div className="hidden md:flex items-center gap-8 absolute left-1/2 -translate-x-1/2">
@@ -58,7 +58,7 @@ export function Header() {
                                     className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
                                     href={`/#${item}`}
                                     key={item}>
-                                    {t(item)}
+                                    {t(`nav.${item}`)}
                                 </Link>
                             ))}
                         </div>
@@ -69,7 +69,7 @@ export function Header() {
 
                             <CollapsibleTrigger asChild>
                                 <Button
-                                    aria-label="Toggle menu"
+                                    aria-label={t('toggleMenu')}
                                     className="border-0 bg-secondary/50 text-foreground hover:bg-secondary md:hidden"
                                     size="icon-lg"
                                     variant="secondary">
@@ -93,7 +93,7 @@ export function Header() {
                                     onClick={() => {
                                         setIsMobileMenuOpen(false)
                                     }}>
-                                    {t(item)}
+                                    {t(`nav.${item}`)}
                                 </Link>
                             ))}
                         </div>

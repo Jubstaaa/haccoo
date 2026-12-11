@@ -1,10 +1,6 @@
 import { preferredLocale } from '../i18n/negotiate'
 import { SITE_URL } from '../lib/site'
 
-interface Env {
-    ASSETS: Fetcher
-}
-
 const CANONICAL_HOST = new URL(SITE_URL).hostname
 
 export default {
