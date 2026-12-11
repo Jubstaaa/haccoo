@@ -5,6 +5,8 @@
         "keywords": "haccoo, software, technology, digital solutions, web development, mobile app, waqt, dreamlio, hakan balcilar, ilker balcilar"
     },
     "header": {
+        "toggleMenu": "Toggle menu",
+        "toggleTheme": "Toggle theme",
         "nav": {
             "home": "Home",
             "projects": "Projects",
