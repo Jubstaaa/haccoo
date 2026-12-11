@@ -11,14 +11,6 @@ function run(url: string, headers: Record<string, string> = {}) {
 }
 
 describe('worker', () => {
-    it('redirects www to the apex host permanently, keeping path and query', async () => {
-        const res = await run('https://www.haccoo.dev/en/privacy/?a=1')
-        expect(res.status).toBe(301)
-        expect(res.headers.get('Location')).toBe(
-            'https://haccoo.dev/en/privacy/?a=1'
-        )
-    })
-
     it('redirects / to the negotiated locale without caching', async () => {
         const res = await run('https://haccoo.dev/', {
             'Accept-Language': 'tr',

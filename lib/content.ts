@@ -13,7 +13,6 @@ interface Project {
 
 interface TeamMember {
     avatar: StaticImageData
-    email: string
     github: string
     gradient: string
     key: string
@@ -56,7 +55,6 @@ export const projects: Project[] = [
 export const team: TeamMember[] = [
     {
         avatar: hakanAvatar,
-        email: 'hakanberkbalcilar@gmail.com',
         github: 'https://github.com/hakanberkbalcilar',
         gradient: 'from-blue-500 to-cyan-500',
         key: 'hakan',
@@ -66,7 +64,6 @@ export const team: TeamMember[] = [
     },
     {
         avatar: ilkerAvatar,
-        email: 'ilkerbalcilar@gmail.com',
         github: 'https://github.com/Jubstaaa',
         gradient: 'from-purple-500 to-pink-500',
         key: 'ilker',

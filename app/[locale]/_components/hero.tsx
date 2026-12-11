@@ -1,5 +1,7 @@
 import { getLocale, getTranslations } from 'next-intl/server'
 
+import { projects } from '@/lib/content'
+
 export async function Hero() {
     const locale = await getLocale()
     const t = await getTranslations({ locale, namespace: 'hero' })
@@ -37,7 +39,7 @@ export async function Hero() {
                     <div className="mt-20 grid grid-cols-2 md:grid-cols-3 gap-8 max-w-2xl mx-auto animate-fade-in-up delay-500">
                         <div>
                             <div className="text-3xl md:text-4xl font-bold mb-2">
-                                3
+                                {projects.length}
                             </div>
                             <div className="text-sm text-muted-foreground">
                                 {t('stats.projects')}
