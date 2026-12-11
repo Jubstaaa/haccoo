@@ -45,7 +45,7 @@
         "zod": "^4.6.7"
     },
     "devDependencies": {
-        "@jubstaa/config": "^3.19.0",
+        "@jubstaa/config": "^3.25.0",
         "@lhci/cli": "0.16.1",
         "@tailwindcss/postcss": "^4",
         "@types/negotiator": "^0.6.5",
