@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
-import { preferredLocale } from '../i18n/negotiate'
+import { negotiateLocale, preferredLocale } from '../i18n/negotiate'
 
 describe('preferredLocale', () => {
     it.each([
@@ -16,5 +16,23 @@ describe('preferredLocale', () => {
         ['not a language!!', 'en'],
     ])('%s -> %s', (header, expected) => {
         expect(preferredLocale(header)).toBe(expected)
+    })
+})
+
+describe('negotiateLocale', () => {
+    it('lets a valid NEXT_LOCALE cookie win over Accept-Language', () => {
+        expect(negotiateLocale('a=1; NEXT_LOCALE=tr', 'en')).toBe('tr')
+    })
+
+    it('ignores an unsupported cookie value', () => {
+        expect(negotiateLocale('NEXT_LOCALE=xx', 'tr')).toBe('tr')
+    })
+
+    it('falls back to Accept-Language without a cookie', () => {
+        expect(negotiateLocale(null, 'tr-TR')).toBe('tr')
+    })
+
+    it('falls back to the default for nothing usable', () => {
+        expect(negotiateLocale(null, null)).toBe('en')
     })
 })
