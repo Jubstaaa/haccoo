@@ -33,6 +33,7 @@
         "@fortawesome/react-fontawesome": "^3.5.0",
         "class-variance-authority": "^0.7.1",
         "cn": "^0.5.2",
+        "cookie": "^2.0.1",
         "lucide-react": "^1.88.0",
         "negotiator": "^1.1.0",
         "next": "16.4.6",

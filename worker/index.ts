@@ -1,4 +1,4 @@
-import { preferredLocale } from '../i18n/negotiate'
+import { negotiateLocale } from '../i18n/negotiate'
 
 export default {
     async fetch(request, env) {
@@ -8,8 +8,8 @@ export default {
             return new Response(null, {
                 headers: {
                     'Cache-Control': 'no-store',
-                    'Location': `/${preferredLocale(request.headers.get('Accept-Language'))}/`,
-                    'Vary': 'Accept-Language',
+                    'Location': `/${negotiateLocale(request.headers.get('Cookie'), request.headers.get('Accept-Language'))}/`,
+                    'Vary': 'Accept-Language, Cookie',
                 },
                 status: 302,
             })
