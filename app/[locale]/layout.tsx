@@ -59,14 +59,6 @@ export async function generateMetadata({
         openGraph: {
             alternateLocale: locale === 'tr' ? 'en_US' : 'tr_TR',
             description: t('description'),
-            images: [
-                {
-                    alt: t('title'),
-                    height: 630,
-                    url: `${SITE_URL}/og-image.png`,
-                    width: 1200,
-                },
-            ],
             locale: locale === 'tr' ? 'tr_TR' : 'en_US',
             siteName: SITE_NAME,
             title: t('title'),
@@ -93,7 +85,6 @@ export async function generateMetadata({
             card: 'summary_large_image',
             creator: '@haccoodev',
             description: t('description'),
-            images: [`${SITE_URL}/og-image.png`],
             title: t('title'),
         },
     }
