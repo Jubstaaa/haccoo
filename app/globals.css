@@ -5,12 +5,7 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
-/* ========================================
-   Haccoo Design System - CSS Variables
-   ======================================== */
-
 :root {
-    /* Colors - Light Mode */
     --background: 0 0% 100%;
     --foreground: 240 10% 3.9%;
     --card: 0 0% 100%;
@@ -32,12 +27,10 @@
     --ring: 240 5.9% 10%;
     --radius: 0.5rem;
 
-    /* Brand Colors */
     --brand-primary: 217 91% 60%;
     --brand-secondary: 271 91% 65%;
     --brand-accent: 142 71% 45%;
 
-    /* Spacing */
     --spacing-xs: 0.5rem;
     --spacing-sm: 0.75rem;
     --spacing-md: 1rem;
@@ -46,7 +39,6 @@
     --spacing-2xl: 3rem;
     --spacing-3xl: 4rem;
 
-    /* Typography */
     --font-size-xs: 0.75rem;
     --font-size-sm: 0.875rem;
     --font-size-base: 1rem;
@@ -57,7 +49,6 @@
     --font-size-4xl: 2.25rem;
     --font-size-5xl: 3rem;
 
-    /* Animation */
     --animation-duration-fast: 150ms;
     --animation-duration-normal: 300ms;
     --animation-duration-slow: 500ms;
@@ -110,11 +101,9 @@
 }
 
 @theme inline {
-    /* Font Families */
     --font-sans: var(--font-geist-sans);
     --font-mono: var(--font-geist-mono);
 
-    /* Colors */
     --color-background: hsl(var(--background));
     --color-foreground: hsl(var(--foreground));
     --color-card: hsl(var(--card));
@@ -139,7 +128,6 @@
     --color-brand-accent: hsl(var(--brand-accent));
 }
 
-/* Base Styles */
 * {
     border-color: hsl(var(--border));
 }
@@ -152,18 +140,15 @@ body {
         'calt' 1;
 }
 
-/* Smooth Scrolling */
 html {
     scroll-behavior: smooth;
 }
 
-/* Selection */
 ::selection {
     background-color: hsl(var(--brand-primary) / 0.2);
     color: hsl(var(--foreground));
 }
 
-/* Animations */
 @keyframes fade-in {
     from {
         opacity: 0;
@@ -195,8 +180,6 @@ html {
     }
 }
 
-/* Entrance animations run only for visitors who have not asked for reduced motion;
-   the others get the final state at once. */
 @media (prefers-reduced-motion: no-preference) {
     .animate-fade-in {
         animation: fade-in 0.5s ease-out;
