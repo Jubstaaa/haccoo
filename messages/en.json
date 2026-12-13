@@ -105,7 +105,7 @@
             "description": "How HACCOO's mobile apps collect, use and protect your information."
         },
         "title": "Privacy Policy",
-        "effective": "Effective as of October 23, 2026",
+        "effective": "Effective as of {date, date, long}",
         "intro": "This privacy policy applies to the mobile apps published by HACCOO (\"we\", \"us\") that link to this page (each an \"App\"). The Apps are provided free of charge, some of them are supported by ads, and they are provided \"as is\". Some Apps have their own privacy policy; where they do, that policy applies instead.",
         "sections": [
             {
@@ -219,7 +219,7 @@
             "description": "The end user license agreement and terms of use for HACCOO's mobile apps."
         },
         "title": "End User License Agreement & Terms of Use",
-        "effective": "Last updated: November 5, 2026",
+        "effective": "Last updated: {date, date, long}",
         "intro": "This End User License Agreement (\"Agreement\") is a binding legal agreement between you and HACCOO (represented by Hakan Berk Balcılar). It governs your use of the mobile apps published by HACCOO that link to this page (each an \"App\"), made available through the Apple App Store or Google Play Store. Some Apps have their own terms; where they do, those terms apply instead. By installing or using an App, you agree to be bound by this Agreement.",
         "sections": [
             {

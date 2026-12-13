@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 
 import { getTranslations, setRequestLocale } from 'next-intl/server'
 
-import { parseLegalSections } from '@/lib/legal'
+import { LEGAL_UPDATED, parseLegalSections } from '@/lib/legal'
 import { alternatesFor, EMAIL } from '@/lib/site'
 
 import { Footer } from '../_components/footer'
@@ -64,7 +64,7 @@ async function LegalPage({ locale, namespace }: LegalPageProps) {
                         {t('title')}
                     </h1>
                     <p className="text-sm text-muted-foreground mb-10">
-                        {t('effective')}
+                        {t('effective', { date: LEGAL_UPDATED[namespace] })}
                     </p>
                     <p className="text-muted-foreground leading-relaxed mb-10">
                         {t('intro')}

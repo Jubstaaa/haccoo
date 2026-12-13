@@ -15,6 +15,17 @@ export default {
             })
         }
 
+        if (isPagePathWithoutSlash(url.pathname)) {
+            return Response.redirect(
+                `${url.origin}${url.pathname}/${url.search}`,
+                308
+            )
+        }
+
         return env.ASSETS.fetch(request)
     },
 } satisfies ExportedHandler<Env>
+
+function isPagePathWithoutSlash(pathname: string): boolean {
+    return !pathname.endsWith('/') && !pathname.split('/').at(-1)?.includes('.')
+}

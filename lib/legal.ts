@@ -9,6 +9,11 @@ const sectionSchema = z.object({
 
 const sectionsSchema = z.array(sectionSchema).min(1)
 
+export const LEGAL_UPDATED = {
+    privacy: new Date('2026-10-23T00:00:00Z'),
+    terms: new Date('2026-11-05T00:00:00Z'),
+}
+
 export type LegalSection = z.infer<typeof sectionSchema>
 
 export function parseLegalSections(raw: unknown): LegalSection[] {

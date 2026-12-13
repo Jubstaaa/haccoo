@@ -42,4 +42,19 @@ describe('worker', () => {
 
         expect(await res.text()).toBe('asset')
     })
+
+    it('redirects a page path without its trailing slash permanently', async () => {
+        const res = await run('https://haccoo.dev/en/privacy?ref=x')
+
+        expect(res.status).toBe(308)
+        expect(res.headers.get('Location')).toBe(
+            'https://haccoo.dev/en/privacy/?ref=x'
+        )
+    })
+
+    it('passes files to the assets', async () => {
+        const res = await run('https://haccoo.dev/sitemap.xml')
+
+        expect(await res.text()).toBe('asset')
+    })
 })
