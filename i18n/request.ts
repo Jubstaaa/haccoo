@@ -17,5 +17,6 @@ export default getRequestConfig(async ({ requestLocale }) => {
                 default: Record<string, unknown>
             }
         ).default,
+        timeZone: 'UTC',
     }
 })

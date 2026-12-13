@@ -6,16 +6,18 @@ Company website for HACCOO, a small software studio: one localized landing page 
 
 ```mermaid
 flowchart LR
-    visitor[Visitor] --> worker[Cloudflare Worker haccoo]
-    worker -->|www| redirect[301 to haccoo.dev]
+    visitor[Visitor] --> rule[Cloudflare redirect rule]
+    rule -->|www| redirect[301 to haccoo.dev]
+    rule --> worker[Cloudflare Worker haccoo]
     worker -->|/| locale[Accept-Language to /en/ or /tr/]
+    worker -->|/en/privacy| slash[308 to /en/privacy/]
     worker --> assets[Static assets from out/]
     build[next build, output export] --> assets
     content[messages/*.json, lib/content.ts] --> build
     browser[Visitor's browser] --> sentry[Sentry EU]
 ```
 
-A Next.js static export served by Workers static assets. The only code at the edge is `worker/index.ts`, which redirects `www` and picks the locale for `/`; it shares `i18n/` negotiation and `lib/site.ts` with the site, so both agree on locales and URLs. Cache headers come from `public/_headers`. Browser errors go to Sentry (EU region, project `haccoo`) through `@sentry/nextjs` with the privacy options in `lib/sentry.ts`; the CSP in `public/_headers` allows the Sentry EU ingest origin for them.
+A Next.js static export served by Workers static assets. A single redirect rule of the `haccoo.dev` zone sends `www.haccoo.dev` to the apex with a 301, keeping path and query. The only code at the edge is `worker/index.ts`, which picks the locale for `/` and permanently redirects a page path without its trailing slash (308); it shares `i18n/` negotiation and `lib/site.ts` with the site, so both agree on locales and URLs. Cache headers come from `public/_headers`. Browser errors go to Sentry (EU region, project `haccoo`) through `@sentry/nextjs` with the privacy options in `lib/sentry.ts`; the CSP in `public/_headers` allows the Sentry EU ingest origin for them.
 
 ## Getting started
 

@@ -105,7 +105,7 @@
             "description": "HACCOO mobil uygulamalarının bilgilerinizi nasıl topladığı, kullandığı ve koruduğu."
         },
         "title": "Gizlilik Politikası",
-        "effective": "Yürürlük tarihi: 23 Ekim 2026",
+        "effective": "Yürürlük tarihi: {date, date, long}",
         "intro": "Bu gizlilik politikası, HACCOO'nun (\"biz\") yayımladığı ve bu sayfaya bağlantı veren mobil uygulamalar (her biri \"Uygulama\") için geçerlidir. Uygulamalar ücretsiz olarak sunulur, bazıları reklamlarla desteklenir ve \"olduğu gibi\" sağlanır. Kendi gizlilik politikası olan uygulamalarda o politika geçerlidir.",
         "sections": [
             {
@@ -219,7 +219,7 @@
             "description": "HACCOO mobil uygulamalarının son kullanıcı lisans sözleşmesi ve kullanım koşulları."
         },
         "title": "Son Kullanıcı Lisans Sözleşmesi ve Kullanım Koşulları",
-        "effective": "Son güncelleme: 5 Kasım 2026",
+        "effective": "Son güncelleme: {date, date, long}",
         "intro": "Bu Son Kullanıcı Lisans Sözleşmesi (\"Sözleşme\"), sizinle HACCOO (Hakan Berk Balcılar tarafından temsil edilir) arasında bağlayıcı bir hukuki sözleşmedir. HACCOO'nun yayımladığı, bu sayfaya bağlantı veren ve Apple App Store veya Google Play Store üzerinden sunulan mobil uygulamaların (her biri \"Uygulama\") kullanımını düzenler. Kendi koşulları olan uygulamalarda o koşullar geçerlidir. Bir Uygulamayı yükleyerek veya kullanarak bu Sözleşmeyle bağlı olmayı kabul edersiniz.",
         "sections": [
             {
