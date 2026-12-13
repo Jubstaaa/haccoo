@@ -17,7 +17,7 @@ flowchart LR
     browser[Visitor's browser] --> sentry[Sentry EU]
 ```
 
-A Next.js static export served by Workers static assets. A single redirect rule of the `haccoo.dev` zone sends `www.haccoo.dev` to the apex with a 301, keeping path and query. The only code at the edge is `worker/index.ts`, which picks the locale for `/` and permanently redirects a page path without its trailing slash (308); it shares `i18n/` negotiation and `lib/site.ts` with the site, so both agree on locales and URLs. Cache headers come from `public/_headers`. Browser errors go to Sentry (EU region, project `haccoo`) through `@sentry/nextjs` with the privacy options in `lib/sentry.ts`; the CSP in `public/_headers` allows the Sentry EU ingest origin for them.
+A Next.js static export served by Workers static assets. A single redirect rule of the `haccoo.dev` zone sends `www.haccoo.dev` to the apex with a 301, keeping path and query. The only code at the edge is `worker/index.ts`, which picks the locale for `/` and permanently redirects a page path without its trailing slash (308); it shares `i18n/` negotiation and `lib/site.ts` with the site, so both agree on locales and URLs. Cache headers come from `public/_headers`. Browser errors go to Sentry (EU region, project `haccoo`) through `@sentry/nextjs` with the shared privacy options of `@jubstaa/config/sentry` (`lib/sentry.ts`); the CSP in `public/_headers` allows the Sentry EU ingest origin for them.
 
 ## Getting started
 
@@ -27,7 +27,7 @@ Requires Docker only.
 docker compose up --watch
 ```
 
-This installs the dependencies inside the container and serves the site on http://localhost:3000/en/ with hot reload; changing `package.json` or `bun.lock` restarts it. The locale redirect on `/` lives in the Worker, so the dev server starts at a locale path. The first run also installs the lefthook hooks of [configs](https://github.com/Jubstaaa/configs), which run in the container: ESLint and Prettier on the staged files before each commit, and `typecheck` before each push. If the hooks are missing, write them with `docker compose run --rm dev bunx lefthook install`.
+This installs the dependencies inside the container and serves the site on http://localhost:3000/en/ with hot reload; changing `package.json` or `bun.lock` restarts it. The locale redirect on `/` lives in the Worker, so the dev server starts at a locale path. The first run also installs the lefthook hooks of [configs](https://github.com/Jubstaaa/configs), which run in the container: ESLint and Prettier on the staged files before each commit, and `verify`, `audit` and alint before each push. If the hooks are missing, write them with `docker compose run --rm dev bunx lefthook install`.
 
 ### Environment
 
@@ -48,7 +48,7 @@ Each step is also its own script, for example `docker compose run --rm dev bun r
 
 ## Deployment
 
-A push to `main` that changes the site runs `deploy.yml`: it runs CI on that commit, then the `cloudflare-deploy` workflow of [deploy-actions](https://github.com/Jubstaaa/deploy-actions) builds, runs `verify:export` and deploys in the `Production` environment, with the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` secrets. After a successful deploy, the same Playwright smoke test checks the live site on five devices (Desktop Chrome, Firefox and Safari, Pixel 7, iPhone 15). Pull requests run the quality gate, a Playwright smoke test of the local build on the same five devices, and Lighthouse CI.
+Every push to `main` runs `ci.yml`; once its `check` passed and when the push changed the site, its `deploy` job runs the `cloudflare-deploy` workflow of [deploy-actions](https://github.com/Jubstaaa/deploy-actions) builds, runs `verify:export` and deploys in the `Production` environment, with the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` secrets. After a successful deploy, the same Playwright smoke test checks the live site in Desktop Chrome and on an iPhone 15. Pull requests run the quality gate, a Playwright smoke test of the local build on the same two devices, and Lighthouse CI.
 
 To roll back, run the `rollback.yml` workflow; an empty version goes back one step. As a fallback, put `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` in `.env` and deploy by hand with `docker compose run --rm dev bun run deploy`; Wrangler cannot log in from the container.
 

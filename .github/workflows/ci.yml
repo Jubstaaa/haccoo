@@ -2,7 +2,8 @@ name: CI
 
 on:
     pull_request:
-    workflow_call:
+    push:
+        branches: [main]
 
 permissions:
     contents: read
@@ -13,7 +14,7 @@ concurrency:
 
 jobs:
     gate:
-        uses: Jubstaaa/deploy-actions/.github/workflows/quality-gate.yml@3637da86f307e3f85c1d91160aa8217009eaea10 # v8.0.3
+        uses: Jubstaaa/deploy-actions/.github/workflows/quality-gate.yml@c2d64fc49b639925efbf86e91a8be51d53125382 # v8.2.0
         with:
             node-version-file: .node-version
             scripts: |
@@ -21,7 +22,7 @@ jobs:
 
     smoke:
         if: ${{ github.event_name == 'pull_request' }}
-        uses: Jubstaaa/deploy-actions/.github/workflows/playwright-smoke.yml@3637da86f307e3f85c1d91160aa8217009eaea10 # v8.0.3
+        uses: Jubstaaa/deploy-actions/.github/workflows/playwright-smoke.yml@c2d64fc49b639925efbf86e91a8be51d53125382 # v8.2.0
         with:
             node-version-file: .node-version
             build-script: build
@@ -34,7 +35,7 @@ jobs:
 
     lighthouse:
         if: ${{ github.event_name == 'pull_request' }}
-        uses: Jubstaaa/deploy-actions/.github/workflows/lighthouse.yml@3637da86f307e3f85c1d91160aa8217009eaea10 # v8.0.3
+        uses: Jubstaaa/deploy-actions/.github/workflows/lighthouse.yml@c2d64fc49b639925efbf86e91a8be51d53125382 # v8.2.0
         with:
             node-version-file: .node-version
 
@@ -48,3 +49,60 @@ jobs:
               with:
                   allowed-skips: ${{ github.event_name != 'pull_request' && 'smoke, lighthouse' || '' }}
                   jobs: ${{ toJSON(needs) }}
+
+    site-changed:
+        if: ${{ github.event_name == 'push' }}
+        runs-on: ubuntu-latest
+        timeout-minutes: 5
+        outputs:
+            site: ${{ steps.filter.outputs.site }}
+        steps:
+            - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+              with:
+                  persist-credentials: false
+            - id: filter
+              uses: dorny/paths-filter@ceb8a2b8f2d89434be7ff52d3de7ec3738c5cc9d # v4.0.3
+              with:
+                  predicate-quantifier: every
+                  filters: |
+                      site:
+                        - '**'
+                        - '!.github/**'
+                        - '!*.md'
+                        - '!renovate.json'
+                        - '!lefthook.yml'
+                        - '!compose.yaml'
+                        - '!.devcontainer/**'
+
+    deploy:
+        needs: [check, site-changed]
+        if: ${{ !cancelled() && github.event_name == 'push' && needs.site-changed.outputs.site == 'true' }}
+        uses: Jubstaaa/deploy-actions/.github/workflows/cloudflare-deploy.yml@c2d64fc49b639925efbf86e91a8be51d53125382 # v8.2.0
+        permissions:
+            contents: read
+            issues: write
+        with:
+            ci-result: ${{ needs.check.result }}
+            url: https://haccoo.dev
+            node-version-file: .node-version
+            check-script: verify:export
+            env: |
+                NEXT_PUBLIC_SENTRY_DSN=${{ vars.NEXT_PUBLIC_SENTRY_DSN }}
+                NEXT_PUBLIC_RELEASE_ID=${{ github.sha }}
+        secrets:
+            CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+            CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
+    deploy-smoke:
+        needs: deploy
+        if: ${{ !cancelled() && needs.deploy.result == 'success' }}
+        permissions:
+            contents: read
+        uses: Jubstaaa/deploy-actions/.github/workflows/playwright-smoke.yml@c2d64fc49b639925efbf86e91a8be51d53125382 # v8.2.0
+        with:
+            base-urls: https://haccoo.dev
+            wait-for-url: 60
+            paths: |
+                /en/
+                /tr/
+                /en/privacy/
