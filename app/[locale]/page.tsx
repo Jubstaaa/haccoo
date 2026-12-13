@@ -13,6 +13,7 @@ interface Props {
 
 export default async function Home({ params }: Props) {
     const { locale } = await params
+
     // eslint-disable-next-line @typescript-eslint/no-deprecated -- next-intl points at next/root-params, which is a routing change and belongs in its own PR
     setRequestLocale(locale)
 

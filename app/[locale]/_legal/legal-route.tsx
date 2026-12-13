@@ -21,10 +21,12 @@ export function createLegalRoute(namespace: LegalPageProps['namespace']) {
     return {
         generateMetadata: async ({ params }: Props): Promise<Metadata> => {
             const { locale } = await params
+
             return generateLegalMetadata({ locale, namespace })
         },
         Page: async ({ params }: Props) => {
             const { locale } = await params
+
             return <LegalPage locale={locale} namespace={namespace} />
         },
     }
@@ -69,14 +71,14 @@ async function LegalPage({ locale, namespace }: LegalPageProps) {
                     </p>
 
                     {sections.map(section => (
-                        <section className="mb-10" key={section.title}>
+                        <section key={section.title} className="mb-10">
                             <h2 className="text-xl font-semibold mb-3">
                                 {section.title}
                             </h2>
                             {section.paragraphs.map(paragraph => (
                                 <p
-                                    className="text-muted-foreground leading-relaxed mb-3"
-                                    key={paragraph}>
+                                    key={paragraph}
+                                    className="text-muted-foreground leading-relaxed mb-3">
                                     {withEmailLink(paragraph)}
                                 </p>
                             ))}
@@ -84,8 +86,8 @@ async function LegalPage({ locale, namespace }: LegalPageProps) {
                                 <ul className="list-disc pl-6 space-y-2 text-muted-foreground">
                                     {section.items.map(item => (
                                         <li
-                                            className="leading-relaxed"
-                                            key={item}>
+                                            key={item}
+                                            className="leading-relaxed">
                                             {withEmailLink(item)}
                                         </li>
                                     ))}
@@ -121,9 +123,9 @@ function withEmailLink(text: string) {
             ? [part]
             : [
                   <a
+                      key={index}
                       className="font-medium text-foreground underline underline-offset-4"
-                      href={`mailto:${EMAIL}`}
-                      key={index}>
+                      href={`mailto:${EMAIL}`}>
                       {EMAIL}
                   </a>,
                   part,

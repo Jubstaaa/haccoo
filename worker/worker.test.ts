@@ -15,6 +15,7 @@ describe('worker', () => {
         const res = await run('https://haccoo.dev/', {
             'Accept-Language': 'tr',
         })
+
         expect(res.status).toBe(302)
         expect(res.headers.get('Location')).toBe('/tr/')
         expect(res.headers.get('Cache-Control')).toBe('no-store')
@@ -26,16 +27,19 @@ describe('worker', () => {
             'Accept-Language': 'en',
             'Cookie': 'NEXT_LOCALE=tr',
         })
+
         expect(res.headers.get('Location')).toBe('/tr/')
     })
 
     it('falls back to the default locale', async () => {
         const res = await run('https://haccoo.dev/')
+
         expect(res.headers.get('Location')).toBe('/en/')
     })
 
     it('passes other requests to the assets', async () => {
         const res = await run('https://haccoo.dev/en/')
+
         expect(await res.text()).toBe('asset')
     })
 })

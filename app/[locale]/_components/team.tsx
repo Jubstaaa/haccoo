@@ -20,8 +20,8 @@ export async function Team() {
                 <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
                     {team.map((member, index) => (
                         <div
-                            className="group relative p-8 rounded-2xl bg-card border border-border hover:border-primary/50 transition-all duration-300 hover:shadow-xl hover:shadow-primary/10"
-                            key={member.key}>
+                            key={member.key}
+                            className="group relative p-8 rounded-2xl bg-card border border-border hover:border-primary/50 transition-all duration-300 hover:shadow-xl hover:shadow-primary/10">
                             <div
                                 className={`absolute inset-0 rounded-2xl bg-gradient-to-br ${member.gradient} opacity-0 group-hover:opacity-5 transition-opacity duration-300`}
                             />
@@ -52,8 +52,8 @@ export async function Team() {
                                 <div className="flex flex-wrap gap-2 mb-4">
                                     {member.skills.map(skill => (
                                         <span
-                                            className="text-xs px-2 py-1 rounded-md bg-secondary text-secondary-foreground"
-                                            key={skill}>
+                                            key={skill}
+                                            className="text-xs px-2 py-1 rounded-md bg-secondary text-secondary-foreground">
                                             {skill}
                                         </span>
                                     ))}

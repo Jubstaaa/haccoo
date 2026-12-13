@@ -25,6 +25,7 @@ describe('alternatesFor', () => {
 
     it('keeps the trailing slash of legal pages', () => {
         const { canonical, languages } = alternatesFor('en', '/terms/')
+
         expect(canonical).toBe('https://haccoo.dev/en/terms/')
         expect(languages.tr).toBe('https://haccoo.dev/tr/terms/')
         expect(languages['x-default']).toBe('https://haccoo.dev/en/terms/')
@@ -34,6 +35,7 @@ describe('alternatesFor', () => {
 describe('jsonLdScript', () => {
     it('escapes angle brackets so data cannot close the script tag', () => {
         const output = jsonLdScript({ name: '</script><b>' })
+
         expect(output).not.toContain('<')
         expect(JSON.parse(output)).toEqual({ name: '</script><b>' })
     })
