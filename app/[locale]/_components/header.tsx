@@ -44,8 +44,8 @@ export function Header() {
             }`}>
             <Collapsible
                 asChild
-                onOpenChange={setIsMobileMenuOpen}
-                open={isMobileMenuOpen}>
+                open={isMobileMenuOpen}
+                onOpenChange={setIsMobileMenuOpen}>
                 <nav className="container mx-auto px-6 py-4">
                     <div className="flex items-center justify-between relative">
                         <Link className="flex items-center" href="/">
@@ -55,9 +55,9 @@ export function Header() {
                         <div className="hidden md:flex items-center gap-8 absolute left-1/2 -translate-x-1/2">
                             {NAV.map(item => (
                                 <Link
+                                    key={item}
                                     className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
-                                    href={`/#${item}`}
-                                    key={item}>
+                                    href={`/#${item}`}>
                                     {t(`nav.${item}`)}
                                 </Link>
                             ))}
@@ -87,9 +87,9 @@ export function Header() {
                         <div className="flex flex-col gap-4">
                             {NAV.map(item => (
                                 <Link
+                                    key={item}
                                     className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors py-2"
                                     href={`/#${item}`}
-                                    key={item}
                                     onClick={() => {
                                         setIsMobileMenuOpen(false)
                                     }}>

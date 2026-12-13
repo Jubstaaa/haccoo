@@ -23,6 +23,7 @@ describe('parseLegalSections', () => {
                 title: 'T',
             },
         ])
+
         expect(section?.links).toHaveLength(1)
     })
 })
@@ -35,6 +36,7 @@ describe.each(NAMESPACES)('%s sections', namespace => {
         expect(turkish).toHaveLength(english.length)
         english.forEach((section, index) => {
             const other = turkish[index]
+
             expect(other?.paragraphs).toHaveLength(section.paragraphs.length)
             expect(other?.items?.length).toBe(section.items?.length)
             expect(other?.links?.map(l => l.href)).toEqual(

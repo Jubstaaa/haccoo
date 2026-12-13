@@ -13,13 +13,13 @@ export function LocaleSwitcher() {
         <div className="flex items-center gap-1">
             {routing.locales.map(code => (
                 <Link
+                    key={code}
                     className={`px-3 py-1.5 text-sm font-medium rounded-md transition-colors ${
                         locale === code
                             ? 'bg-foreground text-background'
                             : 'text-muted-foreground hover:text-foreground hover:bg-secondary'
                     }`}
                     href={pathname}
-                    key={code}
                     locale={code}>
                     {code.toUpperCase()}
                 </Link>

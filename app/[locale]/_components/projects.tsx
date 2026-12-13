@@ -60,8 +60,8 @@ export async function Projects() {
                                     <div className="flex flex-wrap gap-2">
                                         {project.tags.map(tag => (
                                             <span
-                                                className="text-xs px-2 py-1 rounded-md bg-secondary text-secondary-foreground"
-                                                key={tag}>
+                                                key={tag}
+                                                className="text-xs px-2 py-1 rounded-md bg-secondary text-secondary-foreground">
                                                 {tag}
                                             </span>
                                         ))}

@@ -10,7 +10,10 @@ export function alternatesFor(locale: string, path = '') {
     const languages: Record<string, string> = {
         'x-default': pageUrl(routing.defaultLocale, path),
     }
-    for (const code of routing.locales) languages[code] = pageUrl(code, path)
+
+    for (const code of routing.locales) {
+        languages[code] = pageUrl(code, path)
+    }
 
     return { canonical: pageUrl(locale, path), languages }
 }
