@@ -12,9 +12,10 @@ flowchart LR
     worker --> assets[Static assets from out/]
     build[next build, output export] --> assets
     content[messages/*.json, lib/content.ts] --> build
+    browser[Visitor's browser] --> sentry[Sentry EU]
 ```
 
-A Next.js static export served by Workers static assets. The only code at the edge is `worker/index.ts`, which redirects `www` and picks the locale for `/`; it shares `i18n/` negotiation and `lib/site.ts` with the site, so both agree on locales and URLs. Cache headers come from `public/_headers`.
+A Next.js static export served by Workers static assets. The only code at the edge is `worker/index.ts`, which redirects `www` and picks the locale for `/`; it shares `i18n/` negotiation and `lib/site.ts` with the site, so both agree on locales and URLs. Cache headers come from `public/_headers`. Browser errors go to Sentry (EU region, project `haccoo`) through `@sentry/nextjs` with the privacy options in `lib/sentry.ts`; the CSP in `public/_headers` allows the Sentry EU ingest origin for them.
 
 ## Getting started
 
@@ -26,7 +27,14 @@ docker compose up --watch
 
 This installs the dependencies inside the container and serves the site on http://localhost:3000/en/ with hot reload; changing `package.json` or `bun.lock` restarts it. The locale redirect on `/` lives in the Worker, so the dev server starts at a locale path. The first run also installs the lefthook hooks of [configs](https://github.com/Jubstaaa/configs), which run in the container: ESLint and Prettier on the staged files before each commit, and `typecheck` before each push. If the hooks are missing, write them with `docker compose run --rm dev bunx lefthook install`.
 
-No environment variables are needed to build the site.
+### Environment
+
+The site builds without any variable; the deploy sets them.
+
+| Name                     | Purpose                                                                                                                      | Example                                  |
+| ------------------------ | ---------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------- |
+| `NEXT_PUBLIC_SENTRY_DSN` | Sentry DSN for browser errors; empty turns reporting off. The deploy reads it from the repository variable of the same name. | `https://<key>@o0.ingest.de.sentry.io/0` |
+| `NEXT_PUBLIC_RELEASE_ID` | Release the errors are tagged with; the deploy passes the commit SHA.                                                        | `ba51ed9`                                |
 
 Run the same checks as the CI quality gate (format check, lint, typecheck, test, knip, jscpd, depcruise, build and `verify:export`) with:
 
