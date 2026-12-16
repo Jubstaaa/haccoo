@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
     gate:
-        uses: Jubstaaa/deploy-actions/.github/workflows/quality-gate.yml@1f3df5c59c91451c197cf74ef5adbbb132a68f4a # v8.9.0
+        uses: Jubstaaa/deploy-actions/.github/workflows/quality-gate.yml@3324ca42fb1b84713fb9912cfab7cd0a1e5db013 # v8.10.0
         with:
             node-version-file: .node-version
             scripts: |
@@ -22,7 +22,7 @@ jobs:
 
     smoke:
         if: ${{ github.event_name == 'pull_request' }}
-        uses: Jubstaaa/deploy-actions/.github/workflows/playwright-smoke.yml@1f3df5c59c91451c197cf74ef5adbbb132a68f4a # v8.9.0
+        uses: Jubstaaa/deploy-actions/.github/workflows/playwright-smoke.yml@3324ca42fb1b84713fb9912cfab7cd0a1e5db013 # v8.10.0
         with:
             node-version-file: .node-version
             build-script: build
@@ -35,7 +35,7 @@ jobs:
 
     lighthouse:
         if: ${{ github.event_name == 'pull_request' }}
-        uses: Jubstaaa/deploy-actions/.github/workflows/lighthouse.yml@1f3df5c59c91451c197cf74ef5adbbb132a68f4a # v8.9.0
+        uses: Jubstaaa/deploy-actions/.github/workflows/lighthouse.yml@3324ca42fb1b84713fb9912cfab7cd0a1e5db013 # v8.10.0
         with:
             node-version-file: .node-version
 
@@ -77,17 +77,20 @@ jobs:
     deploy:
         needs: [check, site-changed]
         if: ${{ !cancelled() && github.event_name == 'push' && needs.site-changed.outputs.site == 'true' }}
-        uses: Jubstaaa/deploy-actions/.github/workflows/cloudflare-deploy.yml@1f3df5c59c91451c197cf74ef5adbbb132a68f4a # v8.9.0
+        uses: Jubstaaa/deploy-actions/.github/workflows/cloudflare-deploy.yml@3324ca42fb1b84713fb9912cfab7cd0a1e5db013 # v8.10.0
         permissions:
             contents: read
+            id-token: write
             issues: write
         with:
             ci-result: ${{ needs.check.result }}
             url: https://haccoo.dev
             node-version-file: .node-version
             check-script: verify:export
+            infisical-identity-id: c62861eb-3863-4872-b18f-5836b2ef6c07
+            infisical-project-slug: public-env-bix-s
+            infisical-secret-path: /haccoo
             env: |
-                NEXT_PUBLIC_SENTRY_DSN=${{ vars.NEXT_PUBLIC_SENTRY_DSN }}
                 NEXT_PUBLIC_RELEASE_ID=${{ github.sha }}
         secrets:
             CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -98,7 +101,7 @@ jobs:
         if: ${{ !cancelled() && needs.deploy.result == 'success' }}
         permissions:
             contents: read
-        uses: Jubstaaa/deploy-actions/.github/workflows/playwright-smoke.yml@1f3df5c59c91451c197cf74ef5adbbb132a68f4a # v8.9.0
+        uses: Jubstaaa/deploy-actions/.github/workflows/playwright-smoke.yml@3324ca42fb1b84713fb9912cfab7cd0a1e5db013 # v8.10.0
         with:
             base-urls: https://haccoo.dev
             wait-for-url: 60
