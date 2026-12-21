@@ -8,6 +8,7 @@ import {
 } from 'next-intl/server'
 import { Geist, Geist_Mono } from 'next/font/google'
 
+import { localeInfo } from '@/i18n/locales'
 import { routing } from '@/i18n/routing'
 import {
     alternatesFor,
@@ -41,7 +42,7 @@ export async function generateMetadata({
     const { locale } = await params
     const t = await getTranslations({ locale, namespace: 'metadata' })
 
-    const alternates = alternatesFor(locale)
+    const alternates = alternatesFor(locale, '/')
 
     return {
         alternates,
@@ -57,9 +58,11 @@ export async function generateMetadata({
         keywords: t('keywords').split(', '),
         metadataBase: new URL(SITE_URL),
         openGraph: {
-            alternateLocale: locale === 'tr' ? 'en_US' : 'tr_TR',
+            alternateLocale: routing.locales
+                .filter(code => code !== locale)
+                .map(code => localeInfo(code).ogLocale),
             description: t('description'),
-            locale: locale === 'tr' ? 'tr_TR' : 'en_US',
+            locale: localeInfo(locale).ogLocale,
             siteName: SITE_NAME,
             title: t('title'),
             type: 'website',
@@ -147,7 +150,10 @@ export default async function LocaleLayout({
     }
 
     return (
-        <html lang={locale} suppressHydrationWarning>
+        <html
+            dir={localeInfo(locale).rtl ? 'rtl' : 'ltr'}
+            lang={locale}
+            suppressHydrationWarning>
             <head>
                 <script
                     dangerouslySetInnerHTML={{ __html: jsonLdScript(jsonLd) }}
