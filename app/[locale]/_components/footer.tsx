@@ -9,6 +9,15 @@ import { EMAIL, INSTAGRAM_HANDLE, INSTAGRAM_URL } from '@/lib/site'
 
 import { ThemeLogo } from './theme-logo'
 
+const QUICK_LINKS = [
+    { href: '/#projects', key: 'projects' },
+    { href: '/#open-source', key: 'openSource' },
+    { href: '/#team', key: 'team' },
+    { href: '/#contact', key: 'contact' },
+    { href: '/privacy', key: 'privacy' },
+    { href: '/terms', key: 'terms' },
+] as const
+
 export function Footer() {
     const currentYear = new Date().getFullYear()
     const t = useTranslations('footer')
@@ -32,41 +41,15 @@ export function Footer() {
                             {t('quickLinks')}
                         </h3>
                         <ul className="space-y-2">
-                            <li>
-                                <Link
-                                    className="text-sm text-muted-foreground hover:text-foreground transition-colors"
-                                    href="/#projects">
-                                    {t('links.projects')}
-                                </Link>
-                            </li>
-                            <li>
-                                <Link
-                                    className="text-sm text-muted-foreground hover:text-foreground transition-colors"
-                                    href="/#team">
-                                    {t('links.team')}
-                                </Link>
-                            </li>
-                            <li>
-                                <Link
-                                    className="text-sm text-muted-foreground hover:text-foreground transition-colors"
-                                    href="/#contact">
-                                    {t('links.contact')}
-                                </Link>
-                            </li>
-                            <li>
-                                <Link
-                                    className="text-sm text-muted-foreground hover:text-foreground transition-colors"
-                                    href="/privacy">
-                                    {t('links.privacy')}
-                                </Link>
-                            </li>
-                            <li>
-                                <Link
-                                    className="text-sm text-muted-foreground hover:text-foreground transition-colors"
-                                    href="/terms">
-                                    {t('links.terms')}
-                                </Link>
-                            </li>
+                            {QUICK_LINKS.map(link => (
+                                <li key={link.key}>
+                                    <Link
+                                        className="text-sm text-muted-foreground hover:text-foreground transition-colors"
+                                        href={link.href}>
+                                        {t(`links.${link.key}`)}
+                                    </Link>
+                                </li>
+                            ))}
                         </ul>
                     </div>
 

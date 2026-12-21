@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
+import { routing } from '../i18n/routing'
 import { alternatesFor, jsonLdScript, pageUrl } from '../lib/site'
 
 describe('pageUrl', () => {
@@ -13,14 +14,15 @@ describe('pageUrl', () => {
 
 describe('alternatesFor', () => {
     it('lists every locale plus x-default for the home page', () => {
-        expect(alternatesFor('tr')).toEqual({
-            canonical: 'https://haccoo.dev/tr',
-            languages: {
-                'en': 'https://haccoo.dev/en',
-                'tr': 'https://haccoo.dev/tr',
-                'x-default': 'https://haccoo.dev/en',
-            },
-        })
+        const { canonical, languages } = alternatesFor('tr', '/')
+
+        expect(canonical).toBe('https://haccoo.dev/tr/')
+        expect(Object.keys(languages)).toEqual([
+            'x-default',
+            ...routing.locales,
+        ])
+        expect(languages['x-default']).toBe('https://haccoo.dev/en/')
+        expect(languages.ar).toBe('https://haccoo.dev/ar/')
     })
 
     it('keeps the trailing slash of legal pages', () => {

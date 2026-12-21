@@ -16,7 +16,12 @@ import { LocaleSwitcher } from './locale-switcher'
 import { ThemeLogo } from './theme-logo'
 import { ThemeToggle } from './theme-toggle'
 
-const NAV = ['projects', 'team', 'contact'] as const
+const NAV = [
+    { anchor: 'projects', key: 'projects' },
+    { anchor: 'open-source', key: 'openSource' },
+    { anchor: 'team', key: 'team' },
+    { anchor: 'contact', key: 'contact' },
+] as const
 
 export function Header() {
     const [isScrolled, setIsScrolled] = React.useState(false)
@@ -55,10 +60,10 @@ export function Header() {
                         <div className="hidden md:flex items-center gap-8 absolute left-1/2 -translate-x-1/2">
                             {NAV.map(item => (
                                 <Link
-                                    key={item}
+                                    key={item.key}
                                     className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
-                                    href={`/#${item}`}>
-                                    {t(`nav.${item}`)}
+                                    href={`/#${item.anchor}`}>
+                                    {t(`nav.${item.key}`)}
                                 </Link>
                             ))}
                         </div>
@@ -87,13 +92,13 @@ export function Header() {
                         <div className="flex flex-col gap-4">
                             {NAV.map(item => (
                                 <Link
-                                    key={item}
+                                    key={item.key}
                                     className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors py-2"
-                                    href={`/#${item}`}
+                                    href={`/#${item.anchor}`}
                                     onClick={() => {
                                         setIsMobileMenuOpen(false)
                                     }}>
-                                    {t(`nav.${item}`)}
+                                    {t(`nav.${item.key}`)}
                                 </Link>
                             ))}
                         </div>

@@ -1,14 +1,16 @@
 {
     "metadata": {
         "title": "HACCOO - Dijital Çözümler & Yazılım Projeleri",
-        "description": "HACCOO - Dijital çözümler ve yazılım projeleri geliştiren teknoloji firması. Waqt ve Dreamlio gibi yenilikçi projelerimizle dijital dönüşümde yanınızdayız.",
-        "keywords": "haccoo, yazılım, teknoloji, dijital çözümler, web geliştirme, mobil uygulama, waqt, dreamlio, hakan balcılar, ilker balcılar"
+        "description": "HACCOO - Dijital çözümler ve yazılım projeleri geliştiren teknoloji firması. Waqt ve Medieval Age gibi yenilikçi projelerimizle dijital dönüşümde yanınızdayız.",
+        "keywords": "haccoo, yazılım, teknoloji, dijital çözümler, web geliştirme, mobil uygulama, waqt, medieval age, hakan balcılar, ilker balcılar"
     },
     "header": {
         "toggleMenu": "Menüyü aç veya kapat",
         "toggleTheme": "Temayı değiştir",
+        "language": "Dili değiştir",
         "nav": {
             "home": "Ana Sayfa",
+            "openSource": "Açık Kaynak",
             "projects": "Projeler",
             "team": "Ekip",
             "contact": "İletişim",
@@ -36,9 +38,15 @@
         "title": "Projelerimiz",
         "subtitle": "Hayata geçirdiğimiz ve üzerinde çalıştığımız projelerle dijital dünyada fark yaratıyoruz.",
         "status": {
-            "active": "Aktif",
+            "active": "Yayında",
             "development": "Geliştirme Aşamasında",
             "planned": "Planlanıyor"
+        },
+        "stores": {
+            "ios": "App Store",
+            "android": "Google Play",
+            "iosLabel": "App Store'dan indir",
+            "androidLabel": "Google Play'den indir"
         },
         "waqt": {
             "name": "Waqt",
@@ -48,13 +56,31 @@
             "name": "HACCOO",
             "description": "Firma web sitesi. Next.js ve Tailwind CSS ile modern tasarım prensipleri ve performans odaklı yaklaşımla geliştirilmiş kurumsal web platformu. Çoklu dil desteği ve dark mode özelliklerine sahip."
         },
-        "dreamlio": {
-            "name": "Dreamlio",
-            "description": "Rüya günlüğü ve analiz platformu. Kullanıcıların rüyalarını kaydetmesine, kategorize etmesine ve zaman içinde analiz etmesine olanak tanıyan yenilikçi bir uygulama. AI destekli rüya yorumlama özelliği ile geliştiriliyor."
-        },
         "medievalAge": {
             "name": "Medieval Age",
             "description": "Orta Çağ kıtası Varneth'te geçen, hikâye odaklı bir ticaret ve krallık yönetimi oyunu. On yedi kasaba arasında ticaret yap, ordu kur, evlen ve bir hanedan kur; el boyaması el yazması tarzında 1.100'den fazla elle yazılmış hikâyeyle."
+        },
+        "crazyTruckDriver": {
+            "name": "Crazy Truck Driver",
+            "description": "Şehrin en tombul tırı Rumble'ın başrolde olduğu fizik tabanlı bir teslimat oyunu. Güneşli bir liman, buzlu bir dağ geçidi ve tozlu bir çölde, her virajda geniş savrulan dorsesiyle 48 elle tasarlanmış görevde kırılgan yükleri taşı."
+        },
+        "wrongFactory": {
+            "name": "Wrong Factory",
+            "description": "Her siparişin bilerek yanlış olduğu, tek parmakla oynanan bir bulmaca oyunu. Neşeli makineler yerleştir, konveyör bantları çiz ve 60 elle tasarlanmış siparişte tekerlekli kaktüsler üret; mutlu kazalarla 20 gizli ürünü keşfet."
+        },
+        "timeLoopMovers": {
+            "name": "Time Loop Movers",
+            "description": "Kendinle takım olduğun bir bulmaca oyunu. Bir tur kaydet, zamanı geri sar; geçmişteki kopyaların her adımı tekrarlarken sen en ağır kanepeyi kapıdan çıkar. 9 mekânda 90 taşıma işi seni bekliyor."
+        }
+    },
+    "openSource": {
+        "title": "Açık Kaynak",
+        "subtitle": "Kendi uygulamalarımız için geliştirip toplulukla paylaştığımız SDK'lar. Ücretsiz, GitHub'da açık ve pub.dev'de yayında.",
+        "github": "GitHub",
+        "packages": "pub.dev paketleri",
+        "dataX": {
+            "name": "data_x",
+            "description": "Flutter ve Dart için, depolama motoru Rust ile yazılmış hızlı ve çökmelere dayanıklı bir NoSQL veritabanı. İlişkili ve tip güvenli sorgulara sahip tablolar, şemasız anahtar-değer kutuları, şifreleme ve onaylanmış hiçbir yazmayı kaybetmeyen bir write-ahead log."
         }
     },
     "team": {
@@ -88,11 +114,12 @@
         "personalSites": "Kişisel Siteler"
     },
     "footer": {
-        "description": "Dijital çözümler ve yazılım projeleri geliştiren teknoloji firması. Waqt ve Dreamlio gibi yenilikçi projelerimizle dijital dönüşümde yanınızdayız.",
+        "description": "Dijital çözümler ve yazılım projeleri geliştiren teknoloji firması. Yenilikçi projelerimizle dijital dönüşümde yanınızdayız.",
         "quickLinks": "Hızlı Bağlantılar",
         "rights": "Tüm hakları saklıdır.",
         "links": {
             "projects": "Projeler",
+            "openSource": "Açık Kaynak",
             "team": "Takım",
             "contact": "İletişim",
             "privacy": "Gizlilik Politikası",
@@ -315,5 +342,8 @@
                 ]
             }
         ]
+    },
+    "legal": {
+        "translationNotice": "Bu sayfa kolaylık sağlamak amacıyla sunulan bir çeviridir. Bu çeviri ile <link>İngilizce sürüm</link> arasında bir çelişki olması halinde İngilizce sürüm geçerlidir."
     }
 }
