@@ -4,6 +4,7 @@ import { Contact } from './_components/contact'
 import { Footer } from './_components/footer'
 import { Header } from './_components/header'
 import { Hero } from './_components/hero'
+import { OpenSource } from './_components/open-source'
 import { Projects } from './_components/projects'
 import { Team } from './_components/team'
 
@@ -23,6 +24,7 @@ export default async function Home({ params }: Props) {
             <main>
                 <Hero />
                 <Projects />
+                <OpenSource />
                 <Team />
                 <Contact />
             </main>

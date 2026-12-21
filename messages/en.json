@@ -1,14 +1,16 @@
 {
     "metadata": {
         "title": "HACCOO - Digital Solutions & Software Projects",
-        "description": "HACCOO - A technology company developing digital solutions and software projects. We're with you in digital transformation with our innovative projects like Waqt and Dreamlio.",
-        "keywords": "haccoo, software, technology, digital solutions, web development, mobile app, waqt, dreamlio, hakan balcilar, ilker balcilar"
+        "description": "HACCOO - A technology company developing digital solutions and software projects. We're with you in digital transformation with our innovative projects like Waqt and Medieval Age.",
+        "keywords": "haccoo, software, technology, digital solutions, web development, mobile app, waqt, medieval age, hakan balcilar, ilker balcilar"
     },
     "header": {
         "toggleMenu": "Toggle menu",
         "toggleTheme": "Toggle theme",
+        "language": "Change language",
         "nav": {
             "home": "Home",
+            "openSource": "Open Source",
             "projects": "Projects",
             "team": "Team",
             "contact": "Contact",
@@ -36,9 +38,15 @@
         "title": "Our Projects",
         "subtitle": "We make a difference in the digital world with our projects that we have realized and are working on.",
         "status": {
-            "active": "Active",
+            "active": "Live",
             "development": "In Development",
             "planned": "Planned"
+        },
+        "stores": {
+            "ios": "App Store",
+            "android": "Google Play",
+            "iosLabel": "Download on the App Store",
+            "androidLabel": "Get it on Google Play"
         },
         "waqt": {
             "name": "Waqt",
@@ -48,13 +56,31 @@
             "name": "HACCOO",
             "description": "Company website. A corporate web platform developed with modern design principles and performance-focused approach using Next.js and Tailwind CSS. Features multi-language support and dark mode."
         },
-        "dreamlio": {
-            "name": "Dreamlio",
-            "description": "Dream journal and analysis platform. An innovative app that allows users to record, categorize and analyze their dreams over time. Being developed with AI-powered dream interpretation feature."
-        },
         "medievalAge": {
             "name": "Medieval Age",
             "description": "A story-rich trading and kingdom-management game set on the medieval continent of Varneth. Trade between seventeen towns, raise an army, marry and found a dynasty, through over 1,100 hand-written stories in a hand-painted manuscript style."
+        },
+        "crazyTruckDriver": {
+            "name": "Crazy Truck Driver",
+            "description": "A physics-driven delivery game starring Rumble, the chunkiest truck in town. Haul fragile cargo through 48 hand-made jobs across a sunny harbor, an icy mountain pass and a dusty desert, with a trailer that swings wide in every corner."
+        },
+        "wrongFactory": {
+            "name": "Wrong Factory",
+            "description": "A one-finger puzzle game where every order is wrong on purpose. Place cheerful machines, draw conveyor belts and build a cactus on wheels across 60 hand-made orders, with 20 secret products to find through happy accidents."
+        },
+        "timeLoopMovers": {
+            "name": "Time Loop Movers",
+            "description": "A puzzle game about teamwork with yourself. Record a run, rewind time and let your past selves replay every step while you carry the heaviest sofa out the door, across 90 moving jobs in 9 places."
+        }
+    },
+    "openSource": {
+        "title": "Open Source",
+        "subtitle": "The SDKs we build for our own apps and share with the community. Free to use, open on GitHub and published on pub.dev.",
+        "github": "GitHub",
+        "packages": "Packages on pub.dev",
+        "dataX": {
+            "name": "data_x",
+            "description": "A fast, crash-safe NoSQL database for Flutter and Dart, with a storage engine written in Rust. Typed tables with relations and type-safe queries, schema-free key-value boxes, encryption, and a write-ahead log that never loses a committed write."
         }
     },
     "team": {
@@ -88,11 +114,12 @@
         "personalSites": "Personal Websites"
     },
     "footer": {
-        "description": "A technology company developing digital solutions and software projects. We're with you in digital transformation with our innovative projects like Waqt and Dreamlio.",
+        "description": "A technology company developing digital solutions and software projects. We're with you in digital transformation with our innovative projects.",
         "quickLinks": "Quick Links",
         "rights": "All rights reserved.",
         "links": {
             "projects": "Projects",
+            "openSource": "Open Source",
             "team": "Team",
             "contact": "Contact",
             "privacy": "Privacy Policy",
@@ -315,5 +342,8 @@
                 ]
             }
         ]
+    },
+    "legal": {
+        "translationNotice": "This page is a translation provided for convenience. If there is any conflict between this translation and the <link>English version</link>, the English version prevails."
     }
 }

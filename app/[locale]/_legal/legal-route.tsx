@@ -2,6 +2,8 @@ import type { Metadata } from 'next'
 
 import { getTranslations, setRequestLocale } from 'next-intl/server'
 
+import { Link } from '@/i18n/navigation'
+import { routing } from '@/i18n/routing'
 import { LEGAL_UPDATED, parseLegalSections } from '@/lib/legal'
 import { alternatesFor, EMAIL } from '@/lib/site'
 
@@ -53,7 +55,9 @@ async function LegalPage({ locale, namespace }: LegalPageProps) {
     setRequestLocale(locale)
 
     const t = await getTranslations({ locale, namespace })
+    const tLegal = await getTranslations({ locale, namespace: 'legal' })
     const sections = parseLegalSections(t.raw('sections'))
+    const isTranslation = locale !== routing.defaultLocale
 
     return (
         <>
@@ -66,6 +70,21 @@ async function LegalPage({ locale, namespace }: LegalPageProps) {
                     <p className="text-sm text-muted-foreground mb-10">
                         {t('effective', { date: LEGAL_UPDATED[namespace] })}
                     </p>
+                    {isTranslation && (
+                        <p className="text-sm text-muted-foreground leading-relaxed mb-10 rounded-xl border border-border bg-secondary/30 px-4 py-3">
+                            {tLegal.rich('translationNotice', {
+                                link: chunks => (
+                                    <Link
+                                        className="font-medium text-foreground underline underline-offset-4"
+                                        href={`/${namespace}`}
+                                        hrefLang={routing.defaultLocale}
+                                        locale={routing.defaultLocale}>
+                                        {chunks}
+                                    </Link>
+                                ),
+                            })}
+                        </p>
+                    )}
                     <p className="text-muted-foreground leading-relaxed mb-10">
                         {t('intro')}
                     </p>
@@ -83,7 +102,7 @@ async function LegalPage({ locale, namespace }: LegalPageProps) {
                                 </p>
                             ))}
                             {section.items && (
-                                <ul className="list-disc pl-6 space-y-2 text-muted-foreground">
+                                <ul className="list-disc ps-6 space-y-2 text-muted-foreground">
                                     {section.items.map(item => (
                                         <li
                                             key={item}
@@ -94,7 +113,7 @@ async function LegalPage({ locale, namespace }: LegalPageProps) {
                                 </ul>
                             )}
                             {section.links && (
-                                <ul className="list-disc pl-6 space-y-2 text-muted-foreground">
+                                <ul className="list-disc ps-6 space-y-2 text-muted-foreground">
                                     {section.links.map(link => (
                                         <li key={link.href}>
                                             <a

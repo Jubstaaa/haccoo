@@ -1,0 +1,349 @@
+{
+    "metadata": {
+        "title": "HACCOO - Soluzioni digitali e progetti software",
+        "description": "HACCOO - Un'azienda tecnologica che sviluppa soluzioni digitali e progetti software. Ti accompagniamo nella trasformazione digitale con progetti innovativi come Waqt e Medieval Age.",
+        "keywords": "haccoo, software, tecnologia, soluzioni digitali, sviluppo web, app mobile, sviluppo di videogiochi, flutter, waqt, medieval age, hakan balcilar, ilker balcilar"
+    },
+    "header": {
+        "toggleMenu": "Apri o chiudi il menu",
+        "toggleTheme": "Cambia tema",
+        "language": "Cambia lingua",
+        "nav": {
+            "home": "Home",
+            "openSource": "Open source",
+            "projects": "Progetti",
+            "team": "Team",
+            "contact": "Contatti",
+            "cta": "Contattaci"
+        }
+    },
+    "hero": {
+        "badge": "Prossimamente",
+        "title": {
+            "part1": "Un nuovo inizio nel",
+            "highlight": "mondo digitale"
+        },
+        "subtitle": "Diamo forma al futuro con soluzioni tecnologiche innovative. Come HACCOO, siamo qui per trasformare i tuoi sogni in realtà.",
+        "cta": {
+            "primary": "Scopri i nostri progetti",
+            "secondary": "Contattaci"
+        },
+        "stats": {
+            "projects": "Progetti attivi",
+            "satisfaction": "Clienti soddisfatti",
+            "creativity": "Creatività infinita"
+        }
+    },
+    "projects": {
+        "title": "I nostri progetti",
+        "subtitle": "Facciamo la differenza nel mondo digitale con i progetti che abbiamo realizzato e quelli a cui stiamo lavorando.",
+        "status": {
+            "active": "Disponibile",
+            "development": "In sviluppo",
+            "planned": "In programma"
+        },
+        "stores": {
+            "ios": "App Store",
+            "android": "Google Play",
+            "iosLabel": "Scarica su App Store",
+            "androidLabel": "Disponibile su Google Play"
+        },
+        "waqt": {
+            "name": "Waqt",
+            "description": "App per gli orari della preghiera e la gestione del tempo. Sviluppata con Flutter, offre su iOS e Android il monitoraggio quotidiano degli orari della preghiera, promemoria e la direzione della qibla."
+        },
+        "haccoo": {
+            "name": "HACCOO",
+            "description": "Il sito web dell'azienda. Una piattaforma aziendale sviluppata con Next.js e Tailwind CSS secondo principi di design moderni e con un'attenzione particolare alle prestazioni. Supporta più lingue e la modalità scura."
+        },
+        "medievalAge": {
+            "name": "Medieval Age",
+            "description": "Un gioco di commercio e gestione del regno ricco di storie, ambientato nel continente medievale di Varneth. Commercia tra diciassette città, forma un esercito, sposati e fonda una dinastia attraverso oltre 1.100 storie scritte a mano, in uno stile da manoscritto dipinto a mano."
+        },
+        "crazyTruckDriver": {
+            "name": "Crazy Truck Driver",
+            "description": "Un gioco di consegne basato sulla fisica con protagonista Rumble, il camion più paffuto della città. Trasporta carichi fragili in 48 incarichi creati a mano tra un porto assolato, un passo di montagna ghiacciato e un deserto polveroso, con un rimorchio che si allarga a ogni curva."
+        },
+        "wrongFactory": {
+            "name": "Wrong Factory",
+            "description": "Un puzzle game da giocare con un dito solo, in cui ogni ordine è sbagliato di proposito. Posiziona macchine allegre, disegna nastri trasportatori e costruisci un cactus con le ruote in 60 ordini creati a mano, con 20 prodotti segreti da scoprire grazie a incidenti fortunati."
+        },
+        "timeLoopMovers": {
+            "name": "Time Loop Movers",
+            "description": "Un puzzle game sul lavoro di squadra con te stesso. Registra un percorso, riavvolgi il tempo e lascia che i tuoi io del passato ripetano ogni passo mentre porti fuori dalla porta il divano più pesante, in 90 traslochi in 9 luoghi."
+        }
+    },
+    "openSource": {
+        "title": "Open source",
+        "subtitle": "Gli SDK che sviluppiamo per le nostre app e condividiamo con la community. Gratuiti, aperti su GitHub e pubblicati su pub.dev.",
+        "github": "GitHub",
+        "packages": "Pacchetti su pub.dev",
+        "dataX": {
+            "name": "data_x",
+            "description": "Un database NoSQL veloce e resistente ai crash per Flutter e Dart, con un motore di archiviazione scritto in Rust. Tabelle tipizzate con relazioni e query type-safe, box chiave-valore senza schema, crittografia e un write-ahead log che non perde mai una scrittura confermata."
+        }
+    },
+    "team": {
+        "title": "Il nostro team",
+        "subtitle": "Come team appassionato di tecnologia e innovazione, puntiamo all'eccellenza in ogni progetto.",
+        "social": {
+            "github": "GitHub",
+            "linkedin": "LinkedIn",
+            "website": "Sito web"
+        },
+        "members": {
+            "hakan": {
+                "name": "Hakan Berk Balcılar",
+                "role": "Co-fondatore e Lead Software Developer",
+                "bio": "Esperto nello sviluppo di app mobile con Flutter e Kotlin. Offre soluzioni end-to-end e sviluppa progetti su tutti i livelli, dal backend al mobile. Ha esperienza con .NET Core, API RESTful e architettura dei database."
+            },
+            "ilker": {
+                "name": "İlker Balcılar",
+                "role": "Co-fondatore e Software Engineer",
+                "bio": "Ingegnere full-stack; realizza applicazioni web moderne con Node.js, Hono, React e Next.js. Esperto di progettazione di API, ottimizzazione dei database e infrastruttura server. Scrive codice pulito e punta su soluzioni orientate alle prestazioni."
+            }
+        }
+    },
+    "contact": {
+        "title": "Contatti",
+        "subtitle": "Puoi contattarci per informazioni sui nostri progetti e sulle opportunità di collaborazione.",
+        "email": "E-mail",
+        "instagram": "Instagram",
+        "location": "Sede",
+        "locationValue": "Istanbul, Turchia",
+        "personalSites": "Siti personali"
+    },
+    "footer": {
+        "description": "Un'azienda tecnologica che sviluppa soluzioni digitali e progetti software. Ti accompagniamo nella trasformazione digitale con i nostri progetti innovativi.",
+        "quickLinks": "Link rapidi",
+        "rights": "Tutti i diritti riservati.",
+        "links": {
+            "projects": "Progetti",
+            "openSource": "Open source",
+            "team": "Team",
+            "contact": "Contatti",
+            "privacy": "Informativa sulla privacy",
+            "terms": "Condizioni d'uso"
+        }
+    },
+    "privacy": {
+        "metadata": {
+            "title": "Informativa sulla privacy",
+            "description": "Come le app mobile di HACCOO raccolgono, utilizzano e proteggono le tue informazioni."
+        },
+        "title": "Informativa sulla privacy",
+        "effective": "In vigore dal {date, date, long}",
+        "intro": "La presente informativa sulla privacy si applica alle app mobile pubblicate da HACCOO (\"noi\") che rimandano a questa pagina (ciascuna, un'\"App\"). Le App sono offerte gratuitamente, alcune sono supportate dalla pubblicità e sono fornite \"così come sono\". Alcune App hanno una propria informativa sulla privacy; in tal caso, si applica quella.",
+        "sections": [
+            {
+                "title": "Informazioni che raccogliamo",
+                "paragraphs": [
+                    "Quando scarichi e usi un'App, questa può raccogliere automaticamente informazioni come:"
+                ],
+                "items": [
+                    "L'indirizzo IP (Internet Protocol) del tuo dispositivo",
+                    "Le schermate dell'App che visiti, l'ora e la data della visita e il tempo trascorso su di esse",
+                    "Il tempo trascorso nell'App",
+                    "Il sistema operativo del tuo dispositivo"
+                ]
+            },
+            {
+                "title": "Posizione",
+                "paragraphs": [
+                    "Alcune App usano la posizione approssimativa del tuo dispositivo per offrire le proprie funzioni, ad esempio per mostrare orari o contenuti relativi al luogo in cui ti trovi. Un'App ti chiede l'autorizzazione prima di accedere alla tua posizione e puoi disattivare l'accesso alla posizione in qualsiasi momento nelle impostazioni del dispositivo. Le App non raccolgono la tua posizione precisa in background.",
+                    "Quando un'App usa la posizione, può utilizzarla per:"
+                ],
+                "items": [
+                    "Funzioni basate sulla posizione: contenuti personalizzati, consigli pertinenti e altre funzioni che dipendono da dove ti trovi.",
+                    "Analisi e miglioramenti: i dati di posizione aggregati e anonimizzati ci aiutano a comprendere l'utilizzo, individuare tendenze e migliorare l'App.",
+                    "Servizi di terze parti: possiamo condividere periodicamente dati di posizione anonimizzati con servizi esterni che ci aiutano a migliorare l'App."
+                ]
+            },
+            {
+                "title": "Informazioni che ci fornisci",
+                "paragraphs": [
+                    "Alcune App ti permettono di creare un account o di contattarci. In tal caso, possiamo chiederti informazioni di identificazione personale come indirizzo e-mail, nome, cognome e password. Conserviamo queste informazioni e le usiamo come descritto nella presente informativa, anche per inviarti informazioni importanti, comunicazioni obbligatorie e, ove consentito, aggiornamenti sull'App."
+                ]
+            },
+            {
+                "title": "Servizi di terze parti",
+                "paragraphs": [
+                    "Solo dati aggregati e anonimizzati vengono condivisi periodicamente con servizi esterni che ci aiutano a migliorare le App. A seconda dell'App, possono essere utilizzati servizi di terze parti con le proprie informative sulla privacy:"
+                ],
+                "links": [
+                    {
+                        "label": "Google Play Services",
+                        "href": "https://policies.google.com/privacy"
+                    },
+                    {
+                        "label": "AdMob",
+                        "href": "https://support.google.com/admob/answer/6128543"
+                    },
+                    {
+                        "label": "Mapbox",
+                        "href": "https://www.mapbox.com/legal/privacy"
+                    }
+                ]
+            },
+            {
+                "title": "Divulgazione",
+                "paragraphs": [
+                    "Possiamo divulgare le informazioni che ci fornisci e quelle raccolte automaticamente:"
+                ],
+                "items": [
+                    "quando richiesto dalla legge, ad esempio per adempiere a un'ingiunzione o a un procedimento legale analogo;",
+                    "quando riteniamo in buona fede che la divulgazione sia necessaria per tutelare i nostri diritti, proteggere la tua sicurezza o quella di altri, indagare su frodi o rispondere a una richiesta delle autorità;",
+                    "a fornitori di servizi affidabili che lavorano per nostro conto, non utilizzano le informazioni in modo autonomo e si sono impegnati a rispettare le regole della presente informativa."
+                ]
+            },
+            {
+                "title": "Opposizione",
+                "paragraphs": [
+                    "Puoi interrompere qualsiasi raccolta di informazioni da parte di un'App disinstallandola con la normale procedura di disinstallazione del tuo dispositivo o dello store."
+                ]
+            },
+            {
+                "title": "Conservazione e cancellazione dei dati",
+                "paragraphs": [
+                    "Conserviamo le informazioni che ci fornisci per tutto il tempo in cui usi l'App e per un periodo ragionevole successivo. Per richiederne la cancellazione, scrivi a info@haccoo.dev e ti risponderemo entro un termine ragionevole."
+                ]
+            },
+            {
+                "title": "Minori",
+                "paragraphs": [
+                    "Le App non sono rivolte a minori di 13 anni e non raccogliamo consapevolmente informazioni di identificazione personale che li riguardano. Se veniamo a sapere che un minore di 13 anni ci ha fornito informazioni personali, le eliminiamo immediatamente dai nostri server. Se sei un genitore o un tutore e sai che tuo figlio ci ha fornito informazioni personali, contattaci all'indirizzo info@haccoo.dev."
+                ]
+            },
+            {
+                "title": "Sicurezza",
+                "paragraphs": [
+                    "Prendiamo sul serio la riservatezza delle tue informazioni e adottiamo misure di protezione fisiche, elettroniche e procedurali per tutelare le informazioni che trattiamo e conserviamo."
+                ]
+            },
+            {
+                "title": "Modifiche",
+                "paragraphs": [
+                    "Possiamo aggiornare periodicamente la presente informativa. Comunicheremo le modifiche aggiornando questa pagina, quindi ti invitiamo a consultarla regolarmente. Continuando a usare un'App dopo una modifica, accetti l'informativa aggiornata."
+                ]
+            },
+            {
+                "title": "Il tuo consenso",
+                "paragraphs": [
+                    "Usando un'App, acconsenti al trattamento delle tue informazioni come descritto nella presente informativa, nella versione attuale e in quelle successivamente modificate."
+                ]
+            },
+            {
+                "title": "Contattaci",
+                "paragraphs": [
+                    "Se hai domande sulla privacy nelle nostre App o su queste pratiche, scrivici all'indirizzo info@haccoo.dev."
+                ]
+            }
+        ]
+    },
+    "terms": {
+        "metadata": {
+            "title": "Condizioni d'uso",
+            "description": "Il contratto di licenza con l'utente finale e le condizioni d'uso delle app mobile di HACCOO."
+        },
+        "title": "Contratto di licenza con l'utente finale e condizioni d'uso",
+        "effective": "Ultimo aggiornamento: {date, date, long}",
+        "intro": "Il presente Contratto di licenza con l'utente finale (\"Contratto\") è un accordo legalmente vincolante tra te e HACCOO (rappresentata da Hakan Berk Balcılar). Disciplina l'uso delle app mobile pubblicate da HACCOO che rimandano a questa pagina (ciascuna, un'\"App\"), rese disponibili tramite l'Apple App Store o il Google Play Store. Alcune App hanno condizioni proprie; in tal caso, si applicano quelle. Installando o usando un'App, accetti di essere vincolato dal presente Contratto.",
+        "sections": [
+            {
+                "title": "1. Riconoscimento e parti",
+                "paragraphs": [
+                    "Il presente Contratto è stipulato esclusivamente tra te e HACCOO, e non con Apple Inc. (\"Apple\") o Google LLC (\"Google\"). HACCOO, e non Apple o Google, è l'unica responsabile dell'App e dei suoi contenuti."
+                ]
+            },
+            {
+                "title": "2. Ambito della licenza",
+                "paragraphs": [
+                    "HACCOO ti concede una licenza limitata, non esclusiva, non trasferibile e revocabile per usare l'App per scopi personali e non commerciali su qualsiasi dispositivo mobile di tua proprietà o sotto il tuo controllo.",
+                    "Per gli utenti iOS: la presente licenza è soggetta alle Regole di utilizzo stabilite nei Termini e condizioni dei Servizi multimediali Apple. L'App può essere utilizzata da altri account associati all'acquirente tramite In famiglia o acquisti per volume.",
+                    "Per gli utenti Android: la presente licenza è soggetta ai Termini di servizio di Google Play."
+                ]
+            },
+            {
+                "title": "3. Abbonamenti e pagamenti",
+                "paragraphs": [
+                    "Alcune funzioni di un'App possono essere addebitate tramite abbonamento."
+                ],
+                "items": [
+                    "Addebito: il pagamento verrà addebitato sul tuo Account Apple o sul tuo account Google Play alla conferma dell'acquisto.",
+                    "Rinnovo automatico: l'abbonamento si rinnova automaticamente, a meno che il rinnovo automatico non venga disattivato almeno 24 ore prima della fine del periodo in corso.",
+                    "Gestione: dopo l'acquisto puoi gestire l'abbonamento e disattivare il rinnovo automatico nelle impostazioni del tuo account sullo store pertinente.",
+                    "Variazioni di prezzo: ci riserviamo il diritto di modificare i prezzi in qualsiasi momento."
+                ]
+            },
+            {
+                "title": "4. Accesso a vita (acquisto una tantum)",
+                "paragraphs": [
+                    "Se acquisti un piano \"A vita\", ricevi una licenza per accedere alle specifiche funzioni premium disponibili al momento dell'acquisto per tutto il tempo in cui l'App è disponibile e supportata da HACCOO (\"Durata del servizio\")."
+                ],
+                "items": [
+                    "Definizione di \"a vita\": \"a vita\" si riferisce alla vita operativa dell'App, non alla vita dell'utente. Non implica che il servizio esisterà per sempre.",
+                    "Cessazione del servizio: HACCOO può modificare, sospendere o interrompere l'App o il servizio in qualsiasi momento per motivi commerciali o tecnici. Se l'App viene interrotta, il tuo accesso a vita termina e non hai diritto al rimborso dell'importo pagato una tantum.",
+                    "Funzioni future: l'accesso a vita comprende le attuali funzioni premium e gli aggiornamenti futuri che HACCOO, a sua esclusiva discrezione, decide di includere nel piano. Non garantisce l'accesso a future funzioni importanti, a servizi cloud con costi ricorrenti significativi o a prodotti aggiuntivi separati."
+                ]
+            },
+            {
+                "title": "5. Manutenzione e assistenza",
+                "paragraphs": [
+                    "HACCOO è l'unica responsabile della fornitura dei servizi di manutenzione e assistenza per l'App. Né Apple né Google hanno alcun obbligo di fornire servizi di manutenzione e assistenza per l'App."
+                ]
+            },
+            {
+                "title": "6. Garanzia",
+                "paragraphs": [
+                    "HACCOO è l'unica responsabile di qualsiasi garanzia sul prodotto, espressa o implicita per legge.",
+                    "Per gli utenti iOS: se l'App non è conforme a una garanzia applicabile, puoi informarne Apple, che ti rimborserà il prezzo di acquisto dell'App. Nella misura massima consentita dalla legge, Apple non ha alcun altro obbligo di garanzia in relazione all'App."
+                ]
+            },
+            {
+                "title": "7. Reclami relativi al prodotto",
+                "paragraphs": [
+                    "Tu e HACCOO riconoscete che HACCOO, e non Apple o Google, è responsabile della gestione di qualsiasi reclamo relativo all'App o al suo possesso o utilizzo da parte tua, inclusi: (i) reclami per responsabilità da prodotto; (ii) qualsiasi reclamo secondo cui l'App non è conforme a un requisito legale o normativo applicabile; e (iii) reclami derivanti dalla normativa sulla tutela dei consumatori o sulla privacy."
+                ]
+            },
+            {
+                "title": "8. Diritti di proprietà intellettuale",
+                "paragraphs": [
+                    "Nel caso in cui un terzo sostenga che l'App violi i suoi diritti di proprietà intellettuale, HACCOO, e non Apple o Google, sarà l'unica responsabile dell'indagine, della difesa, della transazione e della definizione di tale reclamo."
+                ]
+            },
+            {
+                "title": "9. Conformità legale",
+                "paragraphs": [
+                    "Dichiari e garantisci che (i) non ti trovi in un paese soggetto a embargo da parte del governo degli Stati Uniti o designato dal governo degli Stati Uniti come paese \"che sostiene il terrorismo\"; e (ii) non sei incluso in alcun elenco di soggetti vietati o soggetti a restrizioni del governo degli Stati Uniti."
+                ]
+            },
+            {
+                "title": "10. Condizioni di terze parti",
+                "paragraphs": [
+                    "Quando usi l'App devi rispettare le condizioni di terze parti applicabili (ad esempio, non devi violare il contratto del tuo servizio di dati mobili)."
+                ]
+            },
+            {
+                "title": "11. Terzo beneficiario",
+                "paragraphs": [
+                    "Per gli utenti iOS: riconosci e accetti che Apple e le sue società controllate sono terzi beneficiari del presente Contratto. Con la tua accettazione del presente Contratto, Apple avrà il diritto (e si riterrà che lo abbia accettato) di far valere il presente Contratto nei tuoi confronti in qualità di terzo beneficiario."
+                ]
+            },
+            {
+                "title": "12. Informazioni di contatto",
+                "paragraphs": [
+                    "Per domande, reclami o richieste relative a un'App, contattaci:"
+                ],
+                "items": [
+                    "Sviluppatore: HACCOO (Hakan Berk Balcılar)",
+                    "Indirizzo: Istanbul, Turchia",
+                    "E-mail: info@haccoo.dev",
+                    "Web: https://haccoo.dev"
+                ]
+            }
+        ]
+    },
+    "legal": {
+        "translationNotice": "Questa pagina è una traduzione fornita per comodità. In caso di discrepanza tra la presente traduzione e la <link>versione inglese</link>, prevale la versione inglese."
+    }
+}
