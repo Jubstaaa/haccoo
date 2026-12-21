@@ -18,7 +18,7 @@ export function LocaleSwitcher() {
         <DropdownMenu.Root modal={false}>
             <DropdownMenu.Trigger asChild>
                 <Button
-                    aria-label={t('language')}
+                    aria-label={`${locale.toUpperCase()} ${t('language')}`}
                     className="border-0 bg-secondary/50 text-foreground hover:bg-secondary gap-1.5 px-3"
                     size="lg"
                     variant="secondary">
