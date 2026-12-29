@@ -32,7 +32,7 @@ export async function Team() {
                                         alt={t(`members.${member.key}.name`)}
                                         className="w-20 h-20 rounded-full object-cover ring-2 ring-border"
                                         height={80}
-                                        priority={index === 0}
+                                        preload={index === 0}
                                         src={member.avatar}
                                         width={80}
                                     />
