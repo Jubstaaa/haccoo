@@ -26,6 +26,9 @@
         "verify": "bun run format:check && bun run lint && bun run typecheck && bun run test && bun run knip && bun run jscpd && bun run depcruise && bun run build && bun run verify:export",
         "verify:export": "sh scripts/verify-export.sh"
     },
+    "overrides": {
+        "ws": "^8.23.4"
+    },
     "dependencies": {
         "@formatjs/intl-localematcher": "^0.10.3",
         "@fortawesome/fontawesome-svg-core": "^7.3.1",

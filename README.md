@@ -44,11 +44,11 @@ Run the same checks as the CI quality gate (format check, lint, typecheck, test,
 docker compose run --rm dev bun run verify
 ```
 
-Each step is also its own script, for example `docker compose run --rm dev bun run lint`. Lighthouse needs a browser and runs in CI on pull requests.
+Each step is also its own script, for example `docker compose run --rm dev bun run lint`. Lighthouse audits the live site every Monday with the shared score assertions and opens an issue when it fails (`lighthouse.yml`).
 
 ## Deployment
 
-Every push to `main` runs `ci.yml`; once its `check` passed and when the push changed the site, its `deploy` job runs the `cloudflare-deploy` workflow of [deploy-actions](https://github.com/Jubstaaa/deploy-actions) builds, runs `verify:export` and deploys in the `Production` environment, with the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` secrets. After a successful deploy, the same Playwright smoke test checks the live site in Desktop Chrome and on an iPhone 15. Pull requests run the quality gate, a Playwright smoke test of the local build on the same two devices, and Lighthouse CI.
+Every push to `main` runs `ci.yml`; once its `check` passed and when the push changed the site, its `deploy` job runs the `cloudflare-deploy` workflow of [deploy-actions](https://github.com/Jubstaaa/deploy-actions) builds, runs `verify:export` and deploys in the `Production` environment, with the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` secrets. After a successful deploy, the same Playwright smoke test checks the live site in Desktop Chrome and on an iPhone 15. Pull requests run the quality gate and a Playwright smoke test of the local build on the same two devices.
 
 To roll back, run the `rollback.yml` workflow; an empty version goes back one step. As a fallback, put `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` in `.env` and deploy by hand with `docker compose run --rm dev bun run deploy`; Wrangler cannot log in from the container.
 

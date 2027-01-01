@@ -3,11 +3,10 @@
         "extends": "./node_modules/@jubstaa/config/lighthouse.json",
         "assert": {},
         "collect": {
-            "staticDistDir": "out",
             "url": [
-                "http://localhost/en/",
-                "http://localhost/tr/",
-                "http://localhost/en/privacy/"
+                "https://haccoo.dev/en/",
+                "https://haccoo.dev/tr/",
+                "https://haccoo.dev/en/privacy/"
             ]
         }
     }
