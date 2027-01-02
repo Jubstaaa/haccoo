@@ -7,7 +7,10 @@
                 "https://haccoo.dev/en/",
                 "https://haccoo.dev/tr/",
                 "https://haccoo.dev/en/privacy/"
-            ]
+            ],
+            "settings": {
+                "blockedUrlPatterns": ["*/cdn-cgi/challenge-platform/*"]
+            }
         }
     }
 }
