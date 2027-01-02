@@ -17,7 +17,7 @@ export async function Hero() {
 
             <div className="container relative z-10 mx-auto px-6 py-32">
                 <div className="max-w-4xl mx-auto text-center">
-                    <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-6 animate-fade-in-up">
+                    <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-6">
                         {t('title.part1')}{' '}
                         <span className="bg-gradient-to-r from-[hsl(var(--brand-primary))] via-[hsl(var(--brand-secondary))] to-[hsl(var(--brand-accent))] bg-clip-text text-transparent">
                             {t('title.highlight')}
